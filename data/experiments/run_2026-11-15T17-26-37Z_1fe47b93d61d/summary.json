@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-15T17:26:39+00:00",
+  "planned_cells": 200,
+  "completed_cells": 2,
+  "ok": 1,
+  "errors": 1,
+  "pending": 198,
+  "by_model": {
+    "gemini_flash": {
+      "total": 2,
+      "ok": 1,
+      "error": 1,
+      "avg_latency_ms": 1134.618
+    }
+  }
+}

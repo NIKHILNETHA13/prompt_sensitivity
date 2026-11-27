@@ -1,0 +1,39 @@
+{
+  "run_id": "run_2026-11-15T17-29-58Z_71f856990b40",
+  "created_at": "2026-11-15T17:29:58+00:00",
+  "updated_at": "2026-11-15T17:35:48+00:00",
+  "status": "running",
+  "manifest_id": "mmlu_pro_test_n20_seed42_5082aebb47ef8af6",
+  "manifest_path": "D:\\CAPSTONE\\prompt_sensitivity\\data\\manifests\\mmlu_pro_test_n20_seed42_5082aebb47ef8af6.json",
+  "dataset_key": "mmlu_pro",
+  "dataset_name": "MMLU-Pro",
+  "split": "test",
+  "task_type": "multiple_choice",
+  "n_questions": 20,
+  "model_ids": [
+    "groq_gpt_oss_20b",
+    "ollama_gemma3_4b"
+  ],
+  "prompt_ids": [
+    "P0_BASE",
+    "P1_REPHRASE",
+    "P2_STRUCTURED",
+    "P3_COT_CUE",
+    "P4_OUTPUT_FORMAT"
+  ],
+  "prompt_versions": {
+    "P0_BASE": "v1",
+    "P1_REPHRASE": "v1",
+    "P2_STRUCTURED": "v1",
+    "P3_COT_CUE": "v1",
+    "P4_OUTPUT_FORMAT": "v1"
+  },
+  "generation_params": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256
+  },
+  "planned_cells": 200,
+  "resume": true,
+  "notes": "Real LLM responses only. No mock/fabricated research data."
+}

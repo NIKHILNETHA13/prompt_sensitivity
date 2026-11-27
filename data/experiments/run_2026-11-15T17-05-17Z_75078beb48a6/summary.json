@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-15T17:05:33+00:00",
+  "planned_cells": 1,
+  "completed_cells": 1,
+  "ok": 1,
+  "errors": 0,
+  "pending": 0,
+  "by_model": {
+    "ollama_qwen3_4b": {
+      "total": 1,
+      "ok": 1,
+      "error": 0,
+      "avg_latency_ms": 15939.247
+    }
+  }
+}

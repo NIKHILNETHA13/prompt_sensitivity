@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-11-15T17:37:13+00:00",
+  "planned_cells": 200,
+  "completed_cells": 27,
+  "ok": 27,
+  "errors": 0,
+  "pending": 173,
+  "by_model": {
+    "groq_gpt_oss_20b": {
+      "total": 15,
+      "ok": 15,
+      "error": 0,
+      "avg_latency_ms": 697.916
+    },
+    "ollama_gemma3_4b": {
+      "total": 12,
+      "ok": 12,
+      "error": 0,
+      "avg_latency_ms": 35305.375
+    }
+  }
+}

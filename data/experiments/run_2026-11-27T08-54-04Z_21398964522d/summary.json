@@ -1,0 +1,34 @@
+{
+  "updated_at": "2026-11-27T09:01:58+00:00",
+  "planned_cells": 400,
+  "completed_cells": 42,
+  "ok": 41,
+  "errors": 1,
+  "pending": 358,
+  "by_model": {
+    "gemini_flash": {
+      "total": 12,
+      "ok": 11,
+      "error": 1,
+      "avg_latency_ms": 2224.953
+    },
+    "groq_gpt_oss_20b": {
+      "total": 10,
+      "ok": 10,
+      "error": 0,
+      "avg_latency_ms": 933.439
+    },
+    "ollama_qwen3_4b": {
+      "total": 10,
+      "ok": 10,
+      "error": 0,
+      "avg_latency_ms": 23004.764
+    },
+    "ollama_gemma3_4b": {
+      "total": 10,
+      "ok": 10,
+      "error": 0,
+      "avg_latency_ms": 19280.488
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "models": [
+    {
+      "id": "gemini_flash",
+      "provider": "gemini",
+      "display_name": "Gemini 2.5 Flash",
+      "model": "gemini-2.5-flash",
+      "hosting": "hosted",
+      "api_base": "https://generativelanguage.googleapis.com/v1beta",
+      "api_key_env": "GEMINI_API_KEY",
+      "default_params": {
+        "temperature": 0,
+        "max_tokens": 256
+      },
+      "enabled": true,
+      "free_tier_only": true,
+      "notes": "Google AI Studio free tier (verify quota/eligibility). Uses x-goog-api-key header, generateContent endpoint."
+    },
+    {
+      "id": "groq_gpt_oss_20b",
+      "provider": "groq",
+      "display_name": "GPT-OSS 20B (Groq)",
+      "model": "openai/gpt-oss-20b",
+      "hosting": "hosted",
+      "api_base": "https://api.groq.com/openai/v1",
+      "api_key_env": "GROQ_API_KEY",
+      "default_params": {
+        "temperature": 0,
+        "max_tokens": 256
+      },
+      "enabled": true,
+      "free_tier_only": true,
+      "notes": "GroqCloud OpenAI-compatible chat completions. Verified with real test call (200, pong). Monitor free-tier quota/rate limits."
+    },
+    {
+      "id": "groq_qwen3_32b_alt",
+      "provider": "groq",
+      "display_name": "Qwen3 32B (Groq, alternative)",
+      "model": "qwen/qwen3-32b",
+      "hosting": "hosted",
+      "api_base": "https://api.groq.com/openai/v1",
+      "api_key_env": "GROQ_API_KEY",
+      "default_params": {
+        "temperature": 0,
+        "max_tokens": 256
+      },
+      "enabled": false,
+      "free_tier_only": true,
+      "notes": "Alternative Groq model (verify exact free-tier ID/availability)."
+    },
+    {
+      "id": "ollama_qwen3_4b",
+      "provider": "ollama",
+      "display_name": "Qwen3 4B (Ollama local)",
+      "model": "qwen3:4b",
+      "hosting": "local",
+      "api_base": "http://127.0.0.1:11434/v1",
+      "api_key_env": null,
+      "default_params": {
+        "temperature": 0,
+        "max_tokens": 256,
+        "top_p": 1
+      },
+      "enabled": true,
+      "free_tier_only": true,
+      "timeout_seconds": 120,
+      "notes": "Local Ollama model (qwen3:4b, Q4_K_M). Requires Ollama running at 127.0.0.1:11434. No API key."
+    },
+    {
+      "id": "ollama_gemma3_4b",
+      "provider": "ollama",
+      "display_name": "Gemma3 4B (Ollama local)",
+      "model": "gemma3:4b",
+      "hosting": "local",
+      "api_base": "http://127.0.0.1:11434/v1",
+      "api_key_env": null,
+      "default_params": {
+        "temperature": 0,
+        "max_tokens": 256,
+        "top_p": 1
+      },
+      "enabled": true,
+      "free_tier_only": true,
+      "timeout_seconds": 120,
+      "notes": "Local Ollama model (gemma3:4b, Q4_K_M). Requires Ollama running at 127.0.0.1:11434. No API key."
+    }
+  ]
+}

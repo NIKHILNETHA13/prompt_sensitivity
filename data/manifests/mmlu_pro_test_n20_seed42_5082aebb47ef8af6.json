@@ -1,0 +1,652 @@
+{
+  "manifest_id": "mmlu_pro_test_n20_seed42_5082aebb47ef8af6",
+  "created_at": "2026-11-15T16:09:14+00:00",
+  "dataset_key": "mmlu_pro",
+  "dataset_name": "MMLU-Pro",
+  "hf_path": "TIGER-Lab/MMLU-Pro",
+  "hf_config": null,
+  "split": "test",
+  "task_type": "multiple_choice",
+  "answer_format": "single option label/index (A-J / 0-9 depending on representation)",
+  "selection": {
+    "method": "seeded_shuffle_take_n",
+    "seed": 42,
+    "n_questions": 20,
+    "total_in_split": 12032,
+    "source_indices": [
+      9830,
+      4946,
+      6900,
+      481,
+      1405,
+      3199,
+      399,
+      6405,
+      7379,
+      2736,
+      8299,
+      11265,
+      2400,
+      612,
+      4994,
+      8741,
+      2961,
+      11888,
+      10141,
+      8614
+    ]
+  },
+  "question_ids": [
+    "10024",
+    "5088",
+    "7070",
+    "556",
+    "1496",
+    "3320",
+    "473",
+    "6570",
+    "7562",
+    "2854",
+    "8486",
+    "11489",
+    "2503",
+    "688",
+    "5136",
+    "8930",
+    "3079",
+    "12113",
+    "10343",
+    "8802"
+  ],
+  "validation": {
+    "schema_valid": true,
+    "missing_required_fields": [],
+    "sample_checked": 50,
+    "sample_bad_rows": 0,
+    "num_records": 12032
+  },
+  "provenance": {
+    "provider": "huggingface_datasets",
+    "hf_path": "TIGER-Lab/MMLU-Pro",
+    "hf_config": null,
+    "split": "test",
+    "num_rows": 12032,
+    "fields": [
+      "question_id",
+      "question",
+      "options",
+      "answer",
+      "answer_index",
+      "cot_content",
+      "category",
+      "src"
+    ],
+    "dataset_version": "0.0.0",
+    "description": "",
+    "homepage": "",
+    "license": "",
+    "citation": "",
+    "fingerprint": "0072dd0a32d256fc"
+  },
+  "items": [
+    {
+      "subset_index": 0,
+      "source_index": 9830,
+      "question_id": "10024",
+      "question": "What is the available energy for the \\alpha decay of Po^210 ?",
+      "reference_answer": "I",
+      "record": {
+        "question_id": 10024,
+        "question": "What is the available energy for the \\alpha decay of Po^210 ?",
+        "options": [
+          "5.80 MeV",
+          "6.50 MeV",
+          "4.90MeV",
+          "4.50 MeV",
+          "6.10MeV",
+          "5.30 MeV",
+          "6.00 MeV",
+          "5.00MeV",
+          "5.40MeV",
+          "4.70 MeV"
+        ],
+        "answer": "I",
+        "answer_index": 8,
+        "cot_content": "",
+        "category": "physics",
+        "src": "stemez-Physics"
+      }
+    },
+    {
+      "subset_index": 1,
+      "source_index": 4946,
+      "question_id": "5088",
+      "question": "What is the percentage of children aged 13-15 in China who reported being in a physical fight at school, one or more times during the past 12 months as of 2015?",
+      "reference_answer": "E",
+      "record": {
+        "question_id": 5088,
+        "question": "What is the percentage of children aged 13-15 in China who reported being in a physical fight at school, one or more times during the past 12 months as of 2015?",
+        "options": [
+          "89%",
+          "9%",
+          "29%",
+          "69%",
+          "19%",
+          "39%",
+          "59%",
+          "49%",
+          "79%",
+          "99%"
+        ],
+        "answer": "E",
+        "answer_index": 4,
+        "cot_content": "",
+        "category": "other",
+        "src": "ori_mmlu-global_facts"
+      }
+    },
+    {
+      "subset_index": 2,
+      "source_index": 6900,
+      "question_id": "7070",
+      "question": "What is meant by the marginal product of aproductive factor?",
+      "reference_answer": "D",
+      "record": {
+        "question_id": 7070,
+        "question": "What is meant by the marginal product of aproductive factor?",
+        "options": [
+          "The total output produced by a single unit of a factor",
+          "The increase in total cost when one more unit of a factor is employed, holding all other factors constant",
+          "The cost of producing an additional unit of output",
+          "The amount by which total output increases due to the addition of one unit of a given factor while the amount used of other factors of production remains unchanged",
+          "The revenue generated from selling the output produced by an additional unit of a factor",
+          "The ratio of total output to the number of units of a factor used",
+          "The added value of a unit of output",
+          "The average output produced by all units of a factor",
+          "The decrease in total output when one unit of a factor is removed",
+          "The profit earned from the production of one more unit of output using an additional unit of a factor"
+        ],
+        "answer": "D",
+        "answer_index": 3,
+        "cot_content": "",
+        "category": "economics",
+        "src": "stemez-Economics"
+      }
+    },
+    {
+      "subset_index": 3,
+      "source_index": 481,
+      "question_id": "556",
+      "question": "A factory can produce 699 units of type I automobile suspension struts in an hour (using a new machine) at an average cost of $1.20 per unit. It also can produce type Y struts from the machine (30 per hr.) at a cost of $1.30 per unit. Each 24 hour production day has a budget of $4,005. The factory wants to produce as many type Y struts as possible, but has a quota of 2,700 type I struts per day. (i) How many type Y struts are produced daily? (ii) Is the factory's budget sufficient?",
+      "reference_answer": "G",
+      "record": {
+        "question_id": 556,
+        "question": "A factory can produce 699 units of type I automobile suspension struts in an hour (using a new machine) at an average cost of $1.20 per unit. It also can produce type Y struts from the machine (30 per hr.) at a cost of $1.30 per unit. Each 24 hour production day has a budget of $4,005. The factory wants to produce as many type Y struts as possible, but has a quota of 2,700 type I struts per day. (i) How many type Y struts are produced daily? (ii) Is the factory's budget sufficient?",
+        "options": [
+          "(i) 600, (ii) Yes",
+          "(i) 585, (ii) No",
+          "(i) 600, (ii) No",
+          "(i) 720, (ii) Yes",
+          "(i) 450, (ii) Yes",
+          "(i) 720, (ii) No",
+          "(i) 585, (ii) Yes",
+          "(i) 570, (ii) No",
+          "(i) 570, (ii) Yes",
+          "(i) 450, (ii) No"
+        ],
+        "answer": "G",
+        "answer_index": 6,
+        "cot_content": "",
+        "category": "business",
+        "src": "stemez-Business"
+      }
+    },
+    {
+      "subset_index": 4,
+      "source_index": 1405,
+      "question_id": "1496",
+      "question": "One afternoon, a pilot was flying a small airplane when it suddenly ran out of gas. As he was coming in for an emergency landing, the plane crossed into a neighboring state at a very low altitude. At this time, a 9-year-old boy was walking to school when he was struck and injured by an object, which may have fallen from the plane. In federal court, a negligence suit was brought against the pilot by the father of the boy for his son. Accompanied by his father, the boy had visited an attorney for preliminary discussions regarding the case. However, the father did not retain the attorney to represent his son in the lawsuit. Instead, the father hired another lawyer to handle the case. At trial, the pilot's attorney calls the consulting attorney to testify what the boy had said to him regarding his physical condition during the consultation that the attorney had had with the boy and his father. The attorney's testimony is",
+      "reference_answer": "C",
+      "record": {
+        "question_id": 1496,
+        "question": "One afternoon, a pilot was flying a small airplane when it suddenly ran out of gas. As he was coming in for an emergency landing, the plane crossed into a neighboring state at a very low altitude. At this time, a 9-year-old boy was walking to school when he was struck and injured by an object, which may have fallen from the plane. In federal court, a negligence suit was brought against the pilot by the father of the boy for his son. Accompanied by his father, the boy had visited an attorney for preliminary discussions regarding the case. However, the father did not retain the attorney to represent his son in the lawsuit. Instead, the father hired another lawyer to handle the case. At trial, the pilot's attorney calls the consulting attorney to testify what the boy had said to him regarding his physical condition during the consultation that the attorney had had with the boy and his father. The attorney's testimony is",
+        "options": [
+          "admissible, because the father did not retain the consulting attorney, thus nullifying any privilege.",
+          "inadmissible, because it was a statement of physical condition not made for the purpose of obtaining medical treatment.",
+          "inadmissible, because the attorney-client privilege prevents such a breach of confidential communications.",
+          "inadmissible, because the attorney-client privilege is maintained even if a different attorney is hired.",
+          "admissible, because the lawsuit makes all previous communications related to the case public.",
+          "admissible, because the boy was not the attorney's client, only the father was.",
+          "admissible, because there is no privilege of confidentiality when a person other than the client is present at the attorney-client consultation.",
+          "admissible, because the attorney-client privilege was waived by the filing of the lawsuit.",
+          "inadmissible, because the consultation was preliminary and does not constitute a formal attorney-client relationship.",
+          "inadmissible, because the boy is a minor and cannot legally waive his rights to attorney-client privilege."
+        ],
+        "answer": "C",
+        "answer_index": 2,
+        "cot_content": "",
+        "category": "law",
+        "src": "ori_mmlu-professional_law"
+      }
+    },
+    {
+      "subset_index": 5,
+      "source_index": 3199,
+      "question_id": "3320",
+      "question": "Explain how a \"Skinner box\" can be used in operant conditioning.",
+      "reference_answer": "D",
+      "record": {
+        "question_id": 3320,
+        "question": "Explain how a \"Skinner box\" can be used in operant conditioning.",
+        "options": [
+          "Skinner box automatically trains animals to perform complex tasks without reinforcement",
+          "Skinner box is a tool for enhancing the cognitive abilities of animals through exposure to various puzzles",
+          "Skinner box is used for memory exercises",
+          "Skinner box is used in operant conditioning to reward or punish a behavior, thereby increasing or decreasing the probability of its occurrence.",
+          "Skinner box is a punishment device",
+          "Skinner box is a tool for sensory deprivation",
+          "Skinner box is primarily used for classical conditioning involving involuntary behaviors",
+          "Skinner box is designed to study the natural habitat behaviors of animals",
+          "Skinner box is a device that measures the intelligence quotient (IQ) of animals",
+          "Skinner box is used to observe the effects of different drugs on behavior without any reinforcement contingencies"
+        ],
+        "answer": "D",
+        "answer_index": 3,
+        "cot_content": "",
+        "category": "biology",
+        "src": "stemez-Biology"
+      }
+    },
+    {
+      "subset_index": 6,
+      "source_index": 399,
+      "question_id": "473",
+      "question": "A store sells two items for $10 each. One item costs $5.25, while the other costs $6.50. What ratio of items at each price must be purchased in order to have an average markup based on the selling price of 40%?",
+      "reference_answer": "D",
+      "record": {
+        "question_id": 473,
+        "question": "A store sells two items for $10 each. One item costs $5.25, while the other costs $6.50. What ratio of items at each price must be purchased in order to have an average markup based on the selling price of 40%?",
+        "options": [
+          "3 to 1",
+          "4 to 3",
+          "1 to 2",
+          "3 to 2",
+          "2 to 3",
+          "2 to 5",
+          "1 to 4",
+          "1 to 3",
+          "4 to 1",
+          "5 to 3"
+        ],
+        "answer": "D",
+        "answer_index": 3,
+        "cot_content": "",
+        "category": "business",
+        "src": "stemez-Business"
+      }
+    },
+    {
+      "subset_index": 7,
+      "source_index": 6405,
+      "question_id": "6570",
+      "question": "The following amino acids are all essential components of the diet:\n",
+      "reference_answer": "A",
+      "record": {
+        "question_id": 6570,
+        "question": "The following amino acids are all essential components of the diet:\n",
+        "options": [
+          "leucine, methionine and threonine",
+          "leucine, cysteine and glycine",
+          "proline, tyrosine and serine",
+          "valine, glycine and arginine",
+          "methionine, serine and tyrosine",
+          "isoleucine, alanine and glycine",
+          "lysine, tyrosine and cysteine",
+          "aspartate, valine and threonine",
+          "lysine, proline and arginine"
+        ],
+        "answer": "A",
+        "answer_index": 0,
+        "cot_content": "",
+        "category": "health",
+        "src": "ori_mmlu-nutrition"
+      }
+    },
+    {
+      "subset_index": 8,
+      "source_index": 7379,
+      "question_id": "7562",
+      "question": "A balance of payments deficit means that a country has",
+      "reference_answer": "E",
+      "record": {
+        "question_id": 7562,
+        "question": "A balance of payments deficit means that a country has",
+        "options": [
+          "taken in more money than it has sent abroad.",
+          "decreased its national income.",
+          "reduced its national debt.",
+          "exported and imported goods at an equal rate.",
+          "lowered its official reserve position.",
+          "increased its national income.",
+          "increased its official reserve position.",
+          "exported more than it has imported.",
+          "imported more than it has exported.",
+          "increased its national debt."
+        ],
+        "answer": "E",
+        "answer_index": 4,
+        "cot_content": "",
+        "category": "economics",
+        "src": "ori_mmlu-high_school_macroeconomics"
+      }
+    },
+    {
+      "subset_index": 9,
+      "source_index": 2736,
+      "question_id": "2854",
+      "question": "How does energy release in combustion differ fromenergy releasein aerobic respiration?",
+      "reference_answer": "A",
+      "record": {
+        "question_id": 2854,
+        "question": "How does energy release in combustion differ fromenergy releasein aerobic respiration?",
+        "options": [
+          "Combustion releases energy rapidly as heat which would destroy a cell. In contrast, aerobic respiration releases energy sequentially in small packets, transforming and storing it in the form of ATP, preventing damage to the cell.",
+          "Both release energy rapidly",
+          "Combustion releases energy in small packets",
+          "Combustion is a type of aerobic respiration that occurs in specialized cell organelles",
+          "Aerobic respiration requires oxygen to release energy, while combustion does not require oxygen",
+          "Aerobic respiration releases all energy as heat",
+          "Combustion can occur in both living cells and non-living matter, while aerobic respiration only occurs in living cells",
+          "Combustion releases energy without producing any by-products, while aerobic respiration produces carbon dioxide and water as by-products",
+          "Aerobic respiration releases energy in the form of light, whereas combustion does not produce light",
+          "Aerobic respiration releases energy only in the presence of enzymes, while combustion does not involve enzymes"
+        ],
+        "answer": "A",
+        "answer_index": 0,
+        "cot_content": "",
+        "category": "biology",
+        "src": "stemez-Biology"
+      }
+    },
+    {
+      "subset_index": 10,
+      "source_index": 8299,
+      "question_id": "8486",
+      "question": "Find $-\\dfrac{1}{-3}\\cdot\\cfrac{1}{~\\frac{1}{-3}~}.$",
+      "reference_answer": "H",
+      "record": {
+        "question_id": 8486,
+        "question": "Find $-\\dfrac{1}{-3}\\cdot\\cfrac{1}{~\\frac{1}{-3}~}.$",
+        "options": [
+          "3",
+          "-1/3",
+          "1/3",
+          "2",
+          "2/3",
+          "-2",
+          "0",
+          "-1",
+          "1",
+          "-3"
+        ],
+        "answer": "H",
+        "answer_index": 7,
+        "cot_content": "",
+        "category": "math",
+        "src": "ori_mmlu-high_school_mathematics"
+      }
+    },
+    {
+      "subset_index": 11,
+      "source_index": 11265,
+      "question_id": "11489",
+      "question": "For a 40k resistor at a room temperature of 27°C, find the rmsthermal noise voltage for the following bandwidth range (a) 0 to 10 kHz and (b) 10 kHz to 25 kHz",
+      "reference_answer": "D",
+      "record": {
+        "question_id": 11489,
+        "question": "For a 40k resistor at a room temperature of 27°C, find the rmsthermal noise voltage for the following bandwidth range (a) 0 to 10 kHz and (b) 10 kHz to 25 kHz",
+        "options": [
+          "2.57 × 10^-6 volts_rms and 4.15 × 10^-6 volts_rms",
+          "3.57 × 10^-6 volts_rms and 3.15 × 10^-6 volts_rms",
+          "2.57 × 10^-6 volts_rms and 1.15 × 10^-6 volts_rms",
+          "2.57 × 10^-6 voltsrms and 3.15 × 10^-6 voltsrms",
+          "2.07 × 10^-6 volts_rms and 2.65 × 10^-6 volts_rms",
+          "2.57 × 10^-6 voltsrms and 2.15 × 10^-6 voltsrms",
+          "1.57 × 10^-6 voltsrms and 2.15 × 10^-6 voltsrms",
+          "4.57 × 10^-6 volts_rms and 5.15 × 10^-6 volts_rms",
+          "1.57 × 10^-6 volts_rms and 3.15 × 10^-6 volts_rms",
+          "3.57 × 10^-6 voltsrms and 4.15 × 10^-6 voltsrms"
+        ],
+        "answer": "D",
+        "answer_index": 3,
+        "cot_content": "",
+        "category": "engineering",
+        "src": "stemez-ElectronicCommunications"
+      }
+    },
+    {
+      "subset_index": 12,
+      "source_index": 2400,
+      "question_id": "2503",
+      "question": "The items for 2 machinist proficiency test have been based on 2 job analysis of machinists in 50 plants, each employing five or more machinists doing comparable work. Such 2 procedure would contribute directly to the test's",
+      "reference_answer": "J",
+      "record": {
+        "question_id": 2503,
+        "question": "The items for 2 machinist proficiency test have been based on 2 job analysis of machinists in 50 plants, each employing five or more machinists doing comparable work. Such 2 procedure would contribute directly to the test's",
+        "options": [
+          "face validity",
+          "concurrent validity",
+          "internal validity",
+          "criterion validity",
+          "convergent validity",
+          "construct validity",
+          "empirical validity",
+          "predictive validity",
+          "discriminant validity",
+          "content validity"
+        ],
+        "answer": "J",
+        "answer_index": 9,
+        "cot_content": "",
+        "category": "psychology",
+        "src": "ori_mmlu-professional_psychology"
+      }
+    },
+    {
+      "subset_index": 13,
+      "source_index": 612,
+      "question_id": "688",
+      "question": " Individuals become completely immersed in their environment and actively participate so that they affect actual performances or occurrences in the environment. This is referred to as:",
+      "reference_answer": "C",
+      "record": {
+        "question_id": 688,
+        "question": " Individuals become completely immersed in their environment and actively participate so that they affect actual performances or occurrences in the environment. This is referred to as:",
+        "options": [
+          "Entertainment realm.",
+          "Simulation realm.",
+          "Escapist realm.",
+          "Immersive realm.",
+          "Realistic realm.",
+          "Participatory realm.",
+          "Educational realm.",
+          "Interactive realm.",
+          "Aesthetic realm.",
+          "Experiential realm."
+        ],
+        "answer": "C",
+        "answer_index": 2,
+        "cot_content": "",
+        "category": "business",
+        "src": "ori_mmlu-marketing"
+      }
+    },
+    {
+      "subset_index": 14,
+      "source_index": 4994,
+      "question_id": "5136",
+      "question": "What two elements do the planning models of Hendrix (2002), Kendall (1999), Merston (1963) and Parkinson and Ekachai (2006) have in common?",
+      "reference_answer": "D",
+      "record": {
+        "question_id": 5136,
+        "question": "What two elements do the planning models of Hendrix (2002), Kendall (1999), Merston (1963) and Parkinson and Ekachai (2006) have in common?",
+        "options": [
+          "Evaluation and implementation",
+          "Research and strategy",
+          "Implementation and research",
+          "Research and evaluation",
+          "Strategy and evaluation",
+          "Objectives and implementation",
+          "Strategy and implementation",
+          "Strategy and objectives",
+          "Strategy and research",
+          "Evaluation and objectives"
+        ],
+        "answer": "D",
+        "answer_index": 3,
+        "cot_content": "",
+        "category": "other",
+        "src": "ori_mmlu-public_relations"
+      }
+    },
+    {
+      "subset_index": 15,
+      "source_index": 8741,
+      "question_id": "8930",
+      "question": "Find the volume of the solid generated when the region bounded by the y-axis, y = e^x, and y = 2 is rotated around the y-axis.",
+      "reference_answer": "J",
+      "record": {
+        "question_id": 8930,
+        "question": "Find the volume of the solid generated when the region bounded by the y-axis, y = e^x, and y = 2 is rotated around the y-axis.",
+        "options": [
+          "4.556",
+          "0.296",
+          "3.998",
+          "0.742",
+          "2.861",
+          "1.052",
+          "2.427",
+          "1.792",
+          "3.789",
+          "0.592"
+        ],
+        "answer": "J",
+        "answer_index": 9,
+        "cot_content": "",
+        "category": "math",
+        "src": "ori_mmlu-high_school_mathematics"
+      }
+    },
+    {
+      "subset_index": 16,
+      "source_index": 2961,
+      "question_id": "3079",
+      "question": "What are some advantages of doing genetics in bacteria and yeastinstead of in larger organisms (i.e.,multicellular eukaryotes)?",
+      "reference_answer": "H",
+      "record": {
+        "question_id": 3079,
+        "question": "What are some advantages of doing genetics in bacteria and yeastinstead of in larger organisms (i.e.,multicellular eukaryotes)?",
+        "options": [
+          "Bacteria and yeast are more complex organisms.",
+          "Bacteria and yeast have longer life cycles, allowing for extended study over time.",
+          "Bacteria and yeast can perform more complex behaviors than multicellular organisms, which makes them better for study.",
+          "Bacteria and yeast have larger genomes, providing more genetic material to work with.",
+          "Bacteria and yeast are less susceptible to genetic diseases, making them more stable for experimentation.",
+          "Bacteria and yeast have a slower rate of mutation.",
+          "Bacteria and yeast do not require ethical considerations when used in experiments.",
+          "Bacteria and yeast grow quickly, inexpensively, in a small space and have a high probability of mutation. Prokaryotes are haploid, making single inactivation more likely. Yeast are eukaryotic, closely related to multicellular animals and plants, and can be grown in either the haploid or diploid state.",
+          "Bacteria and yeast have a lower rate of genetic recombination, making genetic mapping simpler.",
+          "Bacteria and yeast are easier to maintain in a lab."
+        ],
+        "answer": "H",
+        "answer_index": 7,
+        "cot_content": "",
+        "category": "biology",
+        "src": "stemez-Genetics"
+      }
+    },
+    {
+      "subset_index": 17,
+      "source_index": 11888,
+      "question_id": "12113",
+      "question": "A rectangular section of a porous solid 0.5 in. thick is submergedin 100 % ethanol. The voids of the solid compose50 % of its volume. The solid is removed from the ethanolafter thorough soaking and placed in an agitated tankof water at 80°F. Only molecular diffusion occurs in the pores, and the diffusivity inside the pores is approximately onetenth of its value outside the solid. What length of timeis requiredfor the mass fraction of ethanol at the center of the solidto drop to 0.008? Assume the concentration of ethanol inthe water phase is always zero.",
+      "reference_answer": "G",
+      "record": {
+        "question_id": 12113,
+        "question": "A rectangular section of a porous solid 0.5 in. thick is submergedin 100 % ethanol. The voids of the solid compose50 % of its volume. The solid is removed from the ethanolafter thorough soaking and placed in an agitated tankof water at 80°F. Only molecular diffusion occurs in the pores, and the diffusivity inside the pores is approximately onetenth of its value outside the solid. What length of timeis requiredfor the mass fraction of ethanol at the center of the solidto drop to 0.008? Assume the concentration of ethanol inthe water phase is always zero.",
+        "options": [
+          "1.00 min",
+          "4.00 min",
+          "0.10 min",
+          "0.50 min",
+          "3.00 min",
+          "0.75 min",
+          "0.126 min",
+          "0.25 min",
+          "2.00 min",
+          "1.50 min"
+        ],
+        "answer": "G",
+        "answer_index": 6,
+        "cot_content": "",
+        "category": "engineering",
+        "src": "stemez-TransportPhenomena"
+      }
+    },
+    {
+      "subset_index": 18,
+      "source_index": 10141,
+      "question_id": "10343",
+      "question": "Find the shortest path between the $(x, y, z)$ points $(0,-1,0)$ and $(0,1,0)$ on the conical surface $z=1-\\sqrt{x^2+y^2}$. What is the length of the path? Note: this is the shortest mountain path around a volcano.",
+      "reference_answer": "A",
+      "record": {
+        "question_id": 10343,
+        "question": "Find the shortest path between the $(x, y, z)$ points $(0,-1,0)$ and $(0,1,0)$ on the conical surface $z=1-\\sqrt{x^2+y^2}$. What is the length of the path? Note: this is the shortest mountain path around a volcano.",
+        "options": [
+          "$2 \\sqrt{2} \\sin \\frac{\\pi}{2 \\sqrt{2}}$",
+          "$2 \\sqrt{2} \\cos \\frac{\\pi}{\\sqrt{2}}$",
+          "$2 \\pi \\sin \\frac{\\pi}{4}$",
+          "$2 \\sqrt{2} \\tan \\frac{\\pi}{2 \\sqrt{2}}$",
+          "$\\frac{\\pi}{2} \\tan \\frac{\\pi}{2 \\sqrt{2}}$",
+          "$\\pi \\sqrt{2}$",
+          "$2 \\sqrt{2} \\sin \\frac{\\pi}{\\sqrt{2}}$",
+          "$2 \\sqrt{2} \\cos \\frac{\\pi}{2 \\sqrt{2}}$",
+          "$4 \\sin \\frac{\\pi}{4}$",
+          "$2 \\sqrt{2} \\tan \\frac{\\pi}{\\sqrt{2}}$"
+        ],
+        "answer": "A",
+        "answer_index": 0,
+        "cot_content": "",
+        "category": "physics",
+        "src": "scibench-class"
+      }
+    },
+    {
+      "subset_index": 19,
+      "source_index": 8614,
+      "question_id": "8802",
+      "question": "Balloons come in packages of 8. If you need 42 balloons, how many packages should you buy?",
+      "reference_answer": "C",
+      "record": {
+        "question_id": 8802,
+        "question": "Balloons come in packages of 8. If you need 42 balloons, how many packages should you buy?",
+        "options": [
+          "5",
+          "12",
+          "6",
+          "7",
+          "9",
+          "11",
+          "8",
+          "42",
+          "4",
+          "10"
+        ],
+        "answer": "C",
+        "answer_index": 2,
+        "cot_content": "",
+        "category": "math",
+        "src": "ori_mmlu-elementary_mathematics"
+      }
+    }
+  ]
+}

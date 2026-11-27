@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-11-15T17:26:30+00:00",
+  "planned_cells": 200,
+  "completed_cells": 12,
+  "ok": 11,
+  "errors": 1,
+  "pending": 188,
+  "by_model": {
+    "gemini_flash": {
+      "total": 7,
+      "ok": 6,
+      "error": 1,
+      "avg_latency_ms": 2009.391
+    },
+    "groq_gpt_oss_20b": {
+      "total": 5,
+      "ok": 5,
+      "error": 0,
+      "avg_latency_ms": 695.088
+    }
+  }
+}

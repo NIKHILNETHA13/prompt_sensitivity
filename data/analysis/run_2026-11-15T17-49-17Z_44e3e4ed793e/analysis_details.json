@@ -1,0 +1,181 @@
+{
+  "run_id": "run_2026-11-15T17-49-17Z_44e3e4ed793e",
+  "by_model_prompt_counts": {
+    "groq_gpt_oss_20b": {
+      "P0_BASE": {
+        "correct": 11,
+        "incorrect": 1,
+        "unscorable": 8,
+        "scored": 12,
+        "total": 20,
+        "accuracy": 0.9166666666666666,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6461140782014047,
+          "high": 0.9851352905492264,
+          "z": 1.96
+        }
+      },
+      "P1_REPHRASE": {
+        "correct": 11,
+        "incorrect": 1,
+        "unscorable": 8,
+        "scored": 12,
+        "total": 20,
+        "accuracy": 0.9166666666666666,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6461140782014047,
+          "high": 0.9851352905492264,
+          "z": 1.96
+        }
+      },
+      "P2_STRUCTURED": {
+        "correct": 6,
+        "incorrect": 1,
+        "unscorable": 13,
+        "scored": 7,
+        "total": 20,
+        "accuracy": 0.8571428571428571,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.4868654966809701,
+          "high": 0.9743210440510252,
+          "z": 1.96
+        }
+      },
+      "P3_COT_CUE": {
+        "correct": 5,
+        "incorrect": 1,
+        "unscorable": 14,
+        "scored": 6,
+        "total": 20,
+        "accuracy": 0.8333333333333334,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.43649056343635395,
+          "high": 0.9699474141282697,
+          "z": 1.96
+        }
+      },
+      "P4_OUTPUT_FORMAT": {
+        "correct": 12,
+        "incorrect": 0,
+        "unscorable": 8,
+        "scored": 12,
+        "total": 20,
+        "accuracy": 1.0,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.7574992425007574,
+          "high": 1.0,
+          "z": 1.96
+        }
+      }
+    },
+    "ollama_gemma3_4b": {
+      "P0_BASE": {
+        "correct": 12,
+        "incorrect": 1,
+        "unscorable": 7,
+        "scored": 13,
+        "total": 20,
+        "accuracy": 0.9230769230769231,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6668546607175265,
+          "high": 0.9862899336203037,
+          "z": 1.96
+        }
+      },
+      "P1_REPHRASE": {
+        "correct": 16,
+        "incorrect": 3,
+        "unscorable": 1,
+        "scored": 19,
+        "total": 20,
+        "accuracy": 0.8421052631578947,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6243407235682331,
+          "high": 0.9447962896007217,
+          "z": 1.96
+        }
+      },
+      "P2_STRUCTURED": {
+        "correct": 13,
+        "incorrect": 4,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.7647058823529411,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.5273775411082839,
+          "high": 0.9044511092832406,
+          "z": 1.96
+        }
+      },
+      "P3_COT_CUE": {
+        "correct": 15,
+        "incorrect": 2,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.8823529411764706,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6566315750229009,
+          "high": 0.967120919987079,
+          "z": 1.96
+        }
+      },
+      "P4_OUTPUT_FORMAT": {
+        "correct": 16,
+        "incorrect": 1,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.9411764705882353,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.730174547964372,
+          "high": 0.9895398693548358,
+          "z": 1.96
+        }
+      }
+    }
+  },
+  "rank_vectors": {
+    "P0_BASE": {
+      "ollama_gemma3_4b": 1,
+      "groq_gpt_oss_20b": 2
+    },
+    "P1_REPHRASE": {
+      "groq_gpt_oss_20b": 1,
+      "ollama_gemma3_4b": 2
+    },
+    "P2_STRUCTURED": {
+      "groq_gpt_oss_20b": 1,
+      "ollama_gemma3_4b": 2
+    },
+    "P3_COT_CUE": {
+      "ollama_gemma3_4b": 1,
+      "groq_gpt_oss_20b": 2
+    },
+    "P4_OUTPUT_FORMAT": {
+      "groq_gpt_oss_20b": 1,
+      "ollama_gemma3_4b": 2
+    }
+  }
+}

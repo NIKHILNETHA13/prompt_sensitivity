@@ -1,0 +1,229 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIML-141 | Prompt Sensitivity Platform</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="b1">AIML-141</div><div class="b2">Prompt Sensitivity</div></div>
+      <nav>
+        <a href="#dashboard" class="nav active" data-page="dashboard">Dashboard</a>
+        <a href="#datasets" class="nav" data-page="datasets">Datasets</a>
+        <a href="#models" class="nav" data-page="models">Models</a>
+        <a href="#prompts" class="nav" data-page="prompts">Prompts</a>
+        <a href="#experiments" class="nav" data-page="experiments">Experiments</a>
+        <a href="#evaluation" class="nav" data-page="evaluation">Evaluation</a>
+        <a href="#analysis" class="nav" data-page="analysis">Analysis</a>
+      </nav>
+      <div class="sidefoot"><span class="badge">Stage 1-8</span><span id="api-pill" class="pill muted">APIâ€¦</span></div>
+    </aside>
+    <main class="main">
+      <header class="top"><div><h1 id="title">Dashboard</h1><p id="subtitle" class="muted">LLM evaluation with prompt sensitivity quantification</p></div></header>
+
+      <section id="page-dashboard" class="page active">
+        <div class="cards">
+          <div class="card"><div class="lbl">Datasets</div><div class="val" id="c-ds">4</div><div class="muted">GSM8K, MMLU-Pro, ARC, IFEval</div></div>
+          <div class="card"><div class="lbl">Models</div><div class="val" id="c-models">0</div><div class="muted">Stage 3 hosted (Gemini/Groq)</div></div>
+          <div class="card"><div class="lbl">Experiments</div><div class="val">0</div><div class="muted">Real runs only</div></div>
+          <div class="card"><div class="lbl">Responses</div><div class="val">0</div><div class="muted">No fabricated data</div></div>
+        </div>
+        <div class="panel"><h3>System</h3><pre id="sys" class="code">Loadingâ€¦</pre></div>
+        <div class="panel"><h3>Roadmap</h3>
+          <ul class="list">
+            <li class="done">Stage 1: Foundation (FastAPI, config, UI)</li>
+            <li class="done">Stage 2: Dataset management (4 benchmarks, manifests)</li>
+            <li class="done">Stage 3: Hosted LLMs (Gemini, Groq, free tier)</li>
+            <li class="done">Stage 4: Local LLMs (Ollama Qwen/Gemma)</li>
+            <li class="done">Stage 5: Prompt variations (5 controlled)</li>
+            <li class="done">Stage 6: Experiment execution</li>
+            <li class="done">Stage 7: Answer evaluation</li>
+            <li class="done">Stage 8: Sensitivity & ranking analysis</li>
+            <li>Stage 9: PostgreSQL, reliability, reproducibility</li>
+            <li>Stage 10: Final product & reports</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="page-datasets" class="page">
+        <div class="notice">Datasets load dynamically from Hugging Face on first use (cached locally). <b>Approx. download:</b> GSM8K ~5-10MB, MMLU-Pro ~30-60MB, ARC-Challenge ~1-5MB, IFEval ~1MB. Zero-cost/public sources; verify licenses. No invented questions/answers.</div>
+        <div class="grid2">
+          <div class="panel">
+            <div class="row between"><h3>Registered Datasets</h3><button id="btn-ds" class="btn">Refresh</button></div>
+            <div id="ds-list" class="muted">Load to view.</div>
+          </div>
+          <div class="panel">
+            <h3>Inspect / Validate</h3>
+            <div class="row wrap">
+              <label>Dataset <select id="ds-key"></select></label>
+              <label>Split <select id="ds-split"></select></label>
+              <button id="btn-info" class="btn">Load Info</button>
+            </div>
+            <pre id="ds-info" class="code small">â€”</pre>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="panel">
+            <h3>Browse Questions (real data)</h3>
+            <div class="row wrap">
+              <label>N <input id="samp-n" type="number" value="10" min="1" max="50"/></label>
+              <label>Seed <input id="samp-seed" type="number" value="42"/></label>
+              <button id="btn-sample" class="btn">Fetch Sample</button>
+            </div>
+            <div id="ds-sample" class="muted">â€”</div>
+          </div>
+          <div class="panel">
+            <h3>Reproducible Subset Manifest</h3>
+            <div class="row wrap">
+              <label>N questions <input id="man-n" type="number" value="20" min="1" max="200"/></label>
+              <label>Seed <input id="man-seed" type="number" value="42"/></label>
+              <button id="btn-man" class="btn">Create Manifest</button>
+            </div>
+            <pre id="man-out" class="code small">â€”</pre>
+            <div class="row between"><h4>Saved Manifests</h4><button id="btn-mans" class="btn sm">Refresh</button></div>
+            <div id="man-list" class="muted">â€”</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-models" class="page">
+        <div class="notice"><b>Stage 3 - Hosted LLM Integration (free tier only).</b> Configure and test real providers. Gemini uses <code>x-goog-api-key</code> header; Groq uses OpenAI-compatible chat completions. No mock results are stored as research evidence. Never commit <code>.env</code> keys.</div>
+        <div class="grid2">
+          <div class="panel">
+            <div class="row between"><h3>Registered Models</h3><button id="btn-models" class="btn">Refresh</button></div>
+            <div id="models-list" class="muted">Load to view.</div>
+            <div class="muted" style="margin-top:8px;font-size:.85rem">Config: <span id="models-cfg-path">â€”</span></div>
+          </div>
+          <div class="panel">
+            <h3>Test Real API Call</h3>
+            <div class="row wrap">
+              <label>Model <select id="model-test-id"></select></label>
+            </div>
+            <label style="margin-top:8px;display:block">Prompt <textarea id="model-test-prompt" rows="4" style="width:100%">Reply with the word: pong</textarea></label>
+            <div class="row wrap" style="margin-top:8px">
+              <button id="btn-model-test" class="btn">Run Test</button>
+              <span class="muted" style="font-size:.85rem">Sends a real request (uses quota). 429/quota errors are reported; no auto-retry loops.</span>
+            </div>
+            <pre id="model-test-out" class="code small">â€”</pre>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Integration Notes</h3>
+          <ul class="list">
+            <li><b>Gemini:</b> set <code>GEMINI_API_KEY</code> in <code>.env</code>. Verified model candidate: <code>gemini-2.5-flash</code>.</li>
+            <li><b>Groq:</b> set <code>GROQ_API_KEY</code> in <code>.env</code> and enable/verify a free-tier model ID before testing.</li>
+            <li><b>OpenAI:</b> excluded by default (429/quota, paid risk). Do not use for zero-cost runs.</li>
+            <li><b>Security:</b> rotate any exposed keys immediately; <code>.env</code> must not be committed.</li>
+          </ul>
+        </div>
+      </section>
+
+
+      <section id="page-prompts" class="page">
+        <div class="notice"><b>Stage 5 - Controlled Prompt Variations.</b> Five versioned prompt templates; task/question content held constant, only framing/format varies. No fabricated responses.</div>
+        <div class="panel">
+          <div class="row between"><h3>Prompt Set</h3><button id="btn-prompts" class="btn">Refresh</button></div>
+          <div id="prompts-list" class="muted">Load to view.</div>
+        </div>
+      </section>
+
+      <section id="page-experiments" class="page">
+        <div class="notice"><b>Stage 6 - Experiment Execution (real runs only).</b> Runs manifest Ã— selected models Ã— prompts with frozen params (default temp=0, top_p=1, max_tokens=256). Results saved incrementally to <code>data/experiments/&lt;run_id&gt;/</code> (results.jsonl, meta, summary). 429/quota errors abort to avoid loops; resume supported.</div>
+        <div class="grid2">
+          <div class="panel">
+            <h3>Run Experiment</h3>
+            <div class="row wrap">
+              <label>Manifest <select id="exp-manifest"></select></label>
+              <button id="btn-exp-reload" class="btn sm">Reload options</button>
+            </div>
+            <div style="margin-top:8px"><label>Models (enabled/testable)</label><div id="exp-models" class="muted">Loadingâ€¦</div></div>
+            <div style="margin-top:8px"><label>Prompts</label><div id="exp-prompts" class="muted">Loadingâ€¦</div></div>
+            <div class="row wrap" style="margin-top:8px">
+              <label>temp <input id="exp-temp" type="number" step="0.1" value="0" style="width:80px"/></label>
+              <label>top_p <input id="exp-topp" type="number" step="0.1" value="1" style="width:80px"/></label>
+              <label>max_tokens <input id="exp-maxt" type="number" value="256" style="width:90px"/></label>
+              <label><input id="exp-resume" type="checkbox" checked/> resume</label>
+            </div>
+            <div class="row wrap" style="margin-top:10px">
+              <button id="btn-run-exp" class="btn">Run (real)</button>
+              <span class="muted" style="font-size:.85rem">Sends real requests and uses quota/compute. Local Ollama is free but slower.</span>
+            </div>
+            <pre id="exp-run-out" class="code small">â€”</pre>
+          </div>
+          <div class="panel">
+            <div class="row between"><h3>Runs</h3><button id="btn-runs" class="btn">Refresh</button></div>
+            <div id="runs-list" class="muted">â€”</div>
+            <h4 style="margin-top:12px">Run Details</h4>
+            <div class="row wrap"><label>Run ID <input id="run-id" type="text" placeholder="run_..." style="min-width:260px"/></label><button id="btn-run-get" class="btn sm">Load</button></div>
+            <pre id="run-detail" class="code small">â€”</pre>
+          </div>
+        </div>
+      </section>
+
+
+
+      <section id="page-evaluation" class="page">
+        <div class="notice"><b>Stage 7 - Answer Evaluation.</b> Scores real experiment responses against ground truth/reference answers. Outcomes: CORRECT, INCORRECT, UNSCORABLE. Results saved separately in <code>data/evaluations/&lt;run_id&gt;/</code>; raw experiment data is never modified.</div>
+        <div class="grid2">
+          <div class="panel">
+            <div class="row between"><h3>Evaluate Run</h3><button id="btn-eval-reload" class="btn sm">Reload runs</button></div>
+            <div class="row wrap"><label>Run <select id="eval-run"></select></label></div>
+            <div class="row wrap" style="margin-top:8px"><label><input id="eval-force" type="checkbox"/> force regenerate</label></div>
+            <div class="row wrap" style="margin-top:8px"><button id="btn-run-eval" class="btn">Run Evaluation</button></div>
+            <pre id="eval-run-out" class="code small">—</pre>
+          </div>
+          <div class="panel">
+            <div class="row between"><h3>Saved Evaluations</h3><button id="btn-evals" class="btn">Refresh</button></div>
+            <div id="evals-list" class="muted">—</div>
+            <h4 style="margin-top:12px">Evaluation Details</h4>
+            <div class="row wrap"><label>Run ID <input id="eval-id" type="text" placeholder="run_..." style="min-width:260px"/></label><button id="btn-eval-get" class="btn sm">Load</button></div>
+            <pre id="eval-detail" class="code small">—</pre>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="row between"><h3>Per-Question Results Browser</h3><button id="btn-eval-rows" class="btn">Load Results</button></div>
+          <div class="muted" style="font-size:.85rem;margin-bottom:8px">See which model+prompt was CORRECT/INCORRECT/UNSCORABLE for each question, with expected vs extracted/model answer.</div>
+          <div class="row wrap">
+            <label>Outcome <select id="eval-f-outcome"><option value="">All</option><option value="CORRECT">CORRECT</option><option value="INCORRECT">INCORRECT</option><option value="UNSCORABLE">UNSCORABLE</option></select></label>
+            <label>Model <select id="eval-f-model"><option value="">All models</option></select></label>
+            <label>Prompt <select id="eval-f-prompt"><option value="">All prompts</option></select></label>
+            <label>Search <input id="eval-f-q" type="text" placeholder="question id/text..." style="min-width:180px"/></label>
+          </div>
+          <div id="eval-browser-summary" class="muted" style="margin-top:10px">Load an evaluation run to browse per-question results.</div>
+          <div id="eval-question-summary" style="margin-top:10px"></div>
+          <div id="eval-rows" style="margin-top:10px"></div>
+        </div>
+      </section>
+
+      <section id="page-analysis" class="page">
+        <div class="notice"><b>Stage 8 - Sensitivity & Ranking Analysis.</b> Computes accuracy, mean/variance/std/min/max/range, baseline differences, prompt sensitivity, rankings, ranking reversals, Spearman & Kendall correlations, and Wilson 95% CIs with uncertainty notes. Requires evaluation. Saved separately in <code>data/analysis/&lt;run_id&gt;/</code>.</div>
+        <div class="grid2">
+          <div class="panel">
+            <div class="row between"><h3>Analyze Run</h3><button id="btn-anal-reload" class="btn sm">Reload evals</button></div>
+            <div class="row wrap"><label>Evaluated run <select id="anal-run"></select></label></div>
+            <div class="row wrap" style="margin-top:8px"><label>Baseline prompt <input id="anal-baseline" type="text" value="P0_BASE" style="width:140px"/></label><label><input id="anal-force" type="checkbox"/> force regenerate</label></div>
+            <div class="row wrap" style="margin-top:8px"><button id="btn-run-anal" class="btn">Run Analysis</button></div>
+            <pre id="anal-run-out" class="code small">—</pre>
+          </div>
+          <div class="panel">
+            <div class="row between"><h3>Saved Analyses</h3><button id="btn-anals" class="btn">Refresh</button></div>
+            <div id="anals-list" class="muted">—</div>
+            <h4 style="margin-top:12px">Analysis Details</h4>
+            <div class="row wrap"><label>Run ID <input id="anal-id" type="text" placeholder="run_..." style="min-width:260px"/></label><button id="btn-anal-get" class="btn sm">Load</button></div>
+            <div id="anal-visual" class="muted">Load an analysis to view charts/tables and explanation.</div>
+            <details style="margin-top:10px"><summary class="muted" style="cursor:pointer">Raw JSON</summary><pre id="anal-detail" class="code small">—</pre></details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="/static/js/app.js?v=7"></script>
+</body>
+</html>
+
+

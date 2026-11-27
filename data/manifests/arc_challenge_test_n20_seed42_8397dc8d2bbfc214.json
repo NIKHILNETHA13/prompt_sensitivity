@@ -1,0 +1,607 @@
+{
+  "manifest_id": "arc_challenge_test_n20_seed42_8397dc8d2bbfc214",
+  "created_at": "2026-11-15T16:09:25+00:00",
+  "dataset_key": "arc_challenge",
+  "dataset_name": "ARC-Challenge",
+  "hf_path": "allenai/ai2_arc",
+  "hf_config": "ARC-Challenge",
+  "split": "test",
+  "task_type": "multiple_choice",
+  "answer_format": "option label/key (e.g. A/B/C/D) matched to choices",
+  "selection": {
+    "method": "seeded_shuffle_take_n",
+    "seed": 42,
+    "n_questions": 20,
+    "total_in_split": 1172,
+    "source_indices": [
+      595,
+      716,
+      511,
+      906,
+      148,
+      368,
+      930,
+      121,
+      1031,
+      280,
+      381,
+      314,
+      16,
+      599,
+      614,
+      622,
+      818,
+      263,
+      164,
+      860
+    ]
+  },
+  "question_ids": [
+    "Mercury_SC_410971",
+    "Mercury_SC_414274",
+    "Mercury_7214498",
+    "Mercury_7009555",
+    "Mercury_401699",
+    "Mercury_7057680",
+    "Mercury_7205608",
+    "NYSEDREGENTS_2010_4_4",
+    "ACTAAP_2010_7_3",
+    "CSZ_2009_8_CSZ20740",
+    "Mercury_SC_400579",
+    "VASoL_2007_5_22",
+    "Mercury_7186358",
+    "MCAS_1998_8_24",
+    "Mercury_SC_416169",
+    "Mercury_SC_401142",
+    "MCAS_2006_9_34",
+    "Mercury_400828",
+    "Mercury_SC_413299",
+    "Mercury_SC_407382"
+  ],
+  "validation": {
+    "schema_valid": true,
+    "missing_required_fields": [],
+    "sample_checked": 50,
+    "sample_bad_rows": 0,
+    "num_records": 1172
+  },
+  "provenance": {
+    "provider": "huggingface_datasets",
+    "hf_path": "allenai/ai2_arc",
+    "hf_config": "ARC-Challenge",
+    "split": "test",
+    "num_rows": 1172,
+    "fields": [
+      "id",
+      "question",
+      "choices",
+      "answerKey"
+    ],
+    "dataset_version": "0.0.0",
+    "description": "",
+    "homepage": "",
+    "license": "",
+    "citation": "",
+    "fingerprint": "a4361c3f3e560fcd"
+  },
+  "items": [
+    {
+      "subset_index": 0,
+      "source_index": 595,
+      "question_id": "Mercury_SC_410971",
+      "question": "Cities control the amount of pollution that is allowed to come from cars. How does this most likely help people?",
+      "reference_answer": "A",
+      "record": {
+        "id": "Mercury_SC_410971",
+        "question": "Cities control the amount of pollution that is allowed to come from cars. How does this most likely help people?",
+        "choices": {
+          "text": [
+            "The air stays cleaner.",
+            "Cars can travel at faster speeds.",
+            "The skills of the drivers improve.",
+            "It becomes safer to drive on the roads."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "A"
+      }
+    },
+    {
+      "subset_index": 1,
+      "source_index": 716,
+      "question_id": "Mercury_SC_414274",
+      "question": "Which statement correctly describes a physical characteristic of the Moon?",
+      "reference_answer": "B",
+      "record": {
+        "id": "Mercury_SC_414274",
+        "question": "Which statement correctly describes a physical characteristic of the Moon?",
+        "choices": {
+          "text": [
+            "The Moon is made of hot gases.",
+            "The Moon is covered with many craters.",
+            "The Moon has many bodies of liquid water.",
+            "The Moon has the ability to give off its own light."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "B"
+      }
+    },
+    {
+      "subset_index": 2,
+      "source_index": 511,
+      "question_id": "Mercury_7214498",
+      "question": "Which object in the solar system is orbited by a belt of asteroids?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_7214498",
+        "question": "Which object in the solar system is orbited by a belt of asteroids?",
+        "choices": {
+          "text": [
+            "Pluto",
+            "Saturn",
+            "the Sun",
+            "the Moon"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 3,
+      "source_index": 906,
+      "question_id": "Mercury_7009555",
+      "question": "Light waves that cross from an air medium to a water medium will",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_7009555",
+        "question": "Light waves that cross from an air medium to a water medium will",
+        "choices": {
+          "text": [
+            "be focused into a straight line.",
+            "lose energy and dissipate.",
+            "change length and direction.",
+            "reflect off the water's surface."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 4,
+      "source_index": 148,
+      "question_id": "Mercury_401699",
+      "question": "How many valence electrons does selenium have?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_401699",
+        "question": "How many valence electrons does selenium have?",
+        "choices": {
+          "text": [
+            "3",
+            "5",
+            "6",
+            "8"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 5,
+      "source_index": 368,
+      "question_id": "Mercury_7057680",
+      "question": "As a warm moist air mass moving northward collides with a strong cold air mass moving southward, what observations will most likely be made?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_7057680",
+        "question": "As a warm moist air mass moving northward collides with a strong cold air mass moving southward, what observations will most likely be made?",
+        "choices": {
+          "text": [
+            "Thick fog develops.",
+            "Temperatures increase.",
+            "Clouds begin to form.",
+            "Winds die down."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 6,
+      "source_index": 930,
+      "question_id": "Mercury_7205608",
+      "question": "Chemical weathering occurs when minerals in rocks are changed chemically. Which of these will most likely change the rate of chemical weathering on a rock?",
+      "reference_answer": "B",
+      "record": {
+        "id": "Mercury_7205608",
+        "question": "Chemical weathering occurs when minerals in rocks are changed chemically. Which of these will most likely change the rate of chemical weathering on a rock?",
+        "choices": {
+          "text": [
+            "decrease in air temperature",
+            "increase in rainfall amounts",
+            "slow movement of a glacier",
+            "rapid growth of plant roots"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "B"
+      }
+    },
+    {
+      "subset_index": 7,
+      "source_index": 121,
+      "question_id": "NYSEDREGENTS_2010_4_4",
+      "question": "A toy truck rolls over a smooth surface. If the surface is covered with sand, the truck will most likely roll",
+      "reference_answer": "A",
+      "record": {
+        "id": "NYSEDREGENTS_2010_4_4",
+        "question": "A toy truck rolls over a smooth surface. If the surface is covered with sand, the truck will most likely roll",
+        "choices": {
+          "text": [
+            "slower",
+            "faster",
+            "at the same speed"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "answerKey": "A"
+      }
+    },
+    {
+      "subset_index": 8,
+      "source_index": 1031,
+      "question_id": "ACTAAP_2010_7_3",
+      "question": "A town in northern Arkansas experienced colder than normal temperatures during part of the winter. Which change was most likely responsible for this?",
+      "reference_answer": "A",
+      "record": {
+        "id": "ACTAAP_2010_7_3",
+        "question": "A town in northern Arkansas experienced colder than normal temperatures during part of the winter. Which change was most likely responsible for this?",
+        "choices": {
+          "text": [
+            "A southward dip in the jet stream",
+            "A northward movement of the jet stream",
+            "The Coriolis effect creating a low pressure area",
+            "The Coriolis effect creating a high pressure area"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "A"
+      }
+    },
+    {
+      "subset_index": 9,
+      "source_index": 280,
+      "question_id": "CSZ_2009_8_CSZ20740",
+      "question": "How much time is required for a bicycle to travel a distance of 100 m at an average speed of 2 m/s?",
+      "reference_answer": "B",
+      "record": {
+        "id": "CSZ_2009_8_CSZ20740",
+        "question": "How much time is required for a bicycle to travel a distance of 100 m at an average speed of 2 m/s?",
+        "choices": {
+          "text": [
+            "0.02 s",
+            "50 s",
+            "100 s",
+            "200 s"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "B"
+      }
+    },
+    {
+      "subset_index": 10,
+      "source_index": 381,
+      "question_id": "Mercury_SC_400579",
+      "question": "Which traits would a species of nocturnal predators most likely develop over time to survive in the wild?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_SC_400579",
+        "question": "Which traits would a species of nocturnal predators most likely develop over time to survive in the wild?",
+        "choices": {
+          "text": [
+            "a small size",
+            "flat, grinding teeth",
+            "sharp vision and hearing",
+            "resistance to weather changes"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 11,
+      "source_index": 314,
+      "question_id": "VASoL_2007_5_22",
+      "question": "22 Sandy is conducting an investigation to find out which food his dog likes best. Which is the manipulated variable in his investigation?",
+      "reference_answer": "B",
+      "record": {
+        "id": "VASoL_2007_5_22",
+        "question": "22 Sandy is conducting an investigation to find out which food his dog likes best. Which is the manipulated variable in his investigation?",
+        "choices": {
+          "text": [
+            "The color of his dog's food dish",
+            "The kind of food he gives his dog",
+            "The amount of food he gives his dog",
+            "The time of day he feeds his dog"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "B"
+      }
+    },
+    {
+      "subset_index": 12,
+      "source_index": 16,
+      "question_id": "Mercury_7186358",
+      "question": "Fossil bones and teeth of dinosaurs have been researched for the last century. Recent discoveries of fossilized dinosaurs have also revealed details of soft tissues, such as skin. Which is best for a scientist to do when reporting research on dinosaurs now?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_7186358",
+        "question": "Fossil bones and teeth of dinosaurs have been researched for the last century. Recent discoveries of fossilized dinosaurs have also revealed details of soft tissues, such as skin. Which is best for a scientist to do when reporting research on dinosaurs now?",
+        "choices": {
+          "text": [
+            "exclude research on teeth or bones",
+            "predict what the next discovery will be",
+            "analyze new data as it becomes available",
+            "delete earlier reports that were missing the new findings"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    },
+    {
+      "subset_index": 13,
+      "source_index": 599,
+      "question_id": "MCAS_1998_8_24",
+      "question": "Nearly 100 years ago, a large volcano erupted in the South Pacific. The following year, Boston recorded measurable snow every month of the year, and most of the Northern Hemisphere experienced a cold summer. Which explains how these two events were related?",
+      "reference_answer": "D",
+      "record": {
+        "id": "MCAS_1998_8_24",
+        "question": "Nearly 100 years ago, a large volcano erupted in the South Pacific. The following year, Boston recorded measurable snow every month of the year, and most of the Northern Hemisphere experienced a cold summer. Which explains how these two events were related?",
+        "choices": {
+          "text": [
+            "The eruption intensified the greenhouse effect.",
+            "Lava flow from the eruption caused a temporary increase in Earth's total heat energy.",
+            "The eruption caused damage to the ozone layer.",
+            "Air pollution from the eruption caused a decrease in the amount of solar energy reaching Earth."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "D"
+      }
+    },
+    {
+      "subset_index": 14,
+      "source_index": 614,
+      "question_id": "Mercury_SC_416169",
+      "question": "Nick is making a model to show how human skin covers the body. What material would work best?",
+      "reference_answer": "A",
+      "record": {
+        "id": "Mercury_SC_416169",
+        "question": "Nick is making a model to show how human skin covers the body. What material would work best?",
+        "choices": {
+          "text": [
+            "a sheet of rubber",
+            "a sheet of paper",
+            "a sheet of metal",
+            "a sheet of wood"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "A"
+      }
+    },
+    {
+      "subset_index": 15,
+      "source_index": 622,
+      "question_id": "Mercury_SC_401142",
+      "question": "Some animals have adapted colors and patterns that allow them to blend into their environment. Animals most likely adapted this characteristic to",
+      "reference_answer": "B",
+      "record": {
+        "id": "Mercury_SC_401142",
+        "question": "Some animals have adapted colors and patterns that allow them to blend into their environment. Animals most likely adapted this characteristic to",
+        "choices": {
+          "text": [
+            "cool off.",
+            "stay hidden.",
+            "attract mates.",
+            "protect skin."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "B"
+      }
+    },
+    {
+      "subset_index": 16,
+      "source_index": 818,
+      "question_id": "MCAS_2006_9_34",
+      "question": "What is the voltage in a circuit with a current of 3 ohms and a total resistance of 12?",
+      "reference_answer": "D",
+      "record": {
+        "id": "MCAS_2006_9_34",
+        "question": "What is the voltage in a circuit with a current of 3 ohms and a total resistance of 12?",
+        "choices": {
+          "text": [
+            "0.25 V",
+            "4 V",
+            "15 V",
+            "36 V"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "D"
+      }
+    },
+    {
+      "subset_index": 17,
+      "source_index": 263,
+      "question_id": "Mercury_400828",
+      "question": "If an ion has three more electrons than protons, it has a",
+      "reference_answer": "D",
+      "record": {
+        "id": "Mercury_400828",
+        "question": "If an ion has three more electrons than protons, it has a",
+        "choices": {
+          "text": [
+            "mass of +3.",
+            "mass of -3.",
+            "charge of +3.",
+            "charge of -3."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "D"
+      }
+    },
+    {
+      "subset_index": 18,
+      "source_index": 164,
+      "question_id": "Mercury_SC_413299",
+      "question": "Which alternative energy resource is produced from plants?",
+      "reference_answer": "A",
+      "record": {
+        "id": "Mercury_SC_413299",
+        "question": "Which alternative energy resource is produced from plants?",
+        "choices": {
+          "text": [
+            "biofuel",
+            "hydroelectricity",
+            "geothermal heat",
+            "solar radiation"
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "A"
+      }
+    },
+    {
+      "subset_index": 19,
+      "source_index": 860,
+      "question_id": "Mercury_SC_407382",
+      "question": "A duck and turtle are different types of animals. In which way are the duck and the turtle alike?",
+      "reference_answer": "C",
+      "record": {
+        "id": "Mercury_SC_407382",
+        "question": "A duck and turtle are different types of animals. In which way are the duck and the turtle alike?",
+        "choices": {
+          "text": [
+            "They both hibernate.",
+            "They both have feathers.",
+            "They both reproduce by laying eggs.",
+            "They both provide milk for their young."
+          ],
+          "label": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "answerKey": "C"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-15T17:40:45+00:00",
+  "planned_cells": 100,
+  "completed_cells": 2,
+  "ok": 2,
+  "errors": 0,
+  "pending": 98,
+  "by_model": {
+    "ollama_gemma3_4b": {
+      "total": 2,
+      "ok": 2,
+      "error": 0,
+      "avg_latency_ms": 19123.211
+    }
+  }
+}
