@@ -1,0 +1,3068 @@
+case_no,question_id,prompt_type,model_type,question_text,ground_truth_answer,model_extracted_answer,model_full_reply,answerable,scorable,correct,wrong,outcome,finish_reason
+1,gsm8k_test_588,P0_BASE,groq_gpt_oss_20b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"The three measurements are:
+
+1. 47 WPM  
+2. 52 WPM  
+3. 52 WPM + 5 = 57 WPM  
+
+Average = \(\dfrac{47 + 52 + 57}{3} = \dfrac{156}{3} = 52\).
+
+**Answer: 52 WPM**",Yes,Yes,Yes,No,CORRECT,stop
+2,gsm8k_test_588,P1_REPHRASE,groq_gpt_oss_20b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"The three measurements are:
+
+- 47 WPM  
+- 52 WPM  
+- 52 WPM + 5 = 57 WPM  
+
+Average = \(\dfrac{47 + 52 + 57}{3} = \dfrac{156}{3} = 52\).
+
+**Answer: 52**",Yes,Yes,Yes,No,CORRECT,stop
+3,gsm8k_test_588,P2_STRUCTURED,groq_gpt_oss_20b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"**1. Given**  
+- Initial speed: 47 WPM  
+- Second speed after lessons: 52 WPM  
+- Third speed: increase by another 5 WPM → \(52 + 5 = 57\) WPM  
+
+**2. Steps**  
+1. List the three measurements: 47, 52, 57.  
+2. Sum them: \(47 + 52 + 57 = 156\).  
+3. Divide by the number of measurements (3) to find the average:  
+   \[
+   \frac{156}{3} = 52
+   \]
+
+**3. Final answer**  
+The average of the three typing‑speed measurements is **52 WPM**.",Yes,Yes,Yes,No,CORRECT,stop
+4,gsm8k_test_588,P3_COT_CUE,groq_gpt_oss_20b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"**Step 1: Identify the three measurements**
+
+1. Initial speed: \(47\) WPM  
+2. After first lesson: \(52\) WPM  
+3. After the next increase of \(5\) WPM: \(52 + 5 = 57\) WPM  
+
+**Step 2: Sum the three speeds**
+
+\[
+47 + 52 + 57 = 156
+\]
+
+**Step 3: Compute the average**
+
+\[
+\text{Average} = \frac{156}{3} = 52
+\]
+
+---
+
+**Answer:** The average of the three measurements is **52 words per minute (WPM)**.",Yes,Yes,Yes,No,CORRECT,stop
+5,gsm8k_test_588,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,,"The three measurements are:
+- First: 47 WPM  
+- Second: 52 WPM  
+- Third: 52 WPM + 5 WPM = 57 WPM  
+
+Average = (47 + 52 + 57) ÷ 3  
+                                                                                                                                                                                                                                                                         ",Yes,No,No,No,UNSCORABLE,length
+6,gsm8k_test_588,P0_BASE,ollama_gemma3_4b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"Let the initial typing speed be $WPM_1 = 47$.
+After some lessons, the typing speed increased to $WPM_2 = 52$.
+The typing speed increases by 5 words, so the new typing speed is $WPM_3 = 52 + 5 = 57$.
+
+The three measurements are 47, 52, and 57.
+To find the average of the three measurements, we sum the measurements and divide by 3.
+Average = $\frac{47 + 52 + 57}{3} = \frac{156}{3} = 52$.
+
+The average of the three measurements is 52 WPM.
+
+Final Answer: The final answer is $\boxed{52}$",Yes,Yes,Yes,No,CORRECT,stop
+7,gsm8k_test_588,P1_REPHRASE,ollama_gemma3_4b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the new typing speed:** Jared increases his speed by 5 WPM, so his new speed is 52 WPM + 5 WPM = 57 WPM.
+
+2. **List the typing speeds:** The three measurements of his typing speed are 47 WPM, 52 WPM, and 57 WPM.
+
+3. **Calculate the average:** To find the average, add the speeds together and divide by 3: (47 + 52 + 57) / 3 = 156 / 3 = 52 WPM.
+
+**Answer:** The average of the three measurements will be 52 WPM.
+",Yes,Yes,Yes,No,CORRECT,stop
+8,gsm8k_test_588,P2_STRUCTURED,ollama_gemma3_4b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"1. **Given:**
+   * Initial typing speed: 47 WPM
+   * Second typing speed: 52 WPM
+   * Increase in speed: 5 WPM
+
+2. **Steps:**
+   * Calculate the new typing speed after the increase: 52 WPM + 5 WPM = 57 WPM
+   * Calculate the three typing speeds: 47 WPM, 52 WPM, and 57 WPM
+   * Calculate the average of the three speeds: (47 WPM + 52 WPM + 57 WPM) / 3 = 156 WPM / 3 = 52 WPM
+
+3. **Final answer:** 52 WPM",Yes,Yes,Yes,No,CORRECT,stop
+9,gsm8k_test_588,P3_COT_CUE,ollama_gemma3_4b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"Here's how to solve the problem step-by-step:
+
+1. **First Measurement:** Jared's initial typing speed is 47 WPM.
+
+2. **Second Measurement:** His typing speed increases to 52 WPM.
+
+3. **Third Measurement:** He increases his speed by 5 WPM, so his new speed is 52 + 5 = 57 WPM.
+
+4. **Calculate the average:** To find the average of the three measurements (47, 52, and 57), we add them together and divide by 3:
+   (47 + 52 + 57) / 3 = 156 / 3 = 52
+
+**Final Answer:** The average of the three measurements will be 52 WPM.",Yes,Yes,Yes,No,CORRECT,stop
+10,gsm8k_test_588,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Jared types at 52 WPM and increases it by 5 WPM, 52 + 5 = <<52+5=57>>57 WPM.
+His average over all his measured words-per-minute is 47 + 52 + 57 = <<47+52+57=156>>156.
+His total is 156 / 3 typing speeds = <<156/3=52>>52 WPM as Jared's average typing speed.
+#### 52",52,52,"Let the initial typing speed be $WPM_1 = 47$.
+After some lessons, the typing speed is $WPM_2 = 52$.
+The typing speed increases by 5 words, so the new typing speed is $WPM_3 = 52 + 5 = 57$.
+
+The three measurements are 47, 52, and 57.
+To find the average, we sum the measurements and divide by 3:
+Average $= \frac{47 + 52 + 57}{3} = \frac{156}{3} = 52$.
+
+Final answer: 52",Yes,Yes,Yes,No,CORRECT,stop
+11,gsm8k_test_1214,P0_BASE,groq_gpt_oss_20b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Jordan changes the other half of the diaper changes.  
+Total changes per day = 2 children × 5 changes each = **10**.  
+Wife changes half → 10 ÷ 2 = **5**.  
+Thus Jordan changes **5 diapers per day**.",Yes,Yes,Yes,No,CORRECT,stop
+12,gsm8k_test_1214,P1_REPHRASE,groq_gpt_oss_20b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,Jordan changes **5 diapers per day**.,Yes,Yes,Yes,No,CORRECT,stop
+13,gsm8k_test_1214,P2_STRUCTURED,groq_gpt_oss_20b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"**1. Given**  
+- Jordan has 2 children.  
+- Each child requires 5 diaper changes per day.  
+- Jordan’s wife changes half of the diapers.
+
+**2. Steps**  
+1. Calculate the total number of diaper changes per day:  
+   \(2 \text{ children} \times 5 \text{ changes/child} = 10 \text{ changes}\).  
+2. Determine how many of those changes the wife does:  
+   Half of 10 = \(10 \div 2 = 5\).  
+3. Subtract the wife’s portion from the total to find how many Jordan changes:  
+   \(10 - 5 = 5\).
+
+**3. Final answer**  
+Jordan changes **5 diapers per day**.",Yes,Yes,Yes,No,CORRECT,stop
+14,gsm8k_test_1214,P3_COT_CUE,groq_gpt_oss_20b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"**Step 1 – Total diaper changes per day**
+
+- Jordan has 2 children.  
+- Each child needs 5 diaper changes per day.  
+
+\[
+\text{Total changes} = 2 \times 5 = 10 \text{ diaper changes per day}
+\]
+
+**Step 2 – Wife’s share**
+
+- The wife changes half of the diapers.
+
+\[
+\text{Wife’s changes} = \frac{1}{2} \times 10 = 5 \text{ diaper changes}
+\]
+
+**Step 3 – Jordan’s share**
+
+- Jordan changes the remaining half.
+
+\[
+\text{Jordan’s changes} = 10 - 5 = 5 \text{ diaper changes}
+\]
+
+---
+
+**Answer:** Jordan changes **5 diapers per day**.",Yes,Yes,Yes,No,CORRECT,stop
+15,gsm8k_test_1214,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Jordan has 2 children, each needing 5 diaper changes per day.  
+Total diaper changes per day = 2 × 5 = 10.  
+Jordan’s wife changes half of them: 10 ÷ 2 = 5.  
+Therefore Jordan changes the other half, which is 5 diapers.
+
+Final answer: 5",Yes,Yes,Yes,No,CORRECT,stop
+16,gsm8k_test_1214,P0_BASE,ollama_gemma3_4b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Here's how to solve the problem:
+
+* **Total diaper changes:** 2 children * 5 changes/child = 10 diaper changes
+* **Wife's changes:** 10 changes / 2 = 5 diaper changes
+* **Jordan's changes:** 10 changes - 5 changes = 5 diaper changes
+
+**Answer:** Jordan changes 5 diapers per day.
+",Yes,Yes,Yes,No,CORRECT,stop
+17,gsm8k_test_1214,P1_REPHRASE,ollama_gemma3_4b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Here's how to solve the problem:
+
+* **Total diaper changes:** 2 children * 5 changes/child = 10 diaper changes
+* **Wife's changes:** 10 changes / 2 = 5 changes
+* **Jordan's changes:** 10 changes - 5 changes = 5 changes
+
+**Answer:** Jordan changes 5 diapers per day.
+",Yes,Yes,Yes,No,CORRECT,stop
+18,gsm8k_test_1214,P2_STRUCTURED,ollama_gemma3_4b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"1. **Given:**
+   * Number of children wearing diapers: 2
+   * Diaper changes per child per day: 5
+   * Wife's diaper changes: Half of the total diaper changes
+
+2. **Steps:**
+   * **Total diaper changes:** 2 children * 5 changes/child = 10 diaper changes
+   * **Wife's diaper changes:** 10 changes / 2 = 5 diaper changes
+   * **Jordan's diaper changes:** 10 changes - 5 changes = 5 diaper changes
+
+3. **Final answer:** Jordan changes 5 diapers per day.",Yes,Yes,Yes,No,CORRECT,stop
+19,gsm8k_test_1214,P3_COT_CUE,ollama_gemma3_4b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Here's how to solve the problem step-by-step:
+
+1. **Total diaper changes:** Jordan's two children need 5 diaper changes each, so they need a total of 2 children * 5 changes/child = 10 diaper changes per day.
+
+2. **Wife's changes:** Jordan's wife changes half of the diapers, which is 10 changes / 2 = 5 diaper changes.
+
+3. **Jordan's changes:**  Since the wife changes 5 diaper changes, Jordan changes the remaining diaper changes: 10 changes - 5 changes = 5 diaper changes.
+
+**Final Answer:** Jordan changes 5 diapers per day.",Yes,Yes,Yes,No,CORRECT,stop
+20,gsm8k_test_1214,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Jordan has 2 children, each requiring 5 diaper changes per day, for a total of 5*2=<<2*5=10>>10 diaper changes per day.
+Jordan's wife changes half of the diapers, leaving Jordan to change the other half, for a total of 10/2=<<10/2=5>>5 diaper changes per day that Jordan is responsible for.
+#### 5",5,5,"Let $n$ be the number of children who wear diapers. We are given that $n=2$.
+Each child requires 5 diaper changes per day. So, the total number of diaper changes per day is $2 \times 5 = 10$.
+Jordan's wife changes half of the diapers. So, the wife changes $\frac{1}{2} \times 10 = 5$ diapers per day.
+Jordan changes the remaining diapers, which is $10 - 5 = 5$ diapers per day.
+
+Final answer: 5",Yes,Yes,Yes,No,CORRECT,stop
+21,gsm8k_test_57,P0_BASE,groq_gpt_oss_20b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,5000,"The total weight on the bridge must not exceed 5000 lb.
+
+Let \(n\) be the number of boxes.  
+Each box weighs 15 lb, and the driver plus the empty truck weigh 3755 lb.
+
+\[
+\text{Total weight} = 3755 + 15n \le 5000
+\]
+
+Solve for \(n\):
+
+\[
+15n \le 5000 - 3755 = 1245
+\]
+\[
+n \le \frac{1245}{15} = 83
+\]
+
+Since \(n\) must be an integer, the maximum number of boxes is
+
+\[
+\boxed{83}
+\]
+
+(With 83 boxes the total weight is \(3755 + 83 \times 15 = 5000\) lb, exactly at the bridge limit.)",Yes,Yes,No,Yes,INCORRECT,stop
+22,gsm8k_test_57,P1_REPHRASE,groq_gpt_oss_20b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,5000,"The total weight on the bridge is the weight of the driver and empty truck plus the weight of the boxes.
+
+\[
+\text{Total weight} = 3755\text{ lb} + 15\text{ lb/box}\times n
+\]
+
+The bridge limit is 5000 lb, so
+
+\[
+3755 + 15n \le 5000
+\]
+
+Subtract 3755:
+
+\[
+15n \le 1245
+\]
+
+Divide by 15:
+
+\[
+n \le \frac{1245}{15} = 83
+\]
+
+Since \(n\) must be an integer, the maximum number of boxes is **83**. This uses the full 5000‑lb limit exactly.",Yes,Yes,No,Yes,INCORRECT,stop
+23,gsm8k_test_57,P2_STRUCTURED,groq_gpt_oss_20b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,5000,"**1. Given**  
+- Bridge weight limit: **5000 lb**  
+- Driver + empty truck weight: **3755 lb**  
+- Each box weight: **15 lb**  
+
+**2. Steps**  
+1. Let \(n\) be the number of boxes.  
+2. Total weight on the bridge = driver/truck weight + boxes weight  
+   \[
+   W_{\text{total}} = 3755 + 15n
+   \]  
+3. The bridge can support at most 5000 lb, so  
+   \[
+   3755 + 15n \le 5000
+   \]  
+4. Subtract 3755 from both sides:  
+   \[
+   15n \le 1245
+   \]  
+5. Divide by 15:  
+   \[
+   n \le \frac{1245}{15} = 83
+   \]  
+6. Since \(n\) must be an integer, the maximum possible value is \(n = 83\).  
+
+**3. Final answer**  
+The truck can carry a maximum of **83 boxes** without exceeding the bridge’s 5000‑pound limit.",Yes,Yes,No,Yes,INCORRECT,stop
+24,gsm8k_test_57,P3_COT_CUE,groq_gpt_oss_20b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"**Step 1: Identify the known quantities**
+
+- Bridge weight limit: \(5000\) lb  
+- Weight of driver + empty truck: \(3755\) lb  
+- Weight of one box: \(15\) lb  
+
+Let \(n\) be the number of boxes loaded.
+
+**Step 2: Write the inequality for the total weight**
+
+The total weight on the bridge is the sum of the truck/driver weight and the weight of all boxes:
+
+\[
+\text{Total weight} = 3755 + 15n
+\]
+
+This must not exceed the bridge limit:
+
+\[
+3755 + 15n \le 5000
+\]
+
+**Step 3: Solve for \(n\)**
+
+Subtract \(3755\) from both sides:
+
+\[
+15n \le 5000 - 3755 = 1245
+\]
+
+Divide by \(15\):
+
+\[
+n \le \frac{1245}{15} = 83
+\]
+
+Since \(n\) must be an integer (you can’t load a fraction of a box), the largest possible integer value is
+
+\[
+n_{\max} = 83
+\]
+
+**Step 4: Verify**
+
+\(83\) boxes weigh \(83 \times 15 = 1245\) lb.  
+Total weight \(= 3755 + 1245 = 5000\) lb, exactly at the bridge limit.
+
+---
+
+**Answer:** The truck can carry a maximum of **83 boxes** without exceeding the bridge’s weight limit.",Yes,Yes,Yes,No,CORRECT,stop
+25,gsm8k_test_57,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"The bridge limit is 5000 lb.  
+Truck + driver weight = 3755 lb.  
+Let \(n\) be the number of 15‑lb boxes.
+
+\[
+3755 + 15n \le 5000
+\]
+
+Subtract 3755:
+
+\[
+15n \le 1245
+\]
+
+Divide by 15:
+
+\[
+n \le \frac{1245}{15} = 83
+\]
+
+Since \(n\) must be an integer, the maximum number of boxes is \(83\).
+
+Final answer: 83",Yes,Yes,Yes,No,CORRECT,stop
+26,gsm8k_test_57,P0_BASE,ollama_gemma3_4b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"Let $x$ be the number of boxes loaded onto the truck.
+Each box weighs 15 pounds, so the total weight of the boxes is $15x$ pounds.
+The combined weight of the driver and the empty truck is 3755 pounds.
+The total weight of the truck with the driver and the boxes is $3755 + 15x$ pounds.
+The bridge can carry no more than 5000 pounds, so the total weight must be less than or equal to 5000.
+Therefore, we have the inequality:
+$3755 + 15x \le 5000$
+Subtract 3755 from both sides:
+$15x \le 5000 - 3755$
+$15x \le 1245$
+Divide both sides by 15:
+$x \le \frac{1245}{15}$
+$x \le 83$
+The maximum number of boxes that can be loaded onto the truck is 83.
+
+We can check our answer:
+If $x = 83$, the total weight is $3755 + 15(83) = 3755 + 1245 = 5000$.
+Since the bridge can carry no more than 5000 pounds, the maximum number of boxes is 83.
+
+Final Answer: The final answer is $\boxed{83}$",Yes,Yes,Yes,No,CORRECT,stop
+27,gsm8k_test_57,P1_REPHRASE,ollama_gemma3_4b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"Here's how to solve the problem:
+
+1. **Calculate the remaining weight capacity of the bridge:** The bridge can carry 5000 pounds, and the driver and truck weigh 3755 pounds.  So, the remaining capacity is 5000 - 3755 = 1245 pounds.
+
+2. **Determine how many boxes fit within the remaining capacity:** Each box weighs 15 pounds.  The number of boxes that can fit is 1245 / 15 = 83 boxes.
+
+**Answer:** The maximum number of boxes that can be loaded onto the truck is 83.
+",Yes,Yes,Yes,No,CORRECT,stop
+28,gsm8k_test_57,P2_STRUCTURED,ollama_gemma3_4b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"1. **Given:**
+   * Bridge capacity: 5000 pounds
+   * Box weight: 15 pounds
+   * Driver + Empty truck weight: 3755 pounds
+
+2. **Steps:**
+   * **Calculate the remaining weight capacity for the boxes:**
+     Remaining capacity = Bridge capacity - (Driver + Empty truck weight)
+     Remaining capacity = 5000 pounds - 3755 pounds = 1245 pounds
+   * **Determine the maximum number of boxes:**
+     Number of boxes = Remaining capacity / Box weight
+     Number of boxes = 1245 pounds / 15 pounds = 83 boxes
+
+3. **Final answer:**
+   The maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit is 83.",Yes,Yes,Yes,No,CORRECT,stop
+29,gsm8k_test_57,P3_COT_CUE,ollama_gemma3_4b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the bridge's weight capacity for the truck:** The bridge can carry 5000 pounds.
+
+2. **Calculate the truck's total weight:** The truck's total weight is the combined weight of the driver and the empty truck, which is 3755 pounds.
+
+3. **Calculate the remaining weight capacity for the boxes:** The remaining weight capacity on the bridge is 5000 pounds - 3755 pounds = 1245 pounds.
+
+4. **Determine the number of boxes that can be loaded:** Each box weighs 15 pounds.  To find the maximum number of boxes, divide the remaining weight capacity by the weight of each box: 1245 pounds / 15 pounds/box = 83 boxes.
+
+**Final Answer:** The maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit is 83.",Yes,Yes,Yes,No,CORRECT,stop
+30,gsm8k_test_57,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"The boxes can weigh up to 5000 pounds - 3755 pounds = <<5000-3755=1245>>1245 pounds in total.
+There can be 1245 / 15 = <<1245/15=83>>83 boxes loaded onto the truck without exceeding the bridge's weight limit.
+#### 83",83,83,"Let $x$ be the number of boxes loaded onto the truck.
+Each box weighs 15 pounds, so the total weight of the boxes is $15x$ pounds.
+The combined weight of the driver and the empty truck is 3755 pounds.
+The total weight of the truck with the driver and the boxes is $3755 + 15x$ pounds.
+The bridge can carry no more than 5000 pounds, so we have the inequality:
+$3755 + 15x \le 5000$
+Subtract 3755 from both sides:
+$15x \le 5000 - 3755$
+$15x \le 1245$
+Divide both sides by 15:
+$x \le \frac{1245}{15}$
+$x \le 83$
+The maximum number of boxes that can be loaded onto the truck is 83.
+
+Final answer: 83",Yes,Yes,Yes,No,CORRECT,stop
+31,gsm8k_test_906,P0_BASE,groq_gpt_oss_20b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,6,"Tim starts with  
+
+- **7 blue shoe boxes**  
+- **9 red shoe boxes**
+
+He takes out  
+
+- **3 blue boxes** → remaining blue = \(7-3 = 4\)  
+- **\( \frac13\) of his red boxes** → \( \frac13 \times 9 = 3\) red boxes used → remaining red = \(9-3 = 6\)
+
+So after fishing, Tim has **4 blue shoe boxes** and **6 red shoe boxes** left in his box.",Yes,Yes,No,Yes,INCORRECT,stop
+32,gsm8k_test_906,P1_REPHRASE,groq_gpt_oss_20b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,6,"Tim starts with 7 blue and 9 red shoe boxes.  
+He takes out 3 blue boxes, leaving \(7-3 = 4\) blue boxes.  
+He also takes out one‑third of the red boxes: \(\frac13 \times 9 = 3\) red boxes, leaving \(9-3 = 6\) red boxes.
+
+**Answer:** 4 blue shoe boxes and 6 red shoe boxes remain.",Yes,Yes,No,Yes,INCORRECT,stop
+33,gsm8k_test_906,P2_STRUCTURED,groq_gpt_oss_20b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,6,"**1. Given**  
+- Tim starts with 7 blue shoe boxes and 9 red shoe boxes.  
+- He uses 3 blue shoe boxes.  
+- He uses one‑third of his red shoe boxes.
+
+**2. Steps**  
+1. Calculate the number of red shoe boxes used:  
+   \[
+   \frac{1}{3}\times 9 = 3 \text{ red shoe boxes}
+   \]  
+2. Subtract the used boxes from the totals:  
+   - Blue left: \(7 - 3 = 4\)  
+   - Red left: \(9 - 3 = 6\)
+
+**3. Final answer**  
+Tim has **4 blue shoe boxes** and **6 red shoe boxes** left in his box.",Yes,Yes,No,Yes,INCORRECT,stop
+34,gsm8k_test_906,P3_COT_CUE,groq_gpt_oss_20b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,6,"**Step 1 – Count the boxes he starts with**
+
+- Blue shoeboxes: \(7\)
+- Red shoeboxes: \(9\)
+
+**Step 2 – Determine how many he uses**
+
+- He uses **3 blue** shoeboxes.  
+  \[
+  7 \text{ blue} - 3 \text{ blue} = 4 \text{ blue left}
+  \]
+
+- He uses **one‑third of the red shoeboxes**.  
+  \[
+  \frac{1}{3}\times 9 = 3 \text{ red}
+  \]
+  \[
+  9 \text{ red} - 3 \text{ red} = 6 \text{ red left}
+  \]
+
+**Step 3 – State the remaining boxes**
+
+- **Blue shoeboxes left:** \(4\)
+- **Red shoeboxes left:** \(6\)
+
+\[
+\boxed{4 \text{ blue and } 6 \text{ red}}
+\]",Yes,Yes,No,Yes,INCORRECT,stop
+35,gsm8k_test_906,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,4,"Tim starts with 7 blue and 9 red boxes.  
+- Blue used: 3 → remaining blue = 7 – 3 = **4**.  
+- Red used: 1/3 of 9 = 3 → remaining red = 9 – 3 = **6**.  
+
+Final answer: 4 blue and 6 red",Yes,Yes,No,Yes,INCORRECT,stop
+36,gsm8k_test_906,P0_BASE,ollama_gemma3_4b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,10,"Let $B$ be the number of blue shoe boxes Tim has initially, and $R$ be the number of red shoe boxes Tim has initially.
+We are given that $B = 7$ and $R = 9$.
+Tim uses 3 blue shoeboxes, so the number of blue shoeboxes left is $B - 3 = 7 - 3 = 4$.
+Tim uses $\frac{1}{3}$ of his red shoeboxes to go fishing. The number of red shoeboxes used is $\frac{1}{3} \times R = \frac{1}{3} \times 9 = 3$.
+The number of red shoeboxes left is $R - 3 = 9 - 3 = 6$.
+The total number of blue shoeboxes left is 4.
+The total number of red shoeboxes left is 6.
+The total number of shoeboxes left in Tim's box is $4 + 6 = 10$.
+
+The number of blue shoeboxes left is $7 - 3 = 4$.
+The number of red shoeboxes used is $\frac{1}{3} \times 9 = 3$.
+The number of red shoeboxes left is $9 - 3 = 6$.
+The total number of shoeboxes left is $4 + 6 = 10$.
+
+Final Answer: The final answer is $\boxed{10}$",Yes,Yes,Yes,No,CORRECT,stop
+37,gsm8k_test_906,P1_REPHRASE,ollama_gemma3_4b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,10,"Here's how to solve the problem step-by-step:
+
+1. **Red shoeboxes used:** Tim uses 1/3 of his red shoeboxes, and he has 9 red shoeboxes, so he uses (1/3) * 9 = 3 red shoeboxes.
+
+2. **Blue shoeboxes remaining:** Tim started with 7 blue shoeboxes and used 3, so he has 7 - 3 = 4 blue shoeboxes remaining.
+
+3. **Red shoeboxes remaining:** Tim started with 9 red shoeboxes and used 3, so he has 9 - 3 = 6 red shoeboxes remaining.
+
+4. **Total remaining:** Tim has 4 blue shoeboxes + 6 red shoeboxes = 10 shoeboxes remaining.
+
+**Answer:** There are 10 red and blue shoe boxes left in Tim's box.
+",Yes,Yes,Yes,No,CORRECT,stop
+38,gsm8k_test_906,P2_STRUCTURED,ollama_gemma3_4b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,10,"1. Given
+   * Number of blue shoe boxes: 7
+   * Number of red shoe boxes: 9
+   * Number of blue shoeboxes used: 3
+   * Fraction of red shoeboxes used: 1/3
+
+2. Steps
+   * **Calculate the number of red shoeboxes used:** (1/3) * 9 = 3
+   * **Calculate the number of blue shoeboxes remaining:** 7 - 3 = 4
+   * **Calculate the number of red shoeboxes remaining:** 9 - 3 = 6
+   * **Calculate the total number of red and blue shoeboxes remaining:** 4 + 6 = 10
+
+3. Final answer
+   There are 4 blue shoe boxes and 6 red shoe boxes left in Tim's box, for a total of 10 shoe boxes.",Yes,Yes,Yes,No,CORRECT,stop
+39,gsm8k_test_906,P3_COT_CUE,ollama_gemma3_4b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,10,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the number of red shoeboxes used:** Tim uses 1/3 of his red shoeboxes, and he has 9 red shoeboxes. So he uses (1/3) * 9 = 3 red shoeboxes.
+
+2. **Calculate the number of blue shoeboxes remaining:** Tim started with 7 blue shoeboxes and used 3, so he has 7 - 3 = 4 blue shoeboxes remaining.
+
+3. **Calculate the number of red shoeboxes remaining:** Tim started with 9 red shoeboxes and used 3, so he has 9 - 3 = 6 red shoeboxes remaining.
+
+4. **Calculate the total number of shoeboxes remaining:** Tim has 4 blue shoeboxes + 6 red shoeboxes = 10 shoeboxes remaining.
+
+**Final Answer:** There are 10 red and blue shoe boxes left in Tim's box.",Yes,Yes,Yes,No,CORRECT,stop
+40,gsm8k_test_906,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"If Tim uses 3 blue shoeboxes, he remains with 7-3=<<7-3=4>>4 blue shoe boxes in the box.
+Tim also uses 1/3 of the red shoeboxes, a total of 1/3*9=<<1/3*9=3>>3 red shoe boxes.
+Tim remains with 9-3=<<9-3=6>>6 red shoeboxes.
+The total number of red and blue shoe boxes left in Tim's box is 6+4=<<6+4=10>>10
+#### 10",10,10,"Let $B$ be the number of blue shoe boxes initially, and $R$ be the number of red shoe boxes initially.
+We are given that $B = 7$ and $R = 9$.
+Tim uses 3 blue shoeboxes, so the number of blue shoeboxes remaining is $B' = B - 3 = 7 - 3 = 4$.
+Tim uses $\frac{1}{3}$ of his red shoeboxes, so the number of red shoeboxes used is $\frac{1}{3} \times R = \frac{1}{3} \times 9 = 3$.
+The number of red shoeboxes remaining is $R' = R - 3 = 9 - 3 = 6$.
+The total number of blue shoeboxes remaining is 4.
+The total number of red shoeboxes remaining is 6.
+The total number of shoeboxes remaining is $4 + 6 = 10$.
+
+The number of blue shoeboxes left is $7 - 3 = 4$.
+The number of red shoeboxes used is $\frac{1}{3} \times 9 = 3$.
+The number of red shoeboxes left is $9 - 3 = 6$.
+The total number of shoeboxes left is $4 + 6 = 10$.
+
+Final answer: 10",Yes,Yes,Yes,No,CORRECT,stop
+41,gsm8k_test_1252,P0_BASE,groq_gpt_oss_20b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,70,Yes,Yes,Yes,No,CORRECT,stop
+42,gsm8k_test_1252,P1_REPHRASE,groq_gpt_oss_20b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"The relationships are:
+
+- Robots = half as many as helmets → \( \text{robots} = \frac{\text{helmets}}{2} \)
+- Helmets = half as many as footballs → \( \text{helmets} = \frac{\text{footballs}}{2} \)
+
+Given there are 20 helmets:
+
+1. Robots: \( \frac{20}{2} = 10 \)
+2. Footballs: \( 20 \times 2 = 40 \)
+
+Total items seen = robots + helmets + footballs  
+\( = 10 + 20 + 40 = 70 \)
+
+**Answer: 70**",Yes,Yes,Yes,No,CORRECT,stop
+43,gsm8k_test_1252,P2_STRUCTURED,groq_gpt_oss_20b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,,"**1. Given**  
+- Number of helmets = 20  
+- Robots are half as many as helmets  
+- Helmets are half as many as footballs  
+
+**2. Steps**  
+1. Compute robots:  
+   \[
+   \text{robots} = \frac{\text{helmets}}{2} = \frac{20}{2} = 10
+   \]  
+2. Compute footballs:  
+   \[
+   \text{helmets} = \frac{\text{footballs}}{2} \;\Rightarrow\; \text{footballs} = \text{helmets} \times 2 = 20 \times 2 = 40
+   \]  
+3. Sum all items:  
+   \[
+   \text{total} = \text{robots} + \text{helmets} + \text{footballs} = 10 + 20 + 40 = 70
+   \]  
+
+**3. Final answer**  
+Dominick saw",Yes,No,No,No,UNSCORABLE,length
+44,gsm8k_test_1252,P3_COT_CUE,groq_gpt_oss_20b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,,"**Step‑by‑step reasoning**
+
+1. **Identify the relationships**  
+   - Robots are *half as many* as helmets.  
+     \[
+     \text{robots} = \frac{1}{2}\times \text{helmets}
+     \]
+   - Helmets are *half as many* as footballs.  
+     \[
+     \text{helmets} = \frac{1}{2}\times \text{footballs}
+     \]
+
+2. **Use the given number of helmets**  
+   \[
+   \text{helmets} = 20
+   \]
+
+3. **Find the number of robots**  
+   \[
+   \text{robots} = \frac{1}{2}\times 20 = 10
+   \]
+
+4. **Find the number of footballs**  
+   \[
+   \text{helmets} = \frac{1}{2}\times \text{footballs}
+   \;\;\Longrightarrow\;\;
+   20 = \frac{1}{2}\times \text{footballs}
+   \;\;\Longrightarrow\;\;
+   \text{footballs} = 20 \times 2 = 40
+   \]
+
+5. **Compute the total number of items**  
+   \[
+   \text{total} = \text{robots} + \text{helmets}",Yes,No,No,No,UNSCORABLE,length
+45,gsm8k_test_1252,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"Robots = ½ × helmets = ½ × 20 = 10  
+Football = 2 × helmets = 2 × 20 = 40  
+Total items = robots + helmets + football = 10 + 20 + 40 = 70  
+
+Final answer: 70",Yes,Yes,Yes,No,CORRECT,stop
+46,gsm8k_test_1252,P0_BASE,ollama_gemma3_4b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"Let $R$ be the number of robots, $H$ be the number of helmets, and $F$ be the number of footballs.
+We are given that Dominick saw half as many robots as helmets, so $R = \frac{1}{2}H$.
+We are also given that Dominick saw half as many helmets as footballs, so $H = \frac{1}{2}F$.
+We are given that there were 20 helmets, so $H = 20$.
+
+Now we can find the number of robots:
+$R = \frac{1}{2}H = \frac{1}{2}(20) = 10$.
+Next, we can find the number of footballs:
+$H = \frac{1}{2}F$, so $20 = \frac{1}{2}F$. Multiplying both sides by 2, we get $F = 2(20) = 40$.
+
+The total number of items Dominick saw is $R + H + F = 10 + 20 + 40 = 70$.
+
+Final Answer: The final answer is $\boxed{70}$",Yes,Yes,Yes,No,CORRECT,stop
+47,gsm8k_test_1252,P1_REPHRASE,ollama_gemma3_4b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"Here's how to solve the problem step-by-step:
+
+1. **Robots:** Dominick saw half as many robots as helmets, and there were 20 helmets. So, he saw 20 / 2 = 10 robots.
+
+2. **Helmets:** We know there were 20 helmets.
+
+3. **Footballs:** Dominick saw half as many helmets as footballs.  Let 'f' be the number of footballs.  So, f / 2 = 20, which means f = 40 footballs.
+
+4. **Total:** To find the total number of items, add the number of robots, helmets, and footballs: 10 + 20 + 40 = 70
+
+**Answer:** The total number of items Dominick saw was 70.
+",Yes,Yes,Yes,No,CORRECT,stop
+48,gsm8k_test_1252,P2_STRUCTURED,ollama_gemma3_4b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,40,"1. **Given:**
+   * Helmets = 20
+   * Robots = Helmets / 2
+   * Helmets = Footballs / 2
+
+2. **Steps:**
+   * **Calculate the number of robots:** Robots = 20 / 2 = 10
+   * **Calculate the number of footballs:** Footballs = Helmets / 2 = 20 / 2 = 10
+   * **Calculate the total number of items:** Total = Robots + Helmets + Footballs = 10 + 20 + 10 = 40
+
+3. **Final answer:** 40",Yes,Yes,No,Yes,INCORRECT,stop
+49,gsm8k_test_1252,P3_COT_CUE,ollama_gemma3_4b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"Here's how to solve the problem step-by-step:
+
+1. **Helmets and Robots:** We know there were 20 helmets, and half as many robots as helmets. So, the number of robots is 20 / 2 = 10.
+
+2. **Helmets and Footballs:** We know there were 20 helmets, and half as many helmets as footballs. This means the number of footballs is 20 * 2 = 40.
+
+3. **Total Items:** To find the total number of items, we add the number of robots, helmets, and footballs: 10 + 20 + 40 = 70.
+
+**Final Answer:** The total number of items Dominick saw is 70.",Yes,Yes,Yes,No,CORRECT,stop
+50,gsm8k_test_1252,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"If the number of helmets was 20, there were 2 footballs/helmet * 20 helmets = <<20*2=40>>40 footballs
+There were half as many robots as helmets, so in total, there were 1 robot/2 helmets * 20 helmets = <<1/2*20=10>>10 robots.
+The total number of items in the changing room is 10 robots + 40 footballs + 20 helmets = <<10+40+20=70>>70 items
+#### 70",70,70,"Let $r$ be the number of robots, $h$ be the number of helmets, and $f$ be the number of footballs.
+We are given that the number of robots is half as many as helmets, so $r = \frac{1}{2}h$.
+We are also given that the number of helmets is half as many as footballs, so $h = \frac{1}{2}f$.
+We are given that there were 20 helmets, so $h = 20$.
+
+From $h = \frac{1}{2}f$, we have $20 = \frac{1}{2}f$, so $f = 2 \times 20 = 40$.
+From $r = \frac{1}{2}h$, we have $r = \frac{1}{2} \times 20 = 10$.
+
+The total number of items Dominick saw is $r + h + f = 10 + 20 + 40 = 70$.
+
+Final answer: 70",Yes,Yes,Yes,No,CORRECT,stop
+51,gsm8k_test_618,P0_BASE,groq_gpt_oss_20b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"There are  
+
+\[
+4 \text{ rows} \times 18 \text{ seats/row}=72 \text{ seats in total.}
+\]
+
+1. **Administrators** occupy one‑fourth of all seats:
+
+\[
+\frac{1}{4}\times 72 = 18 \text{ seats.}
+\]
+
+2. **Remaining seats** after administrators:
+
+\[
+72-18 = 54 \text{ seats.}
+\]
+
+3. **Parents** occupy one‑third of the remaining seats:
+
+\[
+\frac{1}{3}\times 54 = 18 \text{ seats.}
+\]
+
+4. **Students** occupy the rest of the seats:
+
+\[
+54-18 = 36 \text{ seats.}
+\]
+
+\[
+\boxed{36}
+\]",Yes,Yes,Yes,No,CORRECT,stop
+52,gsm8k_test_618,P1_REPHRASE,groq_gpt_oss_20b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"There are \(4 \times 18 = 72\) seats in total.
+
+- Administrators occupy \(\frac14\) of 72:  
+  \(\frac14 \times 72 = 18\) seats.
+
+- Remaining seats: \(72 - 18 = 54\).
+
+- Parents occupy \(\frac13\) of the remaining 54:  
+  \(\frac13 \times 54 = 18\) seats.
+
+- The rest are students:  
+  \(54 - 18 = 36\).
+
+\[
+\boxed{36}
+\]",Yes,Yes,Yes,No,CORRECT,stop
+53,gsm8k_test_618,P2_STRUCTURED,groq_gpt_oss_20b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"**1. Given**  
+- Total seats in the auditorium: \(4 \text{ rows} \times 18 \text{ seats/row} = 72\) seats.  
+- Administrators occupy one‑fourth of all seats.  
+- Parents occupy one‑third of the seats that remain after the administrators.  
+- The remaining seats are occupied by students.  
+
+**2. Steps**  
+1. **Calculate administrators’ seats**  
+   \[
+   \frac{1}{4}\times 72 = 18 \text{ seats}
+   \]  
+
+2. **Seats left after administrators**  
+   \[
+   72 - 18 = 54 \text{ seats}
+   \]  
+
+3. **Calculate parents’ seats**  
+   \[
+   \frac{1}{3}\times 54 = 18 \text{ seats}
+   \]  
+
+4. **Students’ seats** (remaining seats)  
+   \[
+   54 - 18 = 36 \text{ seats}
+   \]  
+
+**3. Final answer**  
+There were **36 students** in the school auditorium.",Yes,Yes,Yes,No,CORRECT,stop
+54,gsm8k_test_618,P3_COT_CUE,groq_gpt_oss_20b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"First find the total number of seats:
+
+\[
+4 \text{ rows} \times 18 \text{ seats/row} = 72 \text{ seats}
+\]
+
+**Administrators**
+
+\[
+\frac{1}{4}\text{ of }72 = 18 \text{ seats}
+\]
+
+**Remaining seats after administrators**
+
+\[
+72 - 18 = 54 \text{ seats}
+\]
+
+**Parents**
+
+\[
+\frac{1}{3}\text{ of }54 = 18 \text{ seats}
+\]
+
+**Students**
+
+The rest of the seats are for students:
+
+\[
+54 - 18 = 36 \text{ seats}
+\]
+
+\[
+\boxed{36}
+\]",Yes,Yes,Yes,No,CORRECT,stop
+55,gsm8k_test_618,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"Total seats = 4 rows × 18 seats/row = 72 seats.  
+Administrators occupy ¼ of 72: \(72 \times \frac14 = 18\).  
+Remaining seats = 72 – 18 = 54.  
+Parents occupy ⅓ of the remaining seats: \(54 \times \frac13 = 18\).  
+Students occupy the rest: 54 – 18 = 36.  
+
+Final answer: 36",Yes,Yes,Yes,No,CORRECT,stop
+56,gsm8k_test_618,P0_BASE,ollama_gemma3_4b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"Let the total number of seats in the auditorium be $S$.
+There are 4 rows of seats with 18 seats in each row, so $S = 4 \times 18 = 72$ seats.
+One-fourth of the seats were occupied by the administrators. The number of seats occupied by administrators is $\frac{1}{4} \times 72 = 18$.
+The remaining seats are $72 - 18 = 54$.
+One-third of the remaining seats were occupied by the parents. The number of seats occupied by parents is $\frac{1}{3} \times 54 = 18$.
+The rest of the seats were occupied by the students. The number of seats occupied by students is $54 - 18 = 36$.
+
+Therefore, the number of students in the school auditorium is 36.
+
+Final Answer: The final answer is $\boxed{36}$",Yes,Yes,Yes,No,CORRECT,stop
+57,gsm8k_test_618,P1_REPHRASE,ollama_gemma3_4b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"Here's how to solve the problem step-by-step:
+
+1. **Total seats:** The auditorium has 4 rows * 18 seats/row = 72 seats.
+
+2. **Seats occupied by administrators:** One-fourth of the seats were occupied by administrators, so there were (1/4) * 72 = 18 administrators.
+
+3. **Seats remaining:** After the administrators were seated, there were 72 - 18 = 54 seats remaining.
+
+4. **Seats occupied by parents:** One-third of the remaining seats were occupied by parents, so there were (1/3) * 54 = 18 parents.
+
+5. **Seats occupied by students:** The rest of the seats were occupied by students, so there were 54 - 18 = 36 students.
+
+**Answer:** There were 36 students in the school auditorium.
+",Yes,Yes,Yes,No,CORRECT,stop
+58,gsm8k_test_618,P2_STRUCTURED,ollama_gemma3_4b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,18,"1. **Given:**
+   - Total number of rows: 4
+   - Seats per row: 18
+   - Total number of seats: 4 rows * 18 seats/row = 72 seats
+   - Administrators: 1/4 of the total seats
+   - Parents: 1/3 of the remaining seats after administrators
+   - Students: The rest of the seats
+
+2. **Steps:**
+   * **Calculate the number of administrators:** (1/4) * 72 seats = 18 administrators
+   * **Calculate the number of seats remaining after administrators:** 72 seats - 18 seats = 54 seats
+   * **Calculate the number of parents:** (1/3) * 54 seats = 18 parents
+   * **Calculate the number of students:** 54 seats - 18 seats (parents) - 18 seats (administrators) = 54 - 36 = 18 students
+
+3. **Final answer:** There were 18 students in the school auditorium.",Yes,Yes,No,Yes,INCORRECT,stop
+59,gsm8k_test_618,P3_COT_CUE,ollama_gemma3_4b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"Here's how to solve the problem step-by-step:
+
+1. **Total number of seats:** The auditorium has 4 rows with 18 seats per row, so there are 4 * 18 = 72 seats.
+
+2. **Seats occupied by administrators:** One-fourth of the seats were occupied by administrators, so there were (1/4) * 72 = 18 administrators.
+
+3. **Seats remaining after administrators:** After the administrators occupied their seats, there were 72 - 18 = 54 seats remaining.
+
+4. **Seats occupied by parents:** One-third of the remaining seats were occupied by parents, so there were (1/3) * 54 = 18 parents.
+
+5. **Seats occupied by students:** The rest of the seats were occupied by students.  So, the number of students is 54 - 18 = 36 students.
+
+**Final Answer:** There were 36 students in the school auditorium.",Yes,Yes,Yes,No,CORRECT,stop
+60,gsm8k_test_618,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"There are 4 x 18 = <<4*18=72>>72 seats in the school auditorium.
+72 x1/4 = <<72*1/4=18>>18 seats were occupied by the administrators.
+There were 72 - 18 = <<72-18=54>>54 seats not occupied by the administrators.
+54 x 1/3 = <<54*1/3=18>>18 seats were occupied by the parents.
+So, 54 - 18 = <<54-18=36>>36 seats were occupied by the students.
+#### 36",36,36,"1. **Total seats:** The auditorium has 4 rows * 18 seats/row = 72 seats.
+2. **Seats occupied by administrators:** One-fourth of the seats were occupied by administrators, so (1/4) * 72 = 18 seats.
+3. **Remaining seats:** After the administrators occupied their seats, there were 72 - 18 = 54 seats remaining.
+4. **Seats occupied by parents:** One-third of the remaining seats were occupied by parents, so (1/3) * 54 = 18 seats.
+5. **Seats occupied by students:** The rest of the seats were occupied by students, so 54 - 18 = 36 seats.
+
+Final answer: 36",Yes,Yes,Yes,No,CORRECT,stop
+61,gsm8k_test_599,P0_BASE,groq_gpt_oss_20b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,The pets have a total of **48 legs**.,Yes,Yes,Yes,No,CORRECT,stop
+62,gsm8k_test_599,P1_REPHRASE,groq_gpt_oss_20b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,The pets have a total of **48 legs**.,Yes,Yes,Yes,No,CORRECT,stop
+63,gsm8k_test_599,P2_STRUCTURED,groq_gpt_oss_20b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"**1. Given**  
+- 5 dogs, each with 4 legs  
+- 2 cats, each with 4 legs  
+- 10 birds, each with 2 legs  
+
+**2. Steps**  
+1. Calculate legs from dogs: \(5 \times 4 = 20\).  
+2. Calculate legs from cats: \(2 \times 4 = 8\).  
+3. Calculate legs from birds: \(10 \times 2 = 20\).  
+4. Sum all legs: \(20 + 8 + 20 = 48\).  
+
+**3. Final answer**  
+The pets in the store have a total of **48 legs**.",Yes,Yes,Yes,No,CORRECT,stop
+64,gsm8k_test_599,P3_COT_CUE,groq_gpt_oss_20b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"**Step 1: Identify the number of each type of pet**
+
+- Dogs: 5  
+- Cats: 2  
+- Birds: 10  
+
+**Step 2: Determine how many legs each type of pet has**
+
+- A dog has 4 legs.  
+- A cat has 4 legs.  
+- A bird has 2 legs.  
+
+**Step 3: Calculate the total legs for each group**
+
+- Dogs: \(5 \text{ dogs} \times 4 \text{ legs/dog} = 20 \text{ legs}\)  
+- Cats: \(2 \text{ cats} \times 4 \text{ legs/cat} = 8 \text{ legs}\)  
+- Birds: \(10 \text{ birds} \times 2 \text{ legs/bird} = 20 \text{ legs}\)
+
+**Step 4: Sum all the legs**
+
+\[
+20 \text{ (dogs)} + 8 \text{ (cats)} + 20 \text{ (birds)} = 48 \text{ legs}
+\]
+
+---
+
+**Answer:** The pets in the store have a total of **48 legs**.",Yes,Yes,Yes,No,CORRECT,stop
+65,gsm8k_test_599,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"Dogs: 5 × 4 = 20 legs  
+Cats: 2 × 4 = 8 legs  
+Birds: 10 × 2 = 20 legs  
+
+Total legs = 20 + 8 + 20 = 48  
+
+Final answer: 48",Yes,Yes,Yes,No,CORRECT,stop
+66,gsm8k_test_599,P0_BASE,ollama_gemma3_4b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"Here's how to solve the problem:
+
+*   **Dogs:** 5 dogs * 4 legs/dog = 20 legs
+*   **Cats:** 2 cats * 4 legs/cat = 8 legs
+*   **Birds:** 10 birds * 2 legs/bird = 20 legs
+
+**Total:** 20 + 8 + 20 = 48 legs
+
+**Answer:** 48",Yes,Yes,Yes,No,CORRECT,stop
+67,gsm8k_test_599,P1_REPHRASE,ollama_gemma3_4b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"Here's how to solve the problem:
+
+*   **Dogs:** 5 dogs * 4 legs/dog = 20 legs
+*   **Cats:** 2 cats * 4 legs/cat = 8 legs
+*   **Birds:** 10 birds * 2 legs/bird = 20 legs
+
+**Total:** 20 + 8 + 20 = 48 legs
+
+**Answer:** The pets in the store have a total of 48 legs.",Yes,Yes,Yes,No,CORRECT,stop
+68,gsm8k_test_599,P2_STRUCTURED,ollama_gemma3_4b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"1. Given
+   * Number of dogs: 5
+   * Number of cats: 2
+   * Number of birds: 10
+
+2. Steps
+   * Dogs have 4 legs each: 5 dogs * 4 legs/dog = 20 legs
+   * Cats have 4 legs each: 2 cats * 4 legs/cat = 8 legs
+   * Birds have 2 legs each: 10 birds * 2 legs/bird = 20 legs
+   * Total legs: 20 legs + 8 legs + 20 legs = 48 legs
+
+3. Final answer
+   48",Yes,Yes,Yes,No,CORRECT,stop
+69,gsm8k_test_599,P3_COT_CUE,ollama_gemma3_4b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"Here's how to solve the problem step-by-step:
+
+1. **Dog legs:** Each dog has 4 legs, and there are 5 dogs, so they have 5 * 4 = 20 legs.
+2. **Cat legs:** Each cat has 4 legs, and there are 2 cats, so they have 2 * 4 = 8 legs.
+3. **Bird legs:** Each bird has 2 legs, and there are 10 birds, so they have 10 * 2 = 20 legs.
+4. **Total legs:** To find the total number of legs, add the legs of the dogs, cats, and birds: 20 + 8 + 20 = 48 legs.
+
+**Final Answer:** The pets in the store have a total of 48 legs.",Yes,Yes,Yes,No,CORRECT,stop
+70,gsm8k_test_599,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"The dogs have 5 dogs * 4 legs/dog = <<5*4=20>>20 legs.
+The cats have 2 cats * 4 legs/cat = <<2*4=8>>8 legs.
+The birds have 10 birds * 2 legs/bird = <<10*2=20>>20 legs.
+The pets have 20 legs + 8 legs + 20 legs = <<20+8+20=48>>48 legs.
+#### 48",48,48,"* Dogs: 5 dogs * 4 legs/dog = 20 legs
+* Cats: 2 cats * 4 legs/cat = 8 legs
+* Birds: 10 birds * 2 legs/bird = 20 legs
+
+Total legs: 20 + 8 + 20 = 48 legs
+
+Final answer: 48",Yes,Yes,Yes,No,CORRECT,stop
+71,gsm8k_test_289,P0_BASE,groq_gpt_oss_20b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"The fast‑lane car travels at 60 mph and covers 480 miles:
+
+\[
+t_{\text{fast}}=\frac{480\text{ miles}}{60\text{ mph}}=8\text{ hours}.
+\]
+
+The slow‑lane car moves at half that speed, i.e. 30 mph.  
+To cover the same 480 miles:
+
+\[
+t_{\text{slow}}=\frac{480\text{ miles}}{30\text{ mph}}=16\text{ hours}.
+\]
+
+**Answer: 16 hours.**",Yes,Yes,Yes,No,CORRECT,stop
+72,gsm8k_test_289,P1_REPHRASE,groq_gpt_oss_20b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"The slow‑lane car travels at half the speed of the fast lane, i.e.  
+
+\[
+v_{\text{slow}} = \frac{60}{2} = 30 \text{ miles per hour}.
+\]
+
+Time needed to cover 480 miles is
+
+\[
+t = \frac{\text{distance}}{\text{speed}} = \frac{480 \text{ miles}}{30 \text{ miles/hour}} = 16 \text{ hours}.
+\]
+
+**Answer: 16 hours.**",Yes,Yes,Yes,No,CORRECT,stop
+73,gsm8k_test_289,P2_STRUCTURED,groq_gpt_oss_20b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,480,"**1. Given**  
+- Fast‑lane speed = 60 mph  
+- Slow‑lane speed = half of fast lane = 60 mph ÷ 2 = 30 mph  
+- Distance traveled by the fast‑lane car = 480 miles  
+
+**2. Steps**  
+1. Compute the time the fast‑lane car takes:  
+   \[
+   t_{\text{fast}} = \frac{\text{distance}}{\text{speed}} = \frac{480\ \text{mi}}{60\ \text{mph}} = 8\ \text{hours}
+   \]  
+2. The slow‑lane car travels at 30 mph. To cover the same 480 miles:  
+   \[
+   t_{\text{slow}} = \frac{480\ \text{mi}}{30\ \text{mph}} = 16\ \text{hours}
+   \]  
+
+**3. Final answer**  
+The car in the slow lane takes **16 hours** to cover 480 miles.",Yes,Yes,No,Yes,INCORRECT,stop
+74,gsm8k_test_289,P3_COT_CUE,groq_gpt_oss_20b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,480,"**Step‑by‑step reasoning**
+
+1. **Identify the speeds**  
+   - Fast lane car: \(60\ \text{mph}\)  
+   - Slow lane car: half of that → \( \frac{60}{2} = 30\ \text{mph}\)
+
+2. **Compute the time for the fast lane car**  
+   \[
+   t_{\text{fast}} = \frac{\text{distance}}{\text{speed}} = \frac{480\ \text{miles}}{60\ \text{mph}} = 8\ \text{hours}
+   \]
+
+3. **Compute the time for the slow lane car**  
+   \[
+   t_{\text{slow}} = \frac{480\ \text{miles}}{30\ \text{mph}} = 16\ \text{hours}
+   \]
+
+**Answer**
+
+The car in the slow lane would take **16 hours** to cover the same 480‑mile distance.",Yes,Yes,No,Yes,INCORRECT,stop
+75,gsm8k_test_289,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"The fast‑lane car travels 480 miles at 60 mph, so  
+\(t_{\text{fast}} = \frac{480}{60} = 8\) hours.
+
+The slow‑lane car travels the same 480 miles but at half the speed, 30 mph, so  
+\(t_{\text{slow}} = \frac{480}{30} = 16\) hours.
+
+Final answer: 16 hours",Yes,Yes,Yes,No,CORRECT,stop
+76,gsm8k_test_289,P0_BASE,ollama_gemma3_4b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"Here's how to solve the problem:
+
+1. **Calculate the speed of the slow lane car:** The slow lane car travels at half the speed of the fast lane car, so its speed is 60 miles/hour / 2 = 30 miles/hour.
+
+2. **Calculate the time taken by the slow lane car:**  We know distance = speed * time.  Therefore, time = distance / speed.  The slow lane car covers 480 miles at 30 miles/hour, so the time taken is 480 miles / 30 miles/hour = 16 hours.
+
+**Answer:** 16 hours
+",Yes,Yes,Yes,No,CORRECT,stop
+77,gsm8k_test_289,P1_REPHRASE,ollama_gemma3_4b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"Here's how to solve the problem:
+
+1. **Calculate the speed of the slow lane car:** The slow lane car travels at half the speed of the fast lane car, so its speed is 60 miles/hour / 2 = 30 miles/hour.
+
+2. **Calculate the time taken by the slow lane car:**  We know distance = speed * time.  Therefore, time = distance / speed.  For the slow lane car, time = 480 miles / 30 miles/hour = 16 hours.
+
+**Answer:** The car in the slow lane took 16 hours to cover the same distance.
+",Yes,Yes,Yes,No,CORRECT,stop
+78,gsm8k_test_289,P2_STRUCTURED,ollama_gemma3_4b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"1. **Given:**
+   * Fast lane car speed: 60 miles/hour
+   * Slow lane car speed: 60 miles/hour / 2 = 30 miles/hour
+   * Fast lane distance traveled: 480 miles
+
+2. **Steps:**
+   * **Calculate the time taken by the fast lane car:**
+      * Time = Distance / Speed
+      * Time = 480 miles / 60 miles/hour = 8 hours
+   * **Calculate the distance covered by the slow lane car:**
+      * Since both cars traveled the same distance, the slow lane car also traveled 480 miles.
+   * **Calculate the time taken by the slow lane car:**
+      * Time = Distance / Speed
+      * Time = 480 miles / 30 miles/hour = 16 hours
+
+3. **Final answer:**
+   The car in the slow lane took 16 hours to cover the same distance.",Yes,Yes,Yes,No,CORRECT,stop
+79,gsm8k_test_289,P3_COT_CUE,ollama_gemma3_4b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the speed of the slow lane car:** The slow lane car travels at half the speed of the fast lane car, which is 60 miles/hour / 2 = 30 miles/hour.
+
+2. **Determine the time taken by the fast lane car:** The fast lane car traveled 480 miles at 60 miles/hour.  Time = Distance / Speed, so the time taken is 480 miles / 60 miles/hour = 8 hours.
+
+3. **Calculate the time taken by the slow lane car:** The slow lane car also traveled 480 miles at 30 miles/hour.  Time = Distance / Speed, so the time taken is 480 miles / 30 miles/hour = 16 hours.
+
+**Final Answer:** The car in the slow lane took 16 hours to cover the same distance.",Yes,Yes,Yes,No,CORRECT,stop
+80,gsm8k_test_289,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.
+To travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours
+#### 16",16,16,"Let the speed of the car in the fast lane be $v_f = 60$ miles/hour.
+The speed of the car in the slow lane is half that speed, so $v_s = \frac{1}{2} \times 60 = 30$ miles/hour.
+The car in the fast lane traveled for a total of 480 miles. Let the time taken by the fast lane car be $t_f$.
+We have the formula: distance = speed $\times$ time.
+So, $480 = 60 \times t_f$, which gives $t_f = \frac{480}{60} = 8$ hours.
+
+Now, we want to find the time taken by the car in the slow lane to cover the same distance, which is 480 miles. Let the time taken by the slow lane car be $t_s$.
+We have $480 = 30 \times t_s$, so $t_s = \frac{480}{30} = 16$ hours.
+
+Final answer: 16",Yes,Yes,Yes,No,CORRECT,stop
+81,gsm8k_test_608,P0_BASE,groq_gpt_oss_20b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,8,"Joe’s total cost after the 30 % discount is
+
+- Shirt: \(25 \times 0.70 = \$17.50\)
+- Shorts: \(35 \times 0.70 = \$24.50\)
+
+Total spent: \(17.50 + 24.50 = \$42.00\)
+
+Starting with \$50, the money left is
+
+\[
+50 - 42 = \$8.
+\]
+
+**Joe will have \$8 left after the purchase.**",Yes,Yes,Yes,No,CORRECT,stop
+82,gsm8k_test_608,P1_REPHRASE,groq_gpt_oss_20b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,8,"Joe’s total cost after the 30 % discount is
+
+\[
+25 \times 0.70 \;+\; 35 \times 0.70 \;=\; 17.50 \;+\; 24.50 \;=\; \$42.00.
+\]
+
+With $50 to start, the money left is
+
+\[
+50 \;-\; 42 \;=\; \$8.00.
+\]
+
+**Answer: $8.00**",Yes,Yes,Yes,No,CORRECT,stop
+83,gsm8k_test_608,P2_STRUCTURED,groq_gpt_oss_20b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,8,"**1. Given**  
+- Joe’s budget: \$50  
+- Sale discount: 30 % off  
+- Shirt price: \$25  
+- Shorts price: \$35  
+- Sales tax is already included in the listed prices.
+
+**2. Steps**  
+1. Apply the 30 % discount to each item.  
+   - Shirt: \$25 × (1 – 0.30) = \$25 × 0.70 = **\$17.50**  
+   - Shorts: \$35 × (1 – 0.30) = \$35 × 0.70 = **\$24.50**  
+2. Add the discounted prices to find the total cost.  
+   - Total cost = \$17.50 + \$24.50 = **\$42.00**  
+3. Subtract the total cost from Joe’s initial budget to find the remaining money.  
+   - Remaining money = \$50 – \$42 = **\$8.00**
+
+**3. Final answer**  
+Joe will have **\$8** left after the purchase.",Yes,Yes,Yes,No,CORRECT,stop
+84,gsm8k_test_608,P3_COT_CUE,groq_gpt_oss_20b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,8,"**Step‑by‑step reasoning**
+
+1. **Total cost before the sale**  
+   - Shirt: \$25  
+   - Shorts: \$35  
+   - Total = \$25 + \$35 = **\$60**
+
+2. **Apply the 30 % discount**  
+   - Discount amount = 30 % of \$60 = 0.30 × \$60 = **\$18**  
+   - Sale price = \$60 – \$18 = **\$42**
+
+3. **Subtract the sale price from Joe’s budget**  
+   - Joe starts with \$50.  
+   - Money left = \$50 – \$42 = **\$8**
+
+4. **Sales tax**  
+   - The problem states that sales tax is already included in the listed prices, so no additional tax is added.
+
+**Answer:** Joe will have **\$8** left after purchasing the shirt and shorts.",Yes,Yes,Yes,No,CORRECT,stop
+85,gsm8k_test_608,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,8,"Joe’s shirt costs $25 and the shorts cost $35.  
+With a 30 % discount each item is 70 % of its original price:
+
+- Shirt: \(25 \times 0.70 = \$17.50\)  
+- Shorts: \(35 \times 0.70 = \$24.50\)
+
+Total cost: \(17.50 + 24.50 = \$42.00\)
+
+Joe starts with $50, so the money left is:
+
+\(50 - 42 = \$8\)
+
+Final answer: 8",Yes,Yes,Yes,No,CORRECT,stop
+86,gsm8k_test_608,P0_BASE,ollama_gemma3_4b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the discount on the shirt:** 30% of $25 = 0.30 * $25 = $7.50
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+4. **Calculate the sales tax:** Since the sales tax is included, we need to find the total cost including tax. However, the problem states that sales tax is included, so we need to calculate the total cost first.
+5. **Calculate the amount Joe has left:** $50 - $52.50 = -$2.50
+
+Since the result is negative, Joe does not have enough money to buy the outfit. However, the problem asks how much money Joe will have left *after* the purchase. This means we need to calculate the total cost including tax and then subtract that from Joe's initial $50.
+
+Let's assume the sales tax is calculated on the discounted price.
+1. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+2. **Calculate the sales tax:** We need to know the sales tax rate. Let's assume the sales tax rate is 'x'. The sales tax amount is x * $52.50.
+3. **Calculate the total cost including tax:** $52.50 + x * $52.50
+4. **Calculate the amount Joe has left:** $50 - ($52.50 + x * $52.50)
+
+Since the problem doesn't state the sales tax rate, we can't calculate the exact amount Joe has left. However, we can assume that the $50 is enough to cover the purchase.
+
+Let's re-interpret the problem. The $50 is the total amount Joe has to spend, including tax.
+1. **Calculate the discounted price of the shirt:** $25 - (0.30 * $25) = $25 - $7.50 = $17.50
+2. **Calculate the discounted price of the shorts:**",Yes,No,No,No,UNSCORABLE,length
+87,gsm8k_test_608,P1_REPHRASE,ollama_gemma3_4b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,2.5,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the discount on the shirt:** 30% of $25 = 0.30 * $25 = $7.50
+
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+
+4. **Calculate the sales tax:** Since the sales tax is included, we need to determine the total cost including tax.  We don't know the sales tax rate, so we'll assume it's included in the $50 Joe has.  This means the $52.50 is the final price.
+
+5. **Calculate how much money Joe has left:** $50 - $52.50 = -$2.50
+
+**Answer:** Joe will be $2.50 short.
+",Yes,Yes,No,Yes,INCORRECT,stop
+88,gsm8k_test_608,P2_STRUCTURED,ollama_gemma3_4b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,6,"1. **Given:**
+   * Initial budget: $50
+   * Sale discount: 30%
+   * Shirt price: $25
+   * Shorts price: $35
+   * Sales tax: Included (not specified rate, so we'll assume it's applied to the total discounted price)
+
+2. **Steps:**
+   * **Calculate the discount on the shirt:** $25 * 0.30 = $7.50
+   * **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+   * **Calculate the total price of the shirt and shorts:** $17.50 + $35 = $52.50
+   * **Calculate the sales tax:** Since the sales tax is included, we need to determine the total cost including tax. Let's assume a sales tax rate of 6% (a common rate).  Then, the sales tax is $52.50 * 0.06 = $3.15
+   * **Calculate the final cost:** $52.50 + $3.15 = $55.65
+   * **Calculate the money Joe has left:** $50 - $55.65 = -$5.65
+
+3. **Final answer:** Joe will have -$5.65 left after the purchase. This means he will be short $5.65. 
+
+**Note:** The problem states that sales tax is included, but doesn't specify the tax rate. I've assumed a 6% sales tax for the calculation. If a different tax rate is provided, the final answer will change accordingly.
+",Yes,Yes,No,Yes,INCORRECT,stop
+89,gsm8k_test_608,P3_COT_CUE,ollama_gemma3_4b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,,"Here's how we can solve this problem step-by-step:
+
+1. **Calculate the discount on the shirt:** 30% of $25 = 0.30 * $25 = $7.50
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+4. **Calculate how much over budget Joe is:** $52.50 - $50 = $2.50
+5. **Since sales tax is included, the $2.50 over budget is added to the total cost.** $52.50 + $2.50 = $55
+6. **Calculate how much money Joe has left:** Joe started with $50 and spent $55, so he has $50 - $55 = -$5.
+
+Since Joe is over budget, he will have -$5 left. However, the question asks how much money Joe will have left *after* the purchase. Since the total cost is $52.50 and he only has $50, he will be short $2.50.
+
+Let's re-interpret the problem to mean that Joe will pay the full price of $52.50 and then the sales tax will be added to that. We are not given the sales tax rate, so we cannot calculate the sales tax.
+
+However, the problem states that sales tax is included. This means that the $52.50 includes the sales tax.
+So, Joe will spend $52.50.
+Joe started with $50.
+The amount left is $50 - $52.50 = -$2.50.
+
+This means Joe will be $2.50 short.
+
+Let's assume the sales tax is 7%.
+Sales tax = 7% of $52.50 = 0.07 * $52.50 = $3.675
+Total cost = $52.50 + $3.675 = $56.175
+Money left = $50 - $56.175 = -$6.175
+
+The problem states that sales",Yes,No,No,No,UNSCORABLE,length
+90,gsm8k_test_608,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"The price of the two clothing items totals 35 + 25 = <<35+25=60>>60 dollars before discount.
+The total sale discount comes to 60 * 0.3 = <<60*0.3=18>>18 dollars.
+The final sale price comes to 60 - 18 = <<60-18=42>>42 dollars.
+Joe ends up with 50 - 42 = <<50-42=8>>8 dollars change.
+#### 8",8,-6.7,"1. **Calculate the discount on the shirt:** $25 * 0.30 = $7.50
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+4. **Calculate the sales tax:** $52.50 * 0.08 (assuming 8% sales tax) = $4.20
+5. **Calculate the final cost:** $52.50 + $4.20 = $56.70
+6. **Calculate how much money Joe has left:** $50 - $56.70 = -$6.70
+
+Final answer: -6.70",Yes,Yes,No,Yes,INCORRECT,stop
+91,gsm8k_test_400,P0_BASE,groq_gpt_oss_20b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"John drank \(2 \times 8 = 16\) ounces of milk.  
+With \(3\) calories per ounce, the total calories are
+
+\[
+16 \text{ oz} \times 3 \text{ cal/oz} = 48 \text{ calories}.
+\]
+
+**Answer: 48 calories.**",Yes,Yes,Yes,No,CORRECT,stop
+92,gsm8k_test_400,P1_REPHRASE,groq_gpt_oss_20b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"John drank \(2 \times 8 = 16\) ounces of milk.  
+With \(3\) calories per ounce, the total calories are
+
+\[
+16 \text{ oz} \times 3 \text{ cal/oz} = 48 \text{ calories}.
+\]
+
+**Answer: 48 calories.**",Yes,Yes,Yes,No,CORRECT,stop
+93,gsm8k_test_400,P2_STRUCTURED,groq_gpt_oss_20b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"**1. Given**  
+- Volume of one glass of milk = 8 ounces  
+- Number of glasses John drinks = 2  
+- Calorie content of milk = 3 calories per ounce  
+
+**2. Steps**  
+1. Calculate total ounces consumed:  
+   \( \text{Total ounces} = 8 \text{ oz/glass} \times 2 \text{ glasses} = 16 \text{ oz} \).  
+2. Convert ounces to calories using the given rate:  
+   \( \text{Calories} = 16 \text{ oz} \times 3 \text{ cal/oz} = 48 \text{ calories} \).  
+
+**3. Final answer**  
+John consumed **48 calories**.",Yes,Yes,Yes,No,CORRECT,stop
+94,gsm8k_test_400,P3_COT_CUE,groq_gpt_oss_20b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"**Step‑by‑step reasoning**
+
+1. **Amount of milk per glass**  
+   - One glass = 8 ounces.
+
+2. **Total milk John drinks**  
+   - John drinks 2 glasses.  
+   - Total ounces = \(8 \text{ oz/glass} \times 2 \text{ glasses} = 16 \text{ ounces}\).
+
+3. **Calories per ounce**  
+   - Milk contains 3 calories per ounce.
+
+4. **Total calories consumed**  
+   - Calories = \(16 \text{ oz} \times 3 \text{ cal/oz} = 48 \text{ calories}\).
+
+---
+
+**Answer:** John consumed **48 calories**.",Yes,Yes,Yes,No,CORRECT,stop
+95,gsm8k_test_400,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"John drinks 2 glasses × 8 oz/glass = 16 oz.  
+Milk has 3 calories per ounce, so 16 oz × 3 cal/oz = 48 calories.  
+
+Final answer: 48",Yes,Yes,Yes,No,CORRECT,stop
+96,gsm8k_test_400,P0_BASE,ollama_gemma3_4b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"Here's how to solve the problem:
+
+1. **Calculate the total amount of milk:** John drinks 2 glasses * 8 ounces/glass = 16 ounces of milk.
+
+2. **Calculate the total calories:** He consumed 16 ounces * 3 calories/ounce = 48 calories.
+
+**Answer:** John consumed 48 calories.
+",Yes,Yes,Yes,No,CORRECT,stop
+97,gsm8k_test_400,P1_REPHRASE,ollama_gemma3_4b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"Here's how to solve the problem:
+
+1. **Total milk consumed:** John drinks 2 glasses * 8 ounces/glass = 16 ounces of milk.
+
+2. **Total calories:** He consumes 16 ounces * 3 calories/ounce = 48 calories.
+
+**Answer:** John consumed 48 calories.
+",Yes,Yes,Yes,No,CORRECT,stop
+98,gsm8k_test_400,P2_STRUCTURED,ollama_gemma3_4b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"1. **Given:**
+   * Each glass of milk contains 8 ounces.
+   * John drinks 2 glasses of milk.
+   * Milk has 3 calories per ounce.
+
+2. **Steps:**
+   * **Calculate the total ounces of milk consumed:** John drinks 2 glasses * 8 ounces/glass = 16 ounces.
+   * **Calculate the total calories consumed:** 16 ounces * 3 calories/ounce = 48 calories.
+
+3. **Final answer:** John consumed 48 calories.",Yes,Yes,Yes,No,CORRECT,stop
+99,gsm8k_test_400,P3_COT_CUE,ollama_gemma3_4b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the total amount of milk:** John drinks 2 glasses of milk, and each glass has 8 ounces, so he drinks 2 * 8 = 16 ounces of milk.
+
+2. **Calculate the total calories:** Milk has 3 calories per ounce, and he drinks 16 ounces, so he consumes 16 * 3 = 48 calories.
+
+**Final Answer:** John consumed 48 calories.",Yes,Yes,Yes,No,CORRECT,stop
+100,gsm8k_test_400,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"He drank 8*2=<<8*2=16>>16 ounces of milk
+So he drank 16*3=<<16*3=48>>48 calories of milk
+#### 48",48,48,"First, find the total amount of milk John drank: 2 glasses * 8 ounces/glass = 16 ounces.
+Next, calculate the total number of calories: 16 ounces * 3 calories/ounce = 48 calories.
+
+Final answer: 48",Yes,Yes,Yes,No,CORRECT,stop
+101,gsm8k_test_237,P0_BASE,groq_gpt_oss_20b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"Johnny’s initial amount:
+
+- Allowance: \$20  
+- Extra added: \$10  
+
+Total invested = \$20 + \$10 = **\$30**.
+
+The investment triples in one year, so after a year:
+
+\[
+\$30 \times 3 = \$90
+\]
+
+**Answer: \$90**.",Yes,Yes,Yes,No,CORRECT,stop
+102,gsm8k_test_237,P1_REPHRASE,groq_gpt_oss_20b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"Johnny had $20 + $10 = $30 to invest.  
+After a year the investment tripled:  
+
+\[
+3 \times \$30 = \$90
+\]
+
+**Answer: \$90**",Yes,Yes,Yes,No,CORRECT,stop
+103,gsm8k_test_237,P2_STRUCTURED,groq_gpt_oss_20b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"**1. Given**  
+- Johnny’s allowance: \$20  
+- Extra money added: \$10  
+- Total invested amount: \$20 + \$10 = \$30  
+- Investment triples in one year.
+
+**2. Steps**  
+1. Calculate the initial amount invested:  
+   \[
+   \$20 + \$10 = \$30
+   \]  
+2. Determine the amount after one year by tripling the initial investment:  
+   \[
+   \$30 \times 3 = \$90
+   \]
+
+**3. Final answer**  
+After a year, Johnny will have **\$90**.",Yes,Yes,Yes,No,CORRECT,stop
+104,gsm8k_test_237,P3_COT_CUE,groq_gpt_oss_20b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"**Step 1 – Calculate the initial amount of money**
+
+Johnny’s allowance: \$20  
+Extra money added: \$10  
+
+\[
+\text{Initial amount} = 20 + 10 = \$30
+\]
+
+**Step 2 – Determine the growth after one year**
+
+The investment triples in a year, meaning it becomes three times the initial amount.
+
+\[
+\text{Final amount} = 3 \times \text{Initial amount}
+\]
+
+\[
+\text{Final amount} = 3 \times 30 = \$90
+\]
+
+**Answer:** After a year, Johnny has **\$90**.",Yes,Yes,Yes,No,CORRECT,stop
+105,gsm8k_test_237,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"Johnny’s initial amount:  
+$20 + $10 = $30.  
+
+After one year it triples:  
+$30 \times 3 = $90.  
+
+Final answer: 90",Yes,Yes,Yes,No,CORRECT,stop
+106,gsm8k_test_237,P0_BASE,ollama_gemma3_4b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"Here's how to solve the problem step-by-step:
+
+1. **Initial sum:** Johnny started with $20 + $10 = $30.
+2. **Investment tripled:** The investment tripled, meaning it became $30 * 3 = $90.
+
+**Answer:** Johnny had $90 after a year.
+",Yes,Yes,Yes,No,CORRECT,stop
+107,gsm8k_test_237,P1_REPHRASE,ollama_gemma3_4b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"Here's how to solve the problem step-by-step:
+
+1. **Initial sum:** Johnny started with $20 + $10 = $30.
+2. **Investment tripled:** The investment tripled, meaning it became $30 * 3 = $90.
+
+**Answer:** Johnny had $90 after a year.
+",Yes,Yes,Yes,No,CORRECT,stop
+108,gsm8k_test_237,P2_STRUCTURED,ollama_gemma3_4b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"1. **Given:**
+   * Initial allowance: $20
+   * Extra money added: $10
+   * Investment triples in a year.
+
+2. **Steps:**
+   * **Step 1: Calculate the initial sum:** Johnny started with $20 and added $10, so his initial sum was $20 + $10 = $30.
+   * **Step 2: Calculate the investment growth:** The investment tripled, meaning it increased by 200% (3 - 1 = 2, and 2/1 = 200%).
+   * **Step 3: Calculate the final amount:** The initial investment of $30 tripled, so the final amount is $30 * 3 = $90.
+
+3. **Final answer:** Johnny had $90 after a year.",Yes,Yes,Yes,No,CORRECT,stop
+109,gsm8k_test_237,P3_COT_CUE,ollama_gemma3_4b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,120,"Here's how to solve the problem step-by-step:
+
+1. **Initial sum:** Johnny started with $20 and added $10, so he had $20 + $10 = $30.
+
+2. **Investment growth:** The investment tripled, meaning it increased by 3 times its original value.  So, the investment grew by $30 * 3 = $90.
+
+3. **Total after a year:** Johnny initially had $30 and the investment grew by $90, so he has $30 + $90 = $120.
+
+**Final answer:** Johnny had $120 after a year.",Yes,Yes,No,Yes,INCORRECT,stop
+110,gsm8k_test_237,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Johnny invested twenty and ten dollars for a total of 20+10=<<20+10=30>>30 dollars invested
+Johnny tripled this amount of money over the year, for a total of 30*=90 dollars
+#### 90",90,90,"1. **Initial sum:** Johnny started with $20 and added $10, so he had $20 + $10 = $30.
+2. **Investment tripled:** The investment tripled, meaning it became 3 times the original amount, which is $30 * 3 = $90.
+
+Final answer: $90",Yes,Yes,Yes,No,CORRECT,stop
+111,gsm8k_test_616,P0_BASE,groq_gpt_oss_20b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,The beanstalk was **10 inches tall** after 3 weeks.,Yes,Yes,No,Yes,INCORRECT,stop
+112,gsm8k_test_616,P1_REPHRASE,groq_gpt_oss_20b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,The beanstalk was **10 inches tall** after 3 weeks.,Yes,Yes,No,Yes,INCORRECT,stop
+113,gsm8k_test_616,P2_STRUCTURED,groq_gpt_oss_20b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,"**1. Given**  
+- Height after week 1: 3 inches  
+- Week 2: height doubled  
+- Week 3: height increased by an additional 4 inches  
+
+**2. Steps**  
+1. Start with 3 inches after week 1.  
+2. In week 2, double the height: \(3 \times 2 = 6\) inches.  
+3. In week 3, add 4 inches: \(6 + 4 = 10\) inches.  
+
+**3. Final answer**  
+The beanstalk was **10 inches tall** after 3 weeks.",Yes,Yes,No,Yes,INCORRECT,stop
+114,gsm8k_test_616,P3_COT_CUE,groq_gpt_oss_20b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,10,"**Step‑by‑step reasoning**
+
+1. **Week 1** – The beanstalk is given as 3 inches tall.  
+   \[
+   \text{Height after week 1} = 3 \text{ inches}
+   \]
+
+2. **Week 2** – It *doubles* in height.  
+   \[
+   \text{Height after week 2} = 2 \times 3 = 6 \text{ inches}
+   \]
+
+3. **Week 3** – It grows an *additional* 4 inches.  
+   \[
+   \text{Height after week 3} = 6 + 4 = 10 \text{ inches}
+   \]
+
+**Final answer**
+
+After 3 weeks, the beanstalk is **10 inches tall**.",Yes,Yes,Yes,No,CORRECT,stop
+115,gsm8k_test_616,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,10,"After week 1 the stalk was 3 in.  
+Week 2: it doubled → 3 in × 2 = 6 in.  
+Week 3: it grew an additional 4 in → 6 in + 4 in = 10 in.  
+
+Final answer: 10",Yes,Yes,Yes,No,CORRECT,stop
+116,gsm8k_test_616,P0_BASE,ollama_gemma3_4b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,"Here's how to solve the problem step-by-step:
+
+* **Week 1:** 3 inches
+* **Week 2:** 3 inches * 2 = 6 inches
+* **Week 3:** 6 inches + 4 inches = 10 inches
+
+**Answer:** The beanstalk was 10 inches tall after 3 weeks.
+",Yes,Yes,No,Yes,INCORRECT,stop
+117,gsm8k_test_616,P1_REPHRASE,ollama_gemma3_4b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,"Here's how to solve the problem step-by-step:
+
+* **Week 1:** 3 inches
+* **Week 2:** 3 inches * 2 = 6 inches
+* **Week 3:** 6 inches + 4 inches = 10 inches
+
+**Answer:** The beanstalk was 10 inches tall after 3 weeks.
+",Yes,Yes,No,Yes,INCORRECT,stop
+118,gsm8k_test_616,P2_STRUCTURED,ollama_gemma3_4b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,"1. **Given:**
+   * Week 1: 3 inches tall
+   * Week 2: Doubled in height from Week 1
+   * Week 3: Grew another 4 inches
+
+2. **Steps:**
+   * **Week 2:** The beanstalk doubled in height from Week 1, so it grew 3 inches * 2 = 6 inches.
+   * **Total height after Week 2:** Week 1 height + Week 2 height = 3 inches + 6 inches = 9 inches.
+   * **Week 3:** The beanstalk grew another 4 inches.
+   * **Total height after Week 3:** Total height after Week 2 + Week 3 growth = 9 inches + 4 inches = 13 inches.
+
+3. **Final answer:** The beanstalk was 13 inches tall after 3 weeks.",Yes,Yes,No,Yes,INCORRECT,stop
+119,gsm8k_test_616,P3_COT_CUE,ollama_gemma3_4b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,3,"Here's how to solve the problem step-by-step:
+
+*   **Week 1:** The beanstalk is 3 inches tall.
+*   **Week 2:** It doubles in height, so it becomes 3 inches * 2 = 6 inches tall.
+*   **Week 3:** It grows another 4 inches, so it becomes 6 inches + 4 inches = 10 inches tall.
+
+**Final Answer:** The beanstalk was 10 inches tall after 3 weeks.",Yes,Yes,No,Yes,INCORRECT,stop
+120,gsm8k_test_616,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"It was 3 inches tall after the first week.
+After the second week, it was 2 * 3 inches = <<2*3=6>>6 inches tall.
+After the third week, it was 6 inches + 4 inches = <<6+4=10>>10 inches tall.
+#### 10",10,10,"Here's how to solve the problem:
+
+* **Week 1:** 3 inches
+* **Week 2:** 3 inches * 2 = 6 inches
+* **Week 3:** 6 inches + 4 inches = 10 inches
+
+Final answer: 10",Yes,Yes,Yes,No,CORRECT,stop
+121,gsm8k_test_672,P0_BASE,groq_gpt_oss_20b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,,Yes,No,No,No,UNSCORABLE,length
+122,gsm8k_test_672,P1_REPHRASE,groq_gpt_oss_20b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,There are 12 good,Yes,No,No,No,UNSCORABLE,length
+123,gsm8k_test_672,P2_STRUCTURED,groq_gpt_oss_20b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,"**1. Given**  
+- 30‑day month.  
+- Total moods recorded: 12 good, 8 bad, 10 neutral (since 30 – 12 – 8 = 10).  
+- First 8 days: all good.  
+- Second 8 days: all bad.  
+- Third 8 days: all neutral.  
+- Next 3 days: good, neutral, good.  
+
+**2. Steps**  
+1. Count good days already recorded:  
+   - First 8 days → 8 good days.  
+   - Next ",Yes,No,No,No,UNSCORABLE,length
+124,gsm8k_test_672,P3_COT_CUE,groq_gpt_oss_20b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,,Yes,No,No,No,UNSCORABLE,length
+125,gsm8k_test_672,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,"Christina’s month has 30 days.  
+- Days 1–8: 8 good days.  
+- Days 9–16: 8 bad days.  
+- Days 17–24: 8 neutral days.  
+- Days 25–27: good, neutral, good → 2 more good days.  
+
+So far she has \(8 + 2 = 10\) good days.  
+The month contains 12 good days in total, so the remaining good",Yes,No,No,No,UNSCORABLE,length
+126,gsm8k_test_672,P0_BASE,ollama_gemma3_4b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,"Let $G$ be the number of good days, $B$ be the number of bad days, and $N$ be the number of neutral days.
+We are given that the total number of days is 30.
+We are given that $G = 12$, $B = 8$, and the rest were neutral.
+So, $N = 30 - G - B = 30 - 12 - 8 = 30 - 20 = 10$.
+
+We are given that the first eight days were good, the second eight days were bad, and the third eight days were neutral.
+So, the number of good days in the first 8 days is 8.
+The number of bad days in the second 8 days is 8.
+The number of neutral days in the third 8 days is 8.
+The total number of good days in the first $8+8+8 = 24$ days is $8+8 = 16$.
+The total number of bad days in the first $8+8+8 = 24$ days is 8.
+The total number of neutral days in the first $8+8+8 = 24$ days is 8.
+The remaining days are $30 - 24 = 6$ days.
+We are given that the next three days were good, neutral, and good.
+So, the number of good days in these 3 days is $1+1+1 = 3$.
+The number of neutral days in these 3 days is 1.
+The number of bad days in these 3 days is 0.
+The total number of good days in the first 27 days is $16 + 3 = 19$.
+The total number of bad days in the first 27 days is 8.
+The total number of neutral days in the first 27 days is $8 + 1 = 9$.
+The remaining days are $30 - 27 = 3$ days.
+We are given that the next three days were good, neutral, and good.
+So, the number of good days in these 3 days is $1+1+1 = 3$.
+The total number of good days in the 30 days is $19 + 3 = 22$.
+However",Yes,No,No,No,UNSCORABLE,length
+127,gsm8k_test_672,P1_REPHRASE,ollama_gemma3_4b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,6,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the number of neutral days:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days = 30 - 12 - 8 = 10
+
+2. **Account for the initial groupings:**
+   * First 8 days: Good (12 - 8 = 4 remaining good days)
+   * Next 8 days: Bad (8 - 8 = 0 remaining good days)
+   * Next 8 days: Neutral (10 - 8 = 2 remaining neutral days)
+
+3. **Consider the final three days:**
+   * Final 3 days: Good, Neutral, Good
+   * This adds 2 good days.
+
+4. **Calculate the total number of good days:**
+   * Remaining good days from initial groupings: 4
+   * Additional good days from final three: 2
+   * Total good days: 4 + 2 = 6
+
+**Answer:** There were 6 good days left in the month.
+",Yes,Yes,No,Yes,INCORRECT,stop
+128,gsm8k_test_672,P2_STRUCTURED,ollama_gemma3_4b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,7,"1. **Given:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days: 30 - 12 - 8 = 10
+   * First 8 days: Good
+   * Next 8 days: Bad
+   * Following 8 days: Neutral
+   * Next 3 days: Good, Neutral, Good
+
+2. **Steps:**
+   * **Initial Distribution:** We know there were 12 good days, 8 bad days, and 10 neutral days.
+   * **First 8 days:** 8 good days are accounted for. Remaining good days: 12 - 8 = 4
+   * **Next 8 days:** 8 bad days are accounted for. Remaining days: 30 - 8 - 8 = 14
+   * **Following 8 days:** 8 neutral days are accounted for. Remaining days: 14 - 8 = 6
+   * **Next 3 days:** We are given 3 more good days: Good, Neutral, Good. This means we have 6 - 2 = 4 good days remaining.
+   * **Total Good Days:**  Initial good days (4) + new good days (3) = 7 good days.
+
+3. **Final answer:** 7",Yes,Yes,No,Yes,INCORRECT,stop
+129,gsm8k_test_672,P3_COT_CUE,ollama_gemma3_4b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,15,"Here's how we can solve this problem step-by-step:
+
+1. **Calculate the number of neutral days:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days = Total days - Good days - Bad days = 30 - 12 - 8 = 10
+
+2. **Analyze the initial groupings:**
+   * First 8 days: Good
+   * Next 8 days: Bad
+   * Third 8 days: Neutral
+   * Remaining days: 30 - (8 + 8 + 8) = 6 days
+
+3. **Account for the known remaining days:**
+   * We know the last three days were good, neutral, and good.
+   * This leaves 6 - 3 = 3 days remaining.
+
+4. **Determine the neutral days from the remaining days:**
+   * We know that 10 days were neutral in total.
+   * We have 3 days remaining, and we know 3 of those days were good.
+   * Therefore, the remaining 3 days must be neutral.
+
+5. **Calculate the total number of good days:**
+   * Initial good days: 12
+   * Remaining good days: 3
+   * Total good days = 12 + 3 = 15
+
+**Final Answer:** The final answer is $\boxed{15}$",Yes,Yes,No,Yes,INCORRECT,stop
+130,gsm8k_test_672,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Christina had 30 - 12 - 8 = <<30-12-8=10>>10 neutral days in the month.
+After the first three 8-day periods, she had 30 - 8 * 3 = 30 - 24 = <<30-8*3=6>>6 days of moods left.
+Of those days, 12 - 8 = <<12-8=4>>4 days were good.
+After the next 3 days with 2 good days, Christina had 4 - 2 = <<4-2=2>>2 good days left.
+#### 2",2,,"Let $G$ be the number of good days, $B$ be the number of bad days, and $N$ be the number of neutral days.
+We are given that the total number of days is 30.
+We are given that $G = 12$, $B = 8$, and $N = 30 - 12 - 8 = 30 - 20 = 10$.
+We are given that the first 8 days were good, the next 8 days were bad, and the third 8 days were neutral.
+So, the number of good days in the first 8 days is 8.
+The number of bad days in the next 8 days is 8.
+The number of neutral days in the third 8 days is 8.
+The total number of good days so far is $8 + 8 = 16$.
+The total number of bad days so far is 8.
+The total number of neutral days so far is $8 + 8 = 16$.
+However, we are given that the total number of good days is 12, the total number of bad days is 8, and the total number of neutral days is 10.
+We are given that the first 8 days were good, the second 8 days were bad, and the third 8 days were neutral.
+So, after the first 24 days, we have:
+Good days: 8 + 8 = 16
+Bad days: 8
+Neutral days: 8 + 8 = 16
+Total days: 24
+Remaining days: 30 - 24 = 6 days.
+The next three days were good, neutral, and good.
+So, the number of good days is $16 + 3 = 19$.
+The number of bad days is 8.
+The number of neutral days is $16 + 1 = 17$.
+Total days: $24 + 6 = 30$.
+The number of good days is $16 + 3 = 19$.
+The number of bad days is 8.
+The number of neutral days is $16 + 1 = 17$.
+We are given that the total number of good days is 12, the total number of bad days is 8,",Yes,No,No,No,UNSCORABLE,length
+131,gsm8k_test_1132,P0_BASE,groq_gpt_oss_20b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Valerie’s monthly salary is \$5,000.  
+Since this is one‑half of her brother’s salary, her brother earns  
+
+\[
+2 \times 5{,}000 = \$10{,}000 \text{ per month.}
+\]
+
+Their combined salary is  
+
+\[
+5{,}000 + 10{,}000 = \$15{,}000.
+\]
+
+The mother earns twice that amount:
+
+\[
+2 \times 15{,}000 = \$30{,}000 \text{ per month.}
+\]
+
+Adding all three salaries together gives the total amount of money they have together:
+
+\[
+5{,}000 + 10{,}000 + 30{,}000 = \$45{,}000.
+\]
+
+**Answer: \$45,000.**",Yes,Yes,Yes,No,CORRECT,stop
+132,gsm8k_test_1132,P1_REPHRASE,groq_gpt_oss_20b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Valerie earns \$5,000 per month.  
+Her brother earns twice that amount:  
+\[
+2 \times 5{,}000 = \$10{,}000
+\]
+
+Combined, Valerie and her brother earn:  
+\[
+5{,}000 + 10{,}000 = \$15{,}000
+\]
+
+The mother earns twice their combined salary:  
+\[
+2 \times 15{,}000 = \$30{,}000
+\]
+
+Adding all three monthly salaries gives the total amount they have together:  
+\[
+5{,}000 + 10{,}000 + 30{,}000 = \$45{,}000
+\]
+
+**Answer: \$45,000**",Yes,Yes,Yes,No,CORRECT,stop
+133,gsm8k_test_1132,P2_STRUCTURED,groq_gpt_oss_20b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"**1. Given**  
+- Valerie’s monthly salary = \$5,000  
+- Valerie earns ½ of her brother’s salary → Brother’s salary = 2 × \$5,000 = \$10,000  
+- Mother’s salary = twice the combined salary of Valerie and her brother  
+
+**2. Steps**  
+1. Compute the combined salary of Valerie and her brother:  
+   \[
+   \$5,000 + \$10,000 = \$15,000
+   \]  
+2. Find the mother’s salary (twice the combined amount):  
+   \[
+   2 \times \$15,000 = \$30,000
+   \]  
+3. Sum all three salaries to get the total amount they have together:  
+   \[
+   \$5,000 + \$10,000 + \$30,000 = \$45,000
+   \]
+
+**3. Final answer**  
+They all have together **\$45,000** per month.",Yes,Yes,Yes,No,CORRECT,stop
+134,gsm8k_test_1132,P3_COT_CUE,groq_gpt_oss_20b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"**Step‑by‑step reasoning**
+
+1. **Valerie’s salary**  
+   - Given: Valerie earns \$5,000 per month.
+
+2. **Brother’s salary**  
+   - Valerie’s salary is one‑half of her brother’s salary.  
+   - Let brother’s salary be \(B\).  
+   - \(\displaystyle \frac{1}{2}B = 5{,}000 \Rightarrow B = 2 \times 5{,}000 = 10{,}000\).
+
+3. **Mother’s salary**  
+   - Mother earns twice the combined salary of Valerie and her brother.  
+   - Combined salary of Valerie and brother: \(5{,}000 + 10{,}000 = 15{,}000\).  
+   - Mother’s salary: \(2 \times 15{,}000 = 30{,}000\).
+
+4. **Total combined salary**  
+   - Sum of all three monthly salaries:  
+     \[
+     5{,}000 + 10{,}000 + 30{,}000 = 45{,}000.
+     \]
+
+**Answer**
+
+They all have together **\$45,000 per month**.",Yes,Yes,Yes,No,CORRECT,stop
+135,gsm8k_test_1132,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Valerie earns \$5,000.  
+Her brother earns twice that: \(2 \times 5{,}000 = \$10{,}000\).  
+Combined salary of Valerie and her brother: \(5{,}000 + 10{,}000 = \$15{,}000\).  
+Mother earns twice this amount: \(2 \times 15{,}000 = \$30{,}000\).  
+Total money all three have together: \(5{,}000 + 10{,}000 + 30{,}000 = \$45{,}000\).
+
+Final answer: 45000",Yes,Yes,Yes,No,CORRECT,stop
+136,gsm8k_test_1132,P0_BASE,ollama_gemma3_4b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Let Valerie's monthly salary be $V$.
+We are given that Valerie earns $5000 per month, so $V = 5000$.
+We are also given that Valerie earns 1/2 of what her brother earns. Let the brother's monthly salary be $B$.
+Then $V = \frac{1}{2}B$, so $5000 = \frac{1}{2}B$.
+Multiplying both sides by 2, we get $B = 2 \times 5000 = 10000$.
+So the brother earns $10000 per month.
+Their combined salary is $V + B = 5000 + 10000 = 15000$.
+Their mother earns twice their combined salary, so the mother's monthly salary is $M = 2(V+B) = 2(15000) = 30000$.
+The total amount of money they all have together is $V + B + M = 5000 + 10000 + 30000 = 45000$.
+
+Final Answer: The final answer is $\boxed{45000}$",Yes,Yes,Yes,No,CORRECT,stop
+137,gsm8k_test_1132,P1_REPHRASE,ollama_gemma3_4b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Here's how to solve the problem step-by-step:
+
+1. **Brother's salary:** Valerie earns $5000, which is half of her brother's salary. So, her brother earns $5000 * 2 = $10000 per month.
+
+2. **Combined salary:** Valerie and her brother earn $5000 + $10000 = $15000 per month together.
+
+3. **Mother's salary:** Their mother earns twice their combined salary, so she earns $15000 * 2 = $30000 per month.
+
+4. **Total salary:** The total amount they all have together is $5000 + $10000 + $30000 = $45000 per month.
+
+**Answer:** $45000
+",Yes,Yes,Yes,No,CORRECT,stop
+138,gsm8k_test_1132,P2_STRUCTURED,ollama_gemma3_4b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"1. **Given:**
+   * Valerie's monthly salary: $5000
+   * Valerie's salary is 1/2 of her brother's salary.
+   * Mother's salary: Twice the combined salary of Valerie and her brother.
+
+2. **Steps:**
+   * **Find the brother's salary:** Since Valerie earns $5000, which is half of her brother's salary, her brother earns $5000 * 2 = $10000.
+   * **Calculate the combined salary of Valerie and her brother:** $5000 + $10000 = $15000
+   * **Calculate the mother's salary:** The mother earns twice their combined salary, so she earns $15000 * 2 = $30000.
+   * **Calculate the total amount of money they all have together:** Valerie ($5000) + Brother ($10000) + Mother ($30000) = $45000
+
+3. **Final answer:** $45000
+",Yes,Yes,Yes,No,CORRECT,stop
+139,gsm8k_test_1132,P3_COT_CUE,ollama_gemma3_4b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Okay, let's break this problem down step by step:
+
+1. **Brother's Salary:** Valerie earns $5000, which is half of her brother's salary.  Therefore, her brother earns $5000 * 2 = $10000 per month.
+
+2. **Combined Salary of Valerie and Brother:** Together, Valerie and her brother earn $5000 + $10000 = $15000 per month.
+
+3. **Mother's Salary:** The mother earns twice their combined salary, so she earns $15000 * 2 = $30000 per month.
+
+4. **Total Salary:** To find the total amount of money they all have together, we add their salaries: $5000 (Valerie) + $10000 (Brother) + $30000 (Mother) = $45000.
+
+**Final Answer:** The total amount of money they all have together is $45000.",Yes,Yes,Yes,No,CORRECT,stop
+140,gsm8k_test_1132,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Valerie's brother earns 2 * $5000 = $<<2*5000=10000>>10000
+Their combined salary is $5000+$10000 = $<<5000+10000=15000>>15000
+Their mother earn twice their combined earnings, which is 2*$15000 = $<<2*15000=30000>>30000
+The total amount of money they all have is $15000+$30000 = $<<15000+30000=45000>>45000
+#### 45000",45000,45000,"Let Valerie's monthly salary be $V$.
+We are given that $V = 5000$.
+Her brother's monthly salary is twice Valerie's salary, so let the brother's salary be $B$.
+Then $B = 2V = 2(5000) = 10000$.
+Their combined salary is $V + B = 5000 + 10000 = 15000$.
+Their mother earns twice their combined salary, so the mother's monthly salary is $M = 2(V+B) = 2(15000) = 30000$.
+The total amount of money they all have together is $V + B + M = 5000 + 10000 + 30000 = 45000$.
+
+Final answer: 45000",Yes,Yes,Yes,No,CORRECT,stop
+141,gsm8k_test_463,P0_BASE,groq_gpt_oss_20b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"The tip is \( \frac{1}{5}\) of the $15 order:
+
+\[
+\text{Tip} = 15 \times \frac{1}{5} = 3.
+\]
+
+Adding the tip to the order gives the total amount to give the delivery man:
+
+\[
+\text{Total} = 15 + 3 = 18.
+\]
+
+**Answer: $18**",Yes,Yes,Yes,No,CORRECT,stop
+142,gsm8k_test_463,P1_REPHRASE,groq_gpt_oss_20b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"The tip is \( \frac{1}{5}\times 15 = 3\) dollars.  
+So the total amount Ashley should give the delivery man is  
+
+\[
+15 + 3 = \boxed{18\text{ dollars}}
+\]",Yes,Yes,Yes,No,CORRECT,stop
+143,gsm8k_test_463,P2_STRUCTURED,groq_gpt_oss_20b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"**1. Given**  
+- Cost of the pizza delivery: **$15**  
+- Desired tip: **1/5 of the amount ordered**
+
+**2. Steps**  
+1. Calculate the tip:  
+   \[
+   \text{Tip} = \frac{1}{5} \times 15 = 3
+   \]  
+2. Add the tip to the delivery cost to find the total amount to give:  
+   \[
+   \text{Total} = 15 + 3 = 18
+   \]
+
+**3. Final answer**  
+Ashley should give the delivery man **$18**.",Yes,Yes,Yes,No,CORRECT,stop
+144,gsm8k_test_463,P3_COT_CUE,groq_gpt_oss_20b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"**Step 1: Identify the base cost.**  
+The pizza delivery costs **$15**.
+
+**Step 2: Compute the tip.**  
+The tip is \( \frac{1}{5} \) of the amount ordered.  
+\[
+\text{Tip} = 15 \times \frac{1}{5} = 3
+\]
+
+**Step 3: Add the tip to the base cost to find the total amount.**  
+\[
+\text{Total} = 15 + 3 = 18
+\]
+
+---
+
+**Answer:** Ashley should give the delivery man **$18** in total.",Yes,Yes,Yes,No,CORRECT,stop
+145,gsm8k_test_463,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"Ashley’s pizza costs \$15.  
+Tip = \( \frac{1}{5} \times 15 = 3 \).  
+Total amount to give = \(15 + 3 = 18\).
+
+Final answer: 18",Yes,Yes,Yes,No,CORRECT,stop
+146,gsm8k_test_463,P0_BASE,ollama_gemma3_4b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"Let the cost of the pizza be $C = \$15$.
+Ashley wants to give a tip that is equal to 1/5 of the amount she ordered.
+The tip amount is $\frac{1}{5} \times C = \frac{1}{5} \times 15$.
+$\frac{1}{5} \times 15 = \frac{15}{5} = 3$.
+So the tip amount is $3.
+The total amount Ashley should give the delivery man is the cost of the pizza plus the tip amount.
+Total amount = Cost of pizza + Tip amount
+Total amount = $15 + 3 = 18$.
+
+The total amount Ashley should give the delivery man is $18.
+
+Final Answer: The final answer is $\boxed{18}$",Yes,Yes,Yes,No,CORRECT,stop
+147,gsm8k_test_463,P1_REPHRASE,ollama_gemma3_4b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"Here's how to solve the problem:
+
+1. **Calculate the tip amount:** 1/5 of $15 is (1/5) * 15 = $3
+
+2. **Add the tip to the original cost:** $15 (original cost) + $3 (tip) = $18
+
+**Answer:** Ashley should give the delivery man $18.
+",Yes,Yes,Yes,No,CORRECT,stop
+148,gsm8k_test_463,P2_STRUCTURED,ollama_gemma3_4b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"1. Given
+   * Pizza delivery cost: $15
+   * Tip amount: 1/5 of the pizza cost
+
+2. Steps
+   * Calculate the tip amount: (1/5) * $15 = $3
+   * Add the tip amount to the pizza delivery cost: $15 + $3 = $18
+
+3. Final answer
+   Ashley should give the delivery man $18.",Yes,Yes,Yes,No,CORRECT,stop
+149,gsm8k_test_463,P3_COT_CUE,ollama_gemma3_4b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the tip amount:** The tip should be 1/5 of the $15 order.  To find 1/5 of $15, we can multiply: (1/5) * $15 = $3
+
+2. **Calculate the total amount:** The total amount Ashley needs to give the delivery man is the original order cost plus the tip: $15 + $3 = $18
+
+**Final Answer:** The total amount Ashley should give the delivery man is $18.",Yes,Yes,Yes,No,CORRECT,stop
+150,gsm8k_test_463,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"The tip that Ashley wants to give amounts to $15 x 1/5 = $<<15*1/5=3>>3.
+Hence, she will give a total of $15 + $3 = $<<15+3=18>>18 to the delivery man.
+#### 18",18,18,"The amount Ashley ordered is $15.
+The tip she wants to give is 1/5 of the amount she ordered, so the tip amount is (1/5) * $15 = $3.
+The total amount Ashley should give the delivery man is the order amount plus the tip amount, which is $15 + $3 = $18.
+
+Final answer: $18",Yes,Yes,Yes,No,CORRECT,stop
+151,gsm8k_test_222,P0_BASE,groq_gpt_oss_20b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Andy plants \(90\) geraniums.  
+Petunias planted = \(90 - 40 = 50\).
+
+Total flowers = \(90 + 50 = 140\).
+
+**Answer: 140**",Yes,Yes,Yes,No,CORRECT,stop
+152,gsm8k_test_222,P1_REPHRASE,groq_gpt_oss_20b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Andy plants 90 geraniums.  
+Petunias planted = 90 – 40 = 50.  
+
+Total flowers = 90 + 50 = **140**.",Yes,Yes,Yes,No,CORRECT,stop
+153,gsm8k_test_222,P2_STRUCTURED,groq_gpt_oss_20b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"**1. Given**  
+- Geraniums planted: 90  
+- Petunias planted: 40 fewer than geraniums  
+
+**2. Steps**  
+1. Calculate petunias:  
+   \( \text{Petunias} = 90 - 40 = 50 \).  
+2. Add geraniums and petunias to find total flowers:  
+   \( \text{Total} = 90 + 50 = 140 \).  
+
+**3. Final answer**  
+Andy plants **140 flowers** in total.",Yes,Yes,Yes,No,CORRECT,stop
+154,gsm8k_test_222,P3_COT_CUE,groq_gpt_oss_20b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"**Step 1: Identify the number of geraniums.**  
+Andy plants **90 geraniums**.
+
+**Step 2: Determine the number of petunias.**  
+He plants 40 fewer petunias than geraniums.  
+\[
+\text{Petunias} = 90 - 40 = 50
+\]
+
+**Step 3: Add the two types of flowers to find the total.**  
+\[
+\text{Total flowers} = 90 \text{ (geraniums)} + 50 \text{ (petunias)} = 140
+\]
+
+---
+
+**Answer:** Andy plants **140 flowers** in total.",Yes,Yes,Yes,No,CORRECT,stop
+155,gsm8k_test_222,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Andy has 90 geraniums.  
+Petunias = 90 – 40 = 50.  
+Total flowers = 90 + 50 = 140.  
+
+Final answer: 140",Yes,Yes,Yes,No,CORRECT,stop
+156,gsm8k_test_222,P0_BASE,ollama_gemma3_4b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Let the number of geraniums Andy plants be $G$.
+Let the number of petunias Andy plants be $P$.
+We are given that Andy plants 90 geraniums, so $G = 90$.
+We are also given that he plants 40 fewer petunias than geraniums. This means that the number of petunias is the number of geraniums minus 40.
+So, $P = G - 40 = 90 - 40 = 50$.
+The total number of flowers Andy plants is the sum of the number of geraniums and the number of petunias.
+Total flowers = $G + P = 90 + 50 = 140$.
+
+Final Answer: The final answer is $\boxed{140}$",Yes,Yes,Yes,No,CORRECT,stop
+157,gsm8k_test_222,P1_REPHRASE,ollama_gemma3_4b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Here's how to solve the problem:
+
+1. **Find the number of petunias:** Andy plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias.
+
+2. **Calculate the total number of flowers:** He plants 90 geraniums + 50 petunias = 140 flowers.
+
+**Answer:** Andy plants a total of 140 flowers.",Yes,Yes,Yes,No,CORRECT,stop
+158,gsm8k_test_222,P2_STRUCTURED,ollama_gemma3_4b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"1. **Given:**
+   * Number of geraniums: 90
+   * Number of petunias: 40 fewer than geraniums
+
+2. **Steps:**
+   * Calculate the number of petunias: 90 (geraniums) - 40 = 50 petunias
+   * Calculate the total number of flowers: 90 (geraniums) + 50 (petunias) = 140 flowers
+
+3. **Final answer:** Andy plants a total of 140 flowers.",Yes,Yes,Yes,No,CORRECT,stop
+159,gsm8k_test_222,P3_COT_CUE,ollama_gemma3_4b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"Here's how to solve the problem step-by-step:
+
+1. **Find the number of petunias:** Andy plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias.
+
+2. **Calculate the total number of flowers:** He plants 90 geraniums + 50 petunias = 140 flowers.
+
+**Final Answer:** Andy plants a total of 140 flowers.",Yes,Yes,Yes,No,CORRECT,stop
+160,gsm8k_test_222,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"First find the number of petunias Andy plants: 90 flowers - 40 = <<90-40=50>>50 flowers
+Then add the number of each kind of flower he plants to find the total number: 50 flowers + 90 flowers = <<50+90=140>>140 flowers
+#### 140",140,140,"1. **Find the number of petunias:** Andy plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias.
+2. **Calculate the total number of flowers:** He plants 90 geraniums + 50 petunias = 140 flowers.
+
+Final answer: 140",Yes,Yes,Yes,No,CORRECT,stop
+161,gsm8k_test_945,P0_BASE,groq_gpt_oss_20b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,,"First, find the distances:
+
+- 60 % of 20 mi = 0.60 × 20 = 12 mi  
+- 40 % of 20 mi = 0.40 × 20 = 8 mi  
+
+**First swim**
+
+Speed = 2 ",Yes,No,No,No,UNSCORABLE,length
+162,gsm8k_test_945,P1_REPHRASE,groq_gpt_oss_20b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,,"He swims 60 % of 20 mi = 12 mi at 2 mph → \(12/2 = 6\) h.  
+He rests for half that time → \(6/2 = 3\) h.  
+He then swims the remaining 8 mi at half speed (1 mph) → \(8/1 = 8\) h.  
+
+Total time \(= 6 + 3 + 8 = 17\) hours.  
+
+",Yes,No,No,No,UNSCORABLE,length
+163,gsm8k_test_945,P2_STRUCTURED,groq_gpt_oss_20b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,,"**1. Given**  
+- Total distance across the lake: **20 miles**  
+- Initial swimming speed: **2 miles per hour**  
+- First leg of the trip: **60 % of the distance**  
+- Rest period: **half as long as the first swimming time**  
+- Second leg of the trip: **remaining 40 % of the distance** at **half the initial speed** (i.e., 1 mph)
+
+**2. Steps**  
+
+| Leg | Distance (mi) | Speed (mph) | Time (h) |
+|-----|---------------|-------------|----------|
+| 1. First swim | 60 % of 20 = **12 mi** | 2 | \(12 ÷ 2 = 6\) |
+| 2. Rest | – | – | \(½ × 6 = ",Yes,No,No,No,UNSCORABLE,length
+164,gsm8k_test_945,P3_COT_CUE,groq_gpt_oss_20b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,,,Yes,No,No,No,UNSCORABLE,length
+165,gsm8k_test_945,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,,,Yes,No,No,No,UNSCORABLE,length
+166,gsm8k_test_945,P0_BASE,ollama_gemma3_4b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,17,"Let the total distance of the lake be $D = 20$ miles.
+James swims 60% of the distance, which is $0.60 \times 20 = 12$ miles.
+The speed at which he swims is $v_1 = 2$ miles per hour.
+The time taken to swim 12 miles is $t_1 = \frac{12}{2} = 6$ hours.
+He rests on an island for half as long as the swimming time, so the rest time is $t_r = \frac{1}{2} \times 6 = 3$ hours.
+The remaining distance is $20 - 12 = 8$ miles.
+He then finishes the remaining distance while going half the speed, so the speed is $v_2 = \frac{1}{2} \times 2 = 1$ mile per hour.
+The time taken to swim the remaining 8 miles is $t_2 = \frac{8}{1} = 8$ hours.
+The total time taken to get across the lake is $t_1 + t_r + t_2 = 6 + 3 + 8 = 17$ hours.
+
+Final Answer: The final answer is $\boxed{17}$",Yes,Yes,Yes,No,CORRECT,stop
+167,gsm8k_test_945,P1_REPHRASE,ollama_gemma3_4b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,17,"Here's how we can solve this problem step-by-step:
+
+**Step 1: Distance Swum Initially**
+
+* James swims 60% of the 20-mile lake, so he swims 0.60 * 20 miles = 12 miles.
+
+**Step 2: Swimming Time Initially**
+
+* He swims at 2 miles per hour, so the time to swim 12 miles is 12 miles / 2 mph = 6 hours.
+
+**Step 3: Rest Time**
+
+* He rests for half the swimming time, so he rests for 6 hours / 2 = 3 hours.
+
+**Step 4: Remaining Distance**
+
+* The remaining distance is 20 miles - 12 miles = 8 miles.
+
+**Step 5: Swimming Speed for Remaining Distance**
+
+* He swims the remaining distance at half the speed, so his speed is 2 mph / 2 = 1 mph.
+
+**Step 6: Time to Swim Remaining Distance**
+
+* The time to swim 8 miles at 1 mph is 8 miles / 1 mph = 8 hours.
+
+**Step 7: Total Time**
+
+* Total time is the sum of the swimming time, rest time, and remaining swimming time: 6 hours + 3 hours + 8 hours = 17 hours.
+
+**Answer:** It took James 17 hours to get across the lake.
+",Yes,Yes,Yes,No,CORRECT,stop
+168,gsm8k_test_945,P2_STRUCTURED,ollama_gemma3_4b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,17,"1. **Given:**
+   * Total distance of the lake: 20 miles
+   * Swimming speed: 2 miles per hour
+   * Distance swum initially: 60% of 20 miles = 12 miles
+   * Rest time: Half the swimming time
+   * Remaining distance: 20 miles - 12 miles = 8 miles
+   * New swimming speed: Half the original speed = 2 miles/hour / 2 = 1 mile per hour
+
+2. **Steps:**
+
+   * **Step 1: Time spent swimming the first 12 miles.**
+      * Time = Distance / Speed
+      * Time = 12 miles / 2 miles per hour = 6 hours
+
+   * **Step 2: Rest time.**
+      * Rest time = Half the swimming time = 6 hours / 2 = 3 hours
+
+   * **Step 3: Time spent swimming the remaining 8 miles at 1 mile per hour.**
+      * Time = Distance / Speed
+      * Time = 8 miles / 1 mile per hour = 8 hours
+
+   * **Step 4: Total time.**
+      * Total time = Swimming time 1 + Rest time + Swimming time 2
+      * Total time = 6 hours + 3 hours + 8 hours = 17 hours
+
+3. **Final answer:**
+   It took James 17 hours to get across the lake.",Yes,Yes,Yes,No,CORRECT,stop
+169,gsm8k_test_945,P3_COT_CUE,ollama_gemma3_4b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,17,"Here's how we can solve this problem step-by-step:
+
+1. **Distance Swum Initially:** James swims 60% of the 20-mile lake, so he swims 0.60 * 20 miles = 12 miles.
+
+2. **Time Swum Initially:** At a pace of 2 miles per hour, the time to swim 12 miles is 12 miles / 2 mph = 6 hours.
+
+3. **Rest Time:** He rests for half the swimming time, so his rest time is 6 hours / 2 = 3 hours.
+
+4. **Remaining Distance:** The remaining distance is 20 miles - 12 miles = 8 miles.
+
+5. **New Speed:** He finishes the remaining distance while going half the speed, so his new speed is 2 mph / 2 = 1 mph.
+
+6. **Time to Finish:** The time to swim the remaining 8 miles at 1 mph is 8 miles / 1 mph = 8 hours.
+
+7. **Total Time:** The total time taken is the sum of the swimming time, rest time, and finishing time: 6 hours + 3 hours + 8 hours = 17 hours.
+
+**Final Answer:** It took James 17 hours to get across the lake.",Yes,Yes,Yes,No,CORRECT,stop
+170,gsm8k_test_945,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"He swam 20*.6=<<20*.6=12>>12 miles.
+That took him 12/2=<<12/2=6>>6 hours.
+So he rested 6/2=<<6/2=3>>3 hours.
+He then swam the remaining 20-12=<<20-12=8>>8 miles.
+His pace was 2/2=<<2/2=1>>1 mph.
+So it took him 8/1=<<8/1=8>>8 hours.
+So in total, he took 6+3+8=<<6+3+8=17>>17 hours.
+#### 17",17,17,"Let the total distance of the lake be $D = 20$ miles.
+James swims 60% of the distance, which is $0.60 \times 20 = 12$ miles.
+The speed at which he swims is $v_1 = 2$ miles per hour.
+The time taken to swim 12 miles is $t_1 = \frac{12}{2} = 6$ hours.
+He rests for half as long as the swimming time, so the rest time is $t_r = \frac{1}{2} \times 6 = 3$ hours.
+The remaining distance is $20 - 12 = 8$ miles.
+He then finishes the remaining distance while going half the speed, so the speed is $v_2 = \frac{1}{2} \times 2 = 1$ mile per hour.
+The time taken to swim the remaining 8 miles is $t_2 = \frac{8}{1} = 8$ hours.
+The total time taken is $t_1 + t_r + t_2 = 6 + 3 + 8 = 17$ hours.
+
+Final answer: 17",Yes,Yes,Yes,No,CORRECT,stop
+171,gsm8k_test_238,P0_BASE,groq_gpt_oss_20b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Jessa is 20 years old.  
+Joan is five years older: \(20 + 5 = 25\).  
+Mary is two years younger than Joan: \(25 - 2 = 23\).
+
+Sum of their ages: \(20 + 25 + 23 = 68\).
+
+**Answer: 68**",Yes,Yes,Yes,No,CORRECT,stop
+172,gsm8k_test_238,P1_REPHRASE,groq_gpt_oss_20b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Mary is 23, Joan is 25, and Jessa is 20.  
+Sum of their ages: \(23 + 25 + 20 = 68\).  
+
+**Answer: 68**",Yes,Yes,Yes,No,CORRECT,stop
+173,gsm8k_test_238,P2_STRUCTURED,groq_gpt_oss_20b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"**1. Given**  
+- Mary is 2 years younger than Joan.  
+- Joan is 5 years older than Jessa.  
+- Jessa’s age = 20 years.  
+
+**2. Steps**  
+1. Find Joan’s age:  
+   \[
+   \text{Joan} = \text{Jessa} + 5 = 20 + 5 = 25 \text{ years}
+   \]  
+2. Find Mary’s age:  
+   \[
+   \text{Mary} = \text{Joan} - 2 = 25 - 2 = 23 \text{ years}
+   \]  
+3. Sum the ages:  
+   \[
+   \text{Sum} = \text{Jessa} + \text{Joan} + \text{Mary} = 20 + 25 + 23 = 68 \text{ years}
+   \]  
+
+**3. Final answer**  
+The sum of the ages of Mary, Joan, and Jessa is **68 years**.",Yes,Yes,Yes,No,CORRECT,stop
+174,gsm8k_test_238,P3_COT_CUE,groq_gpt_oss_20b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"**Step 1 – Determine each girl’s age**
+
+- Jessa’s age is given: **20** years.
+- Joan is five years older than Jessa:  
+  \( \text{Joan} = 20 + 5 = 25 \) years.
+- Mary is two years younger than Joan:  
+  \( \text{Mary} = 25 - 2 = 23 \) years.
+
+**Step 2 – Sum the ages**
+
+\[
+\text{Sum} = \text{Jessa} + \text{Joan} + \text{Mary}
+           = 20 + 25 + 23
+           = 68.
+\]
+
+---
+
+**Answer: The sum of the ages of the three girls is 68 years.**",Yes,Yes,Yes,No,CORRECT,stop
+175,gsm8k_test_238,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Mary is 2 years younger than Joan, and Joan is 5 years older than Jessa.  
+Given Jessa = 20:
+
+- Joan = 20 + 5 = 25  
+- Mary = 25 − 2 = 23  
+
+Sum of ages = 20 + 25 + 23 = 68  
+
+Final answer: 68",Yes,Yes,Yes,No,CORRECT,stop
+176,gsm8k_test_238,P0_BASE,ollama_gemma3_4b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Let Mary's age be $M$, Joan's age be $J$, and Jessa's age be $E$.
+We are given that Mary is two years younger than Joan, so $M = J - 2$.
+We are also given that Joan is five years older than Jessa, so $J = E + 5$.
+We are given that Jessa is 20 years old, so $E = 20$.
+
+Now we can find Joan's age: $J = E + 5 = 20 + 5 = 25$.
+Next, we can find Mary's age: $M = J - 2 = 25 - 2 = 23$.
+
+The sum of the ages of the three girls is $M + J + E = 23 + 25 + 20 = 68$.
+
+Final Answer: The final answer is $\boxed{68}$",Yes,Yes,Yes,No,CORRECT,stop
+177,gsm8k_test_238,P1_REPHRASE,ollama_gemma3_4b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Here's how to solve the problem:
+
+*   **Joan's age:** Joan is 5 years older than Jessa, who is 20. So, Joan is 20 + 5 = 25 years old.
+*   **Mary's age:** Mary is 2 years younger than Joan, who is 25. So, Mary is 25 - 2 = 23 years old.
+*   **Sum of ages:** The sum of their ages is 20 (Jessa) + 25 (Joan) + 23 (Mary) = 68 years.
+
+**Answer:** 68",Yes,Yes,Yes,No,CORRECT,stop
+178,gsm8k_test_238,P2_STRUCTURED,ollama_gemma3_4b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"1. **Given:**
+   * Jessa is 20 years old.
+   * Joan is five years older than Jessa.
+   * Mary is two years younger than Joan.
+
+2. **Steps:**
+   * **Joan's age:** Joan is five years older than Jessa, so Joan's age = 20 + 5 = 25 years old.
+   * **Mary's age:** Mary is two years younger than Joan, so Mary's age = 25 - 2 = 23 years old.
+   * **Sum of ages:** The sum of their ages is Jessa's age + Joan's age + Mary's age = 20 + 25 + 23 = 68 years.
+
+3. **Final answer:** 68",Yes,Yes,Yes,No,CORRECT,stop
+179,gsm8k_test_238,P3_COT_CUE,ollama_gemma3_4b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Here's how to solve the problem step-by-step:
+
+1. **Joan's age:** Joan is five years older than Jessa, who is 20. So, Joan is 20 + 5 = 25 years old.
+
+2. **Mary's age:** Mary is two years younger than Joan, who is 25. So, Mary is 25 - 2 = 23 years old.
+
+3. **Sum of ages:** To find the sum of their ages, we add their individual ages: 20 (Jessa) + 25 (Joan) + 23 (Mary) = 68 years.
+
+**Final Answer:** The sum of the ages of the three girls is 68.",Yes,Yes,Yes,No,CORRECT,stop
+180,gsm8k_test_238,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Joan is 20 + 5 = <<20+5=25>>25 years old.
+Mary is 25 – 2 = <<25-2=23>>23 years old.
+Therefore, the sum of their ages is 20 + 25 + 23 = <<20+25+23=68>>68.
+#### 68",68,68,"Let Mary's age be $M$, Joan's age be $J$, and Jessa's age be $E$.
+We are given that Mary is two years younger than Joan, so $M = J - 2$.
+We are also given that Joan is five years older than Jessa, so $J = E + 5$.
+We are given that Jessa is 20 years old, so $E = 20$.
+
+First, we find Joan's age: $J = E + 5 = 20 + 5 = 25$.
+Next, we find Mary's age: $M = J - 2 = 25 - 2 = 23$.
+Finally, we find the sum of their ages: $M + J + E = 23 + 25 + 20 = 68$.
+
+Final answer: 68",Yes,Yes,Yes,No,CORRECT,stop
+181,gsm8k_test_730,P0_BASE,groq_gpt_oss_20b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Parker needs \(4 \times 30 = 120\) pieces of gum for 30 days.  
+Each pack contains 15 pieces, so the number of packs required is  
+
+\[
+\frac{120}{15} = 8.
+\]
+
+**Answer: 8 packs.**",Yes,Yes,Yes,No,CORRECT,stop
+182,gsm8k_test_730,P1_REPHRASE,groq_gpt_oss_20b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Parker chews \(4\) pieces of gum per day.  
+Over \(30\) days he will chew
+
+\[
+4 \text{ pieces/day} \times 30 \text{ days} = 120 \text{ pieces}.
+\]
+
+Each pack contains \(15\) pieces, so the number of packs required is
+
+\[
+\frac{120 \text{ pieces}}{15 \text{ pieces/pack}} = 8 \text{ packs}.
+\]
+
+**Answer: 8 packs.**",Yes,Yes,Yes,No,CORRECT,stop
+183,gsm8k_test_730,P2_STRUCTURED,groq_gpt_oss_20b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,30,"**1. Given**  
+- Parker chews **4 pieces of gum per day**.  
+- A pack contains **15 pieces of gum**.  
+- He wants to last for **30 days**.
+
+**2. Steps**  
+1. Calculate the total number of gum pieces needed for 30 days:  
+   \[
+   4 \text{ pieces/day} \times 30 \text{ days} = 120 \text{ pieces}
+   \]
+2. Determine how many packs are required by dividing the total pieces by the number of pieces per pack:  
+   \[
+   \frac{120 \text{ pieces}}{15 \text{ pieces/pack}} = 8 \text{ packs}
+   \]
+
+**3. Final answer**  
+Parker will need **8 packs of gum** to last him 30 days.",Yes,Yes,No,Yes,INCORRECT,stop
+184,gsm8k_test_730,P3_COT_CUE,groq_gpt_oss_20b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,30,"**Step 1: Calculate total pieces needed for 30 days**
+
+Parker chews  
+\(4 \text{ pieces/day}\).
+
+For 30 days:
+\[
+4 \text{ pieces/day} \times 30 \text{ days} = 120 \text{ pieces}
+\]
+
+**Step 2: Determine how many packs contain 120 pieces**
+
+Each pack contains  
+\(15 \text{ pieces}\).
+
+Number of packs required:
+\[
+\frac{120 \text{ pieces}}{15 \text{ pieces/pack}} = 8 \text{ packs}
+\]
+
+**Answer:** Parker will need **8 packs** of gum to last him 30 days.",Yes,Yes,No,Yes,INCORRECT,stop
+185,gsm8k_test_730,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Parker chews 4 pieces of gum each day.  
+For 30 days he needs \(4 \times 30 = 120\) pieces.  
+Each pack contains 15 pieces, so the number of packs required is  
+\(\frac{120}{15} = 8\).
+
+Final answer: 8",Yes,Yes,Yes,No,CORRECT,stop
+186,gsm8k_test_730,P0_BASE,ollama_gemma3_4b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Here's how to solve the problem:
+
+* **Gum needed per 30 days:** Parker chews 4 pieces of gum per day for 30 days, so he needs 4 * 30 = 120 pieces of gum.
+* **Packs needed:** A pack has 15 pieces, so he needs 120 / 15 = 8 packs.
+
+**Answer:** 8",Yes,Yes,Yes,No,CORRECT,stop
+187,gsm8k_test_730,P1_REPHRASE,ollama_gemma3_4b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Here's how to solve the problem:
+
+1. **Total gum needed:** Parker needs 4 pieces/day * 30 days = 120 pieces of gum.
+
+2. **Packs needed:** He needs 120 pieces / 15 pieces/pack = 8 packs of gum.
+
+**Answer:** Parker will need 8 packs of gum.",Yes,Yes,Yes,No,CORRECT,stop
+188,gsm8k_test_730,P2_STRUCTURED,ollama_gemma3_4b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,30,"1. Given
+   * Parker chews 4 pieces of gum per day.
+   * A pack of gum has 15 pieces of chewing gum per pack.
+   * We need to find out how many packs Parker needs for 30 days.
+
+2. Steps
+   * **Calculate total gum needed:** Parker needs 4 pieces/day * 30 days = 120 pieces of gum.
+   * **Calculate the number of packs needed:**  To find the number of packs, divide the total gum needed by the number of pieces per pack: 120 pieces / 15 pieces/pack = 8 packs.
+
+3. Final answer
+   Parker will need 8 packs of gum to last him 30 days.",Yes,Yes,No,Yes,INCORRECT,stop
+189,gsm8k_test_730,P3_COT_CUE,ollama_gemma3_4b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"Here's how to solve the problem step-by-step:
+
+1. **Calculate total gum needed:** Parker chews 4 pieces of gum per day for 30 days, so he needs 4 * 30 = 120 pieces of gum.
+
+2. **Calculate packs needed:** A pack has 15 pieces of gum, and he needs 120 pieces, so he needs 120 / 15 = 8 packs.
+
+**Final Answer:** Parker will need 8 packs of gum.",Yes,Yes,Yes,No,CORRECT,stop
+190,gsm8k_test_730,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"He chews 4 pieces of gum a day so over 30 days he will chew 4*30 = <<4*30=120>>120 pieces of gum
+Each pack of gum holds 15 pieces and he needs 120 pieces for the month so he will need 120/15 = <<120/15=8>>8 packs of gum
+#### 8",8,8,"First, find the total number of gum pieces Parker needs for 30 days:
+4 pieces/day * 30 days = 120 pieces
+
+Next, find the number of packs needed to have 120 pieces:
+120 pieces / 15 pieces/pack = 8 packs
+
+Final answer: 8",Yes,Yes,Yes,No,CORRECT,stop
+191,gsm8k_test_55,P0_BASE,groq_gpt_oss_20b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Jean has \(30 - 2 = 28\) lollipops left.  
+If each bag holds 2 lollipops, the number of bags that can be filled is
+
+\[
+\frac{28}{2} = 14.
+\]
+
+**Answer: 14 bags.**",Yes,Yes,Yes,No,CORRECT,stop
+192,gsm8k_test_55,P1_REPHRASE,groq_gpt_oss_20b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Jean has \(30 - 2 = 28\) lollipops left.  
+Packaging 2 lollipops per bag gives
+
+\[
+\frac{28}{2} = 14
+\]
+
+**Answer: 14 bags.**",Yes,Yes,Yes,No,CORRECT,stop
+193,gsm8k_test_55,P2_STRUCTURED,groq_gpt_oss_20b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"**1. Given**  
+- Jean starts with 30 lollipops.  
+- He eats 2 of them.  
+- He wants to put 2 lollipops in each bag.
+
+**2. Steps**  
+1. Subtract the lollipops Jean ate from the total:  
+   \(30 - 2 = 28\) lollipops remain.  
+2. Divide the remaining lollipops by the number that fit in one bag:  
+   \(28 \div 2 = 14\).
+
+**3. Final answer**  
+Jean can fill **14 bags**.",Yes,Yes,Yes,No,CORRECT,stop
+194,gsm8k_test_55,P3_COT_CUE,groq_gpt_oss_20b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"**Step 1 – Count the lollipops that are still available**
+
+Jean starts with 30 lollipops.  
+He eats 2 of them, so the number left is
+
+\[
+30 - 2 = 28 \text{ lollipops}.
+\]
+
+**Step 2 – Determine how many lollipops go into each bag**
+
+Each bag will contain 2 lollipops.
+
+**Step 3 – Divide the remaining lollipops by the number per bag**
+
+\[
+\frac{28 \text{ lollipops}}{2 \text{ lollipops per bag}} = 14 \text{ bags}.
+\]
+
+**Answer:** Jean can fill **14 bags**.",Yes,Yes,Yes,No,CORRECT,stop
+195,gsm8k_test_55,P4_OUTPUT_FORMAT,groq_gpt_oss_20b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Jean starts with 30 lollipops and eats 2, leaving  
+\(30-2 = 28\) lollipops.  
+Each bag holds 2 lollipops, so the number of bags is  
+\(\frac{28}{2} = 14\).
+
+Final answer: 14",Yes,Yes,Yes,No,CORRECT,stop
+196,gsm8k_test_55,P0_BASE,ollama_gemma3_4b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Here's how to solve the problem:
+
+1. **Lollipops remaining:** Jean starts with 30 lollipops and eats 2, so she has 30 - 2 = 28 lollipops left.
+
+2. **Bags possible:** She wants to put 2 lollipops in each bag, so she can make 28 / 2 = 14 bags.
+
+**Answer:** 14
+",Yes,Yes,Yes,No,CORRECT,stop
+197,gsm8k_test_55,P1_REPHRASE,ollama_gemma3_4b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Here's how to solve the problem:
+
+1. **Lollipops remaining:** Jean starts with 30 lollipops and eats 2, so she has 30 - 2 = 28 lollipops left.
+
+2. **Number of bags:** She wants to put 2 lollipops in each bag, so she can fill 28 / 2 = 14 bags.
+
+**Answer:** Jean can fill 14 bags.
+",Yes,Yes,Yes,No,CORRECT,stop
+198,gsm8k_test_55,P2_STRUCTURED,ollama_gemma3_4b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"1. Given
+   * Initial number of lollipops: 30
+   * Number of lollipops eaten: 2
+   * Lollipops per bag: 2
+
+2. Steps
+   * Calculate the remaining number of lollipops: 30 - 2 = 28
+   * Calculate the number of bags that can be filled: 28 / 2 = 14
+
+3. Final answer
+   * 14",Yes,Yes,Yes,No,CORRECT,stop
+199,gsm8k_test_55,P3_COT_CUE,ollama_gemma3_4b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"Here's how to solve the problem step-by-step:
+
+1. **Lollipops remaining:** Jean starts with 30 lollipops and eats 2, so she has 30 - 2 = 28 lollipops left.
+
+2. **Bags per batch:** Jean wants to put 2 lollipops in each bag.
+
+3. **Number of bags:** To find out how many bags she can fill, divide the number of lollipops by the number of lollipops per bag: 28 / 2 = 14 bags.
+
+**Final Answer:** Jean can fill 14 bags.",Yes,Yes,Yes,No,CORRECT,stop
+200,gsm8k_test_55,P4_OUTPUT_FORMAT,ollama_gemma3_4b,"Jean has 30 - 2 = <<30-2=28>>28 lollipops
+Jean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops
+#### 14",14,14,"1. **Calculate the remaining lollipops:** Jean starts with 30 lollipops and eats 2, so she has 30 - 2 = 28 lollipops left.
+
+2. **Calculate the number of bags:** Jean wants to put 2 lollipops in each bag.  To find out how many bags she can fill, divide the number of lollipops by the number of lollipops per bag: 28 / 2 = 14 bags.
+
+Final answer: 14",Yes,Yes,Yes,No,CORRECT,stop

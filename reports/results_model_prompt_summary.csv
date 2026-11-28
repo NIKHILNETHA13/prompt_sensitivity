@@ -1,0 +1,11 @@
+model_type,prompt_type,total_cells,correct,incorrect,unscorable,scorable,answerable,accuracy_scored,accuracy_of_total
+groq_gpt_oss_20b,P0_BASE,20,15,3,2,18,20,0.833,75.0%
+groq_gpt_oss_20b,P1_REPHRASE,20,15,3,2,18,20,0.833,75.0%
+groq_gpt_oss_20b,P2_STRUCTURED,20,12,5,3,17,20,0.706,60.0%
+groq_gpt_oss_20b,P3_COT_CUE,20,14,3,3,17,20,0.824,70.0%
+groq_gpt_oss_20b,P4_OUTPUT_FORMAT,20,16,1,3,17,20,0.941,80.0%
+ollama_gemma3_4b,P0_BASE,20,17,1,2,18,20,0.944,85.0%
+ollama_gemma3_4b,P1_REPHRASE,20,17,3,0,20,20,0.850,85.0%
+ollama_gemma3_4b,P2_STRUCTURED,20,14,6,0,20,20,0.700,70.0%
+ollama_gemma3_4b,P3_COT_CUE,20,16,3,1,19,20,0.842,80.0%
+ollama_gemma3_4b,P4_OUTPUT_FORMAT,20,18,1,1,19,20,0.947,90.0%

@@ -1,0 +1,14 @@
+{
+  "run_id": "run_2026-11-27T09-06-00Z_cb0b99a736f1",
+  "created_at": "2026-11-27T11:15:02+00:00",
+  "dataset_key": "mmlu_pro",
+  "manifest_id": "mmlu_pro_test_n20_seed42_5082aebb47ef8af6",
+  "source_run_dir": "D:\\CAPSTONE\\prompt_sensitivity\\data\\experiments\\run_2026-11-27T09-06-00Z_cb0b99a736f1",
+  "evaluator_versions": {
+    "gsm8k": "v1",
+    "mmlu_pro": "v1",
+    "arc_challenge": "v1",
+    "ifeval": "v1_heuristic"
+  },
+  "rows_evaluated": 300
+}

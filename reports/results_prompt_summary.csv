@@ -1,0 +1,6 @@
+prompt_type,total_cells,correct,incorrect,unscorable,scorable,accuracy_scored,accuracy_of_total
+P0_BASE,40,32,4,4,36,0.889,80.0%
+P1_REPHRASE,40,32,6,2,38,0.842,80.0%
+P2_STRUCTURED,40,26,11,3,37,0.703,65.0%
+P3_COT_CUE,40,30,6,4,36,0.833,75.0%
+P4_OUTPUT_FORMAT,40,34,2,4,36,0.944,85.0%

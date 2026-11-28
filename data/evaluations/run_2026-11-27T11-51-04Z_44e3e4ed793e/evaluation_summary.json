@@ -1,0 +1,99 @@
+{
+  "run_id": "run_2026-11-27T11-51-04Z_44e3e4ed793e",
+  "evaluated_at": "2026-11-27T12:20:37+00:00",
+  "source_results": "D:\\CAPSTONE\\prompt_sensitivity\\data\\experiments\\run_2026-11-27T11-51-04Z_44e3e4ed793e\\results.jsonl",
+  "rows": 200,
+  "counts": {
+    "CORRECT": 154,
+    "INCORRECT": 29,
+    "UNSCORABLE": 17
+  },
+  "by_model_prompt": {
+    "groq_gpt_oss_20b": {
+      "P0_BASE": {
+        "total": 20,
+        "CORRECT": 15,
+        "INCORRECT": 3,
+        "UNSCORABLE": 2,
+        "scored": 18,
+        "accuracy": 0.8333333333333334
+      },
+      "P1_REPHRASE": {
+        "total": 20,
+        "CORRECT": 15,
+        "INCORRECT": 3,
+        "UNSCORABLE": 2,
+        "scored": 18,
+        "accuracy": 0.8333333333333334
+      },
+      "P2_STRUCTURED": {
+        "total": 20,
+        "CORRECT": 12,
+        "INCORRECT": 5,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.7058823529411765
+      },
+      "P3_COT_CUE": {
+        "total": 20,
+        "CORRECT": 14,
+        "INCORRECT": 3,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.8235294117647058
+      },
+      "P4_OUTPUT_FORMAT": {
+        "total": 20,
+        "CORRECT": 16,
+        "INCORRECT": 1,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.9411764705882353
+      }
+    },
+    "ollama_gemma3_4b": {
+      "P0_BASE": {
+        "total": 20,
+        "CORRECT": 17,
+        "INCORRECT": 1,
+        "UNSCORABLE": 2,
+        "scored": 18,
+        "accuracy": 0.9444444444444444
+      },
+      "P1_REPHRASE": {
+        "total": 20,
+        "CORRECT": 17,
+        "INCORRECT": 3,
+        "UNSCORABLE": 0,
+        "scored": 20,
+        "accuracy": 0.85
+      },
+      "P2_STRUCTURED": {
+        "total": 20,
+        "CORRECT": 14,
+        "INCORRECT": 6,
+        "UNSCORABLE": 0,
+        "scored": 20,
+        "accuracy": 0.7
+      },
+      "P3_COT_CUE": {
+        "total": 20,
+        "CORRECT": 16,
+        "INCORRECT": 3,
+        "UNSCORABLE": 1,
+        "scored": 19,
+        "accuracy": 0.8421052631578947
+      },
+      "P4_OUTPUT_FORMAT": {
+        "total": 20,
+        "CORRECT": 18,
+        "INCORRECT": 1,
+        "UNSCORABLE": 1,
+        "scored": 19,
+        "accuracy": 0.9473684210526315
+      }
+    }
+  },
+  "run_status_at_evaluation": "completed",
+  "note": "Evaluation saved separately from raw responses. Originals preserved in evaluation rows and source results.jsonl untouched."
+}

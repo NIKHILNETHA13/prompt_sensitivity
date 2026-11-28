@@ -1,0 +1,25 @@
+{
+  "run_id": "run_2026-11-15T17-05-17Z_75078beb48a6",
+  "evaluated_at": "2026-11-27T11:44:25+00:00",
+  "source_results": "D:\\CAPSTONE\\prompt_sensitivity\\data\\experiments\\run_2026-11-15T17-05-17Z_75078beb48a6\\results.jsonl",
+  "rows": 1,
+  "counts": {
+    "CORRECT": 0,
+    "INCORRECT": 0,
+    "UNSCORABLE": 1
+  },
+  "by_model_prompt": {
+    "ollama_qwen3_4b": {
+      "P0_BASE": {
+        "total": 1,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 1,
+        "scored": 0,
+        "accuracy": null
+      }
+    }
+  },
+  "run_status_at_evaluation": "completed",
+  "note": "Evaluation saved separately from raw responses. Originals preserved in evaluation rows and source results.jsonl untouched."
+}

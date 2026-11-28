@@ -1,0 +1,161 @@
+question_id,prompt_type,model_type,ground_truth_answer,model_wrong_answer,model_full_answer,where_wrong
+gsm8k_test_1252,P2_STRUCTURED,ollama_gemma3_4b,70,40,"1. **Given:**
+   * Helmets = 20
+   * Robots = Helmets / 2
+   * Helmets = Footballs / 2
+
+2. **Steps:**
+   * **Calculate the number of robots:** Robots = 20 / 2 = 10
+   * **Calculate the number of footballs:** Footballs = Helmets / 2 = 20 / 2 = 10
+   * **Calculate the total number of items:** Total = Robots + Helmets + Footballs = 10 + 20 + 10 = 40
+
+3. **Final answer:** 40",Model returned 40 instead of 70
+gsm8k_test_618,P2_STRUCTURED,ollama_gemma3_4b,36,18,"1. **Given:**
+   - Total number of rows: 4
+   - Seats per row: 18
+   - Total number of seats: 4 rows * 18 seats/row = 72 seats
+   - Administrators: 1/4 of the total seats
+   - Parents: 1/3 of the remaining seats after administrators
+   - Students: The rest of the seats
+
+2. **Steps:**
+   * **Calculate the number of administrators:** (1/4) * 72 seats = 18 administrators
+   * **Calculate the number of seats remaining after administrators:** 72 seats - 18 seats = 54 seats
+   * **Calculate the number of parents:** (1/3) * 54 seats = 18 parents
+   * **Calculate the number of students:** 54 seats - 18 seats (parents) - 18 seats (administrators) = 54 - 36 = 18 students
+
+3. **Final answer:** There were 18 students in the school auditorium.",Model returned 18 instead of 36
+gsm8k_test_608,P1_REPHRASE,ollama_gemma3_4b,8,2.5,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the discount on the shirt:** 30% of $25 = 0.30 * $25 = $7.50
+
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+
+4. **Calculate the sales tax:** Since the sales tax is included, we need to determine the total cost including tax.  We don't know the sales tax rate, so we'll assume it's included in the $50 Joe has.  This means the $52.50 is the final price.
+
+5. **Calculate how much money Joe has left:** $50 - $52.50 = -$2.50
+
+**Answer:** Joe will be $2.50 short.
+",Model returned 2.5 instead of 8
+gsm8k_test_608,P2_STRUCTURED,ollama_gemma3_4b,8,6,"1. **Given:**
+   * Initial budget: $50
+   * Sale discount: 30%
+   * Shirt price: $25
+   * Shorts price: $35
+   * Sales tax: Included (not specified rate, so we'll assume it's applied to the total discounted price)
+
+2. **Steps:**
+   * **Calculate the discount on the shirt:** $25 * 0.30 = $7.50
+   * **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+   * **Calculate the total price of the shirt and shorts:** $17.50 + $35 = $52.50
+   * **Calculate the sales tax:** Since the sales tax is included, we need to determine the total cost including tax. Let's assume a sales tax rate of 6% (a common rate).  Then, the sales tax is $52.50 * 0.06 = $3.15
+   * **Calculate the final cost:** $52.50 + $3.15 = $55.65
+   * **Calculate the money Joe has left:** $50 - $55.65 = -$5.65
+
+3. **Final answer:** Joe will have -$5.65 left after the purchase. This means he will be short $5.65. 
+
+**Note:** The problem states that sales tax is included, but doesn't specify the tax rate. I've assumed a 6% sales tax for the calculation. If a different tax rate is provided, the final answer will change accordingly.
+",Model returned 6 instead of 8
+gsm8k_test_608,P4_OUTPUT_FORMAT,ollama_gemma3_4b,8,-6.7,"1. **Calculate the discount on the shirt:** $25 * 0.30 = $7.50
+2. **Calculate the discounted price of the shirt:** $25 - $7.50 = $17.50
+3. **Calculate the total cost of the shirt and shorts:** $17.50 + $35 = $52.50
+4. **Calculate the sales tax:** $52.50 * 0.08 (assuming 8% sales tax) = $4.20
+5. **Calculate the final cost:** $52.50 + $4.20 = $56.70
+6. **Calculate how much money Joe has left:** $50 - $56.70 = -$6.70
+
+Final answer: -6.70",Model returned -6.7 instead of 8
+gsm8k_test_237,P3_COT_CUE,ollama_gemma3_4b,90,120,"Here's how to solve the problem step-by-step:
+
+1. **Initial sum:** Johnny started with $20 and added $10, so he had $20 + $10 = $30.
+
+2. **Investment growth:** The investment tripled, meaning it increased by 3 times its original value.  So, the investment grew by $30 * 3 = $90.
+
+3. **Total after a year:** Johnny initially had $30 and the investment grew by $90, so he has $30 + $90 = $120.
+
+**Final answer:** Johnny had $120 after a year.",Model returned 120 instead of 90
+gsm8k_test_616,P2_STRUCTURED,ollama_gemma3_4b,10,3,"1. **Given:**
+   * Week 1: 3 inches tall
+   * Week 2: Doubled in height from Week 1
+   * Week 3: Grew another 4 inches
+
+2. **Steps:**
+   * **Week 2:** The beanstalk doubled in height from Week 1, so it grew 3 inches * 2 = 6 inches.
+   * **Total height after Week 2:** Week 1 height + Week 2 height = 3 inches + 6 inches = 9 inches.
+   * **Week 3:** The beanstalk grew another 4 inches.
+   * **Total height after Week 3:** Total height after Week 2 + Week 3 growth = 9 inches + 4 inches = 13 inches.
+
+3. **Final answer:** The beanstalk was 13 inches tall after 3 weeks.",Model returned 3 instead of 10
+gsm8k_test_672,P1_REPHRASE,ollama_gemma3_4b,2,6,"Here's how to solve the problem step-by-step:
+
+1. **Calculate the number of neutral days:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days = 30 - 12 - 8 = 10
+
+2. **Account for the initial groupings:**
+   * First 8 days: Good (12 - 8 = 4 remaining good days)
+   * Next 8 days: Bad (8 - 8 = 0 remaining good days)
+   * Next 8 days: Neutral (10 - 8 = 2 remaining neutral days)
+
+3. **Consider the final three days:**
+   * Final 3 days: Good, Neutral, Good
+   * This adds 2 good days.
+
+4. **Calculate the total number of good days:**
+   * Remaining good days from initial groupings: 4
+   * Additional good days from final three: 2
+   * Total good days: 4 + 2 = 6
+
+**Answer:** There were 6 good days left in the month.
+",Model returned 6 instead of 2
+gsm8k_test_672,P2_STRUCTURED,ollama_gemma3_4b,2,7,"1. **Given:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days: 30 - 12 - 8 = 10
+   * First 8 days: Good
+   * Next 8 days: Bad
+   * Following 8 days: Neutral
+   * Next 3 days: Good, Neutral, Good
+
+2. **Steps:**
+   * **Initial Distribution:** We know there were 12 good days, 8 bad days, and 10 neutral days.
+   * **First 8 days:** 8 good days are accounted for. Remaining good days: 12 - 8 = 4
+   * **Next 8 days:** 8 bad days are accounted for. Remaining days: 30 - 8 - 8 = 14
+   * **Following 8 days:** 8 neutral days are accounted for. Remaining days: 14 - 8 = 6
+   * **Next 3 days:** We are given 3 more good days: Good, Neutral, Good. This means we have 6 - 2 = 4 good days remaining.
+   * **Total Good Days:**  Initial good days (4) + new good days (3) = 7 good days.
+
+3. **Final answer:** 7",Model returned 7 instead of 2
+gsm8k_test_672,P3_COT_CUE,ollama_gemma3_4b,2,15,"Here's how we can solve this problem step-by-step:
+
+1. **Calculate the number of neutral days:**
+   * Total days: 30
+   * Good days: 12
+   * Bad days: 8
+   * Neutral days = Total days - Good days - Bad days = 30 - 12 - 8 = 10
+
+2. **Analyze the initial groupings:**
+   * First 8 days: Good
+   * Next 8 days: Bad
+   * Third 8 days: Neutral
+   * Remaining days: 30 - (8 + 8 + 8) = 6 days
+
+3. **Account for the known remaining days:**
+   * We know the last three days were good, neutral, and good.
+   * This leaves 6 - 3 = 3 days remaining.
+
+4. **Determine the neutral days from the remaining days:**
+   * We know that 10 days were neutral in total.
+   * We have 3 days remaining, and we know 3 of those days were good.
+   * Therefore, the remaining 3 days must be neutral.
+
+5. **Calculate the total number of good days:**
+   * Initial good days: 12
+   * Remaining good days: 3
+   * Total good days = 12 + 3 = 15
+
+**Final Answer:** The final answer is $\boxed{15}$",Model returned 15 instead of 2

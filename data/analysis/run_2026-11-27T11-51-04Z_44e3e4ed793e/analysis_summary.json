@@ -1,0 +1,454 @@
+{
+  "run_id": "run_2026-11-27T11-51-04Z_44e3e4ed793e",
+  "analyzed_at": "2026-11-27T12:20:44+00:00",
+  "source_evaluation": "D:\\CAPSTONE\\prompt_sensitivity\\data\\evaluations\\run_2026-11-27T11-51-04Z_44e3e4ed793e\\evaluation.jsonl",
+  "dataset_key": "gsm8k",
+  "manifest_id": "gsm8k_test_n20_seed42_625ffce2ac9562b8",
+  "models": [
+    "groq_gpt_oss_20b",
+    "ollama_gemma3_4b"
+  ],
+  "prompts": [
+    "P0_BASE",
+    "P1_REPHRASE",
+    "P2_STRUCTURED",
+    "P3_COT_CUE",
+    "P4_OUTPUT_FORMAT"
+  ],
+  "baseline_prompt": "P0_BASE",
+  "per_model_prompt_metrics": {
+    "groq_gpt_oss_20b": {
+      "P0_BASE": {
+        "correct": 15,
+        "incorrect": 3,
+        "unscorable": 2,
+        "scored": 18,
+        "total": 20,
+        "accuracy": 0.8333333333333334,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6077750036164076,
+          "high": 0.9416352959953425,
+          "z": 1.96
+        }
+      },
+      "P1_REPHRASE": {
+        "correct": 15,
+        "incorrect": 3,
+        "unscorable": 2,
+        "scored": 18,
+        "total": 20,
+        "accuracy": 0.8333333333333334,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6077750036164076,
+          "high": 0.9416352959953425,
+          "z": 1.96
+        }
+      },
+      "P2_STRUCTURED": {
+        "correct": 12,
+        "incorrect": 5,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.7058823529411765,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.468664666737861,
+          "high": 0.8672020613444361,
+          "z": 1.96
+        }
+      },
+      "P3_COT_CUE": {
+        "correct": 14,
+        "incorrect": 3,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.8235294117647058,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.5897007098262422,
+          "high": 0.9380898628745101,
+          "z": 1.96
+        }
+      },
+      "P4_OUTPUT_FORMAT": {
+        "correct": 16,
+        "incorrect": 1,
+        "unscorable": 3,
+        "scored": 17,
+        "total": 20,
+        "accuracy": 0.9411764705882353,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.730174547964372,
+          "high": 0.9895398693548358,
+          "z": 1.96
+        }
+      }
+    },
+    "ollama_gemma3_4b": {
+      "P0_BASE": {
+        "correct": 17,
+        "incorrect": 1,
+        "unscorable": 2,
+        "scored": 18,
+        "total": 20,
+        "accuracy": 0.9444444444444444,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.7424220019799247,
+          "high": 0.9901250641690756,
+          "z": 1.96
+        }
+      },
+      "P1_REPHRASE": {
+        "correct": 17,
+        "incorrect": 3,
+        "unscorable": 0,
+        "scored": 20,
+        "total": 20,
+        "accuracy": 0.85,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6395767041130426,
+          "high": 0.9476322080405041,
+          "z": 1.96
+        }
+      },
+      "P2_STRUCTURED": {
+        "correct": 14,
+        "incorrect": 6,
+        "unscorable": 0,
+        "scored": 20,
+        "total": 20,
+        "accuracy": 0.7,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.4810232237710206,
+          "high": 0.854524726031006,
+          "z": 1.96
+        }
+      },
+      "P3_COT_CUE": {
+        "correct": 16,
+        "incorrect": 3,
+        "unscorable": 1,
+        "scored": 19,
+        "total": 20,
+        "accuracy": 0.8421052631578947,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.6243407235682331,
+          "high": 0.9447962896007217,
+          "z": 1.96
+        }
+      },
+      "P4_OUTPUT_FORMAT": {
+        "correct": 18,
+        "incorrect": 1,
+        "unscorable": 1,
+        "scored": 19,
+        "total": 20,
+        "accuracy": 0.9473684210526315,
+        "accuracy_ci95": {
+          "level": 0.95,
+          "method": "wilson",
+          "low": 0.7536078466345478,
+          "high": 0.9906482475094701,
+          "z": 1.96
+        }
+      }
+    }
+  },
+  "per_model_sensitivity": {
+    "groq_gpt_oss_20b": {
+      "accuracy_by_prompt": {
+        "P0_BASE": 0.8333333333333334,
+        "P1_REPHRASE": 0.8333333333333334,
+        "P2_STRUCTURED": 0.7058823529411765,
+        "P3_COT_CUE": 0.8235294117647058,
+        "P4_OUTPUT_FORMAT": 0.9411764705882353
+      },
+      "summary_across_prompts": {
+        "count": 5,
+        "mean": 0.8274509803921569,
+        "variance": 0.006949250288350631,
+        "std": 0.08336216340973063,
+        "min": 0.7058823529411765,
+        "max": 0.9411764705882353,
+        "range": 0.23529411764705876
+      },
+      "prompt_sensitivity_range": 0.23529411764705876,
+      "prompt_sensitivity_std": 0.08336216340973063,
+      "prompt_sensitivity_variance": 0.006949250288350631,
+      "baseline_prompt": "P0_BASE",
+      "baseline_accuracy": 0.8333333333333334,
+      "difference_vs_baseline": {
+        "P0_BASE": 0.0,
+        "P1_REPHRASE": 0.0,
+        "P2_STRUCTURED": -0.12745098039215685,
+        "P3_COT_CUE": -0.009803921568627527,
+        "P4_OUTPUT_FORMAT": 0.10784313725490191
+      },
+      "n_prompts_scored": 5
+    },
+    "ollama_gemma3_4b": {
+      "accuracy_by_prompt": {
+        "P0_BASE": 0.9444444444444444,
+        "P1_REPHRASE": 0.85,
+        "P2_STRUCTURED": 0.7,
+        "P3_COT_CUE": 0.8421052631578947,
+        "P4_OUTPUT_FORMAT": 0.9473684210526315
+      },
+      "summary_across_prompts": {
+        "count": 5,
+        "mean": 0.8567836257309942,
+        "variance": 0.010183150371054342,
+        "std": 0.10091159681153768,
+        "min": 0.7,
+        "max": 0.9473684210526315,
+        "range": 0.24736842105263157
+      },
+      "prompt_sensitivity_range": 0.24736842105263157,
+      "prompt_sensitivity_std": 0.10091159681153768,
+      "prompt_sensitivity_variance": 0.010183150371054342,
+      "baseline_prompt": "P0_BASE",
+      "baseline_accuracy": 0.9444444444444444,
+      "difference_vs_baseline": {
+        "P0_BASE": 0.0,
+        "P1_REPHRASE": -0.09444444444444444,
+        "P2_STRUCTURED": -0.24444444444444446,
+        "P3_COT_CUE": -0.10233918128654973,
+        "P4_OUTPUT_FORMAT": 0.0029239766081871066
+      },
+      "n_prompts_scored": 5
+    }
+  },
+  "rankings_by_prompt": {
+    "P0_BASE": {
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "ranks": {
+        "ollama_gemma3_4b": 1,
+        "groq_gpt_oss_20b": 2
+      },
+      "entries": [
+        {
+          "model_id": "groq_gpt_oss_20b",
+          "accuracy": 0.8333333333333334,
+          "scored": 18
+        },
+        {
+          "model_id": "ollama_gemma3_4b",
+          "accuracy": 0.9444444444444444,
+          "scored": 18
+        }
+      ]
+    },
+    "P1_REPHRASE": {
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "ranks": {
+        "ollama_gemma3_4b": 1,
+        "groq_gpt_oss_20b": 2
+      },
+      "entries": [
+        {
+          "model_id": "groq_gpt_oss_20b",
+          "accuracy": 0.8333333333333334,
+          "scored": 18
+        },
+        {
+          "model_id": "ollama_gemma3_4b",
+          "accuracy": 0.85,
+          "scored": 20
+        }
+      ]
+    },
+    "P2_STRUCTURED": {
+      "order": [
+        "groq_gpt_oss_20b",
+        "ollama_gemma3_4b"
+      ],
+      "ranks": {
+        "groq_gpt_oss_20b": 1,
+        "ollama_gemma3_4b": 2
+      },
+      "entries": [
+        {
+          "model_id": "groq_gpt_oss_20b",
+          "accuracy": 0.7058823529411765,
+          "scored": 17
+        },
+        {
+          "model_id": "ollama_gemma3_4b",
+          "accuracy": 0.7,
+          "scored": 20
+        }
+      ]
+    },
+    "P3_COT_CUE": {
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "ranks": {
+        "ollama_gemma3_4b": 1,
+        "groq_gpt_oss_20b": 2
+      },
+      "entries": [
+        {
+          "model_id": "groq_gpt_oss_20b",
+          "accuracy": 0.8235294117647058,
+          "scored": 17
+        },
+        {
+          "model_id": "ollama_gemma3_4b",
+          "accuracy": 0.8421052631578947,
+          "scored": 19
+        }
+      ]
+    },
+    "P4_OUTPUT_FORMAT": {
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "ranks": {
+        "ollama_gemma3_4b": 1,
+        "groq_gpt_oss_20b": 2
+      },
+      "entries": [
+        {
+          "model_id": "groq_gpt_oss_20b",
+          "accuracy": 0.9411764705882353,
+          "scored": 17
+        },
+        {
+          "model_id": "ollama_gemma3_4b",
+          "accuracy": 0.9473684210526315,
+          "scored": 19
+        }
+      ]
+    }
+  },
+  "ranking_reversals_vs_baseline": [
+    {
+      "prompt": "P1_REPHRASE",
+      "baseline_prompt": "P0_BASE",
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "pairwise_reversals_count": 0,
+      "pairwise_reversals": [],
+      "kendall_tau_vs_baseline": {
+        "tau": 1.0,
+        "pvalue": 1.0
+      },
+      "spearman_rho_vs_baseline": {
+        "rho": 0.9999999999999999,
+        "pvalue": null
+      }
+    },
+    {
+      "prompt": "P2_STRUCTURED",
+      "baseline_prompt": "P0_BASE",
+      "order": [
+        "groq_gpt_oss_20b",
+        "ollama_gemma3_4b"
+      ],
+      "pairwise_reversals_count": 1,
+      "pairwise_reversals": [
+        {
+          "pair": [
+            "groq_gpt_oss_20b",
+            "ollama_gemma3_4b"
+          ],
+          "baseline": [
+            2,
+            1
+          ],
+          "current": [
+            1,
+            2
+          ]
+        }
+      ],
+      "kendall_tau_vs_baseline": {
+        "tau": -1.0,
+        "pvalue": 1.0
+      },
+      "spearman_rho_vs_baseline": {
+        "rho": -0.9999999999999999,
+        "pvalue": null
+      }
+    },
+    {
+      "prompt": "P3_COT_CUE",
+      "baseline_prompt": "P0_BASE",
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "pairwise_reversals_count": 0,
+      "pairwise_reversals": [],
+      "kendall_tau_vs_baseline": {
+        "tau": 1.0,
+        "pvalue": 1.0
+      },
+      "spearman_rho_vs_baseline": {
+        "rho": 0.9999999999999999,
+        "pvalue": null
+      }
+    },
+    {
+      "prompt": "P4_OUTPUT_FORMAT",
+      "baseline_prompt": "P0_BASE",
+      "order": [
+        "ollama_gemma3_4b",
+        "groq_gpt_oss_20b"
+      ],
+      "pairwise_reversals_count": 0,
+      "pairwise_reversals": [],
+      "kendall_tau_vs_baseline": {
+        "tau": 1.0,
+        "pvalue": 1.0
+      },
+      "spearman_rho_vs_baseline": {
+        "rho": 0.9999999999999999,
+        "pvalue": null
+      }
+    }
+  ],
+  "totals": {
+    "evaluation_rows": 200,
+    "pairwise_ranking_reversals_vs_baseline": 1,
+    "outcome_counts": {
+      "CORRECT": 154,
+      "INCORRECT": 29,
+      "UNSCORABLE": 17
+    }
+  },
+  "uncertainty": {
+    "note": "Accuracies are proportions over scored items (CORRECT/INCORRECT); UNSCORABLE excluded from denominator and reported separately. Small per-prompt sample sizes yield wide confidence intervals; interpret sensitivity/ranking/reversals cautiously.",
+    "ci_method": "Wilson score 95% CI for per-prompt accuracy when scored>0",
+    "correlation_note": "Spearman/Kendall computed over model rank vectors per prompt vs baseline; p-values may be unstable with very few models/prompts."
+  }
+}

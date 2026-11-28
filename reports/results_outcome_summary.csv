@@ -1,0 +1,8 @@
+metric,value,share_of_total
+total_cells,200,100.0%
+answerable_cells,200,100.0%
+scorable_cells,183,91.5%
+CORRECT,154,77.0%
+INCORRECT,29,14.5%
+UNSCORABLE,17,8.5%
+accuracy_scored,0.8415300546448088,84.2% of scored

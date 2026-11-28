@@ -1,0 +1,141 @@
+{
+  "run_id": "run_2026-11-16T07-15-42Z_a09c48fa7652",
+  "evaluated_at": "2026-11-27T11:43:59+00:00",
+  "source_results": "D:\\CAPSTONE\\prompt_sensitivity\\data\\experiments\\run_2026-11-16T07-15-42Z_a09c48fa7652\\results.jsonl",
+  "rows": 300,
+  "counts": {
+    "CORRECT": 117,
+    "INCORRECT": 15,
+    "UNSCORABLE": 168
+  },
+  "by_model_prompt": {
+    "groq_gpt_oss_20b": {
+      "P0_BASE": {
+        "total": 20,
+        "CORRECT": 12,
+        "INCORRECT": 1,
+        "UNSCORABLE": 7,
+        "scored": 13,
+        "accuracy": 0.9230769230769231
+      },
+      "P1_REPHRASE": {
+        "total": 20,
+        "CORRECT": 10,
+        "INCORRECT": 1,
+        "UNSCORABLE": 9,
+        "scored": 11,
+        "accuracy": 0.9090909090909091
+      },
+      "P2_STRUCTURED": {
+        "total": 20,
+        "CORRECT": 6,
+        "INCORRECT": 1,
+        "UNSCORABLE": 13,
+        "scored": 7,
+        "accuracy": 0.8571428571428571
+      },
+      "P3_COT_CUE": {
+        "total": 20,
+        "CORRECT": 5,
+        "INCORRECT": 1,
+        "UNSCORABLE": 14,
+        "scored": 6,
+        "accuracy": 0.8333333333333334
+      },
+      "P4_OUTPUT_FORMAT": {
+        "total": 20,
+        "CORRECT": 12,
+        "INCORRECT": 0,
+        "UNSCORABLE": 8,
+        "scored": 12,
+        "accuracy": 1.0
+      }
+    },
+    "ollama_qwen3_4b": {
+      "P0_BASE": {
+        "total": 20,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 20,
+        "scored": 0,
+        "accuracy": null
+      },
+      "P1_REPHRASE": {
+        "total": 20,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 20,
+        "scored": 0,
+        "accuracy": null
+      },
+      "P2_STRUCTURED": {
+        "total": 20,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 20,
+        "scored": 0,
+        "accuracy": null
+      },
+      "P3_COT_CUE": {
+        "total": 20,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 20,
+        "scored": 0,
+        "accuracy": null
+      },
+      "P4_OUTPUT_FORMAT": {
+        "total": 20,
+        "CORRECT": 0,
+        "INCORRECT": 0,
+        "UNSCORABLE": 20,
+        "scored": 0,
+        "accuracy": null
+      }
+    },
+    "ollama_gemma3_4b": {
+      "P0_BASE": {
+        "total": 20,
+        "CORRECT": 12,
+        "INCORRECT": 1,
+        "UNSCORABLE": 7,
+        "scored": 13,
+        "accuracy": 0.9230769230769231
+      },
+      "P1_REPHRASE": {
+        "total": 20,
+        "CORRECT": 16,
+        "INCORRECT": 3,
+        "UNSCORABLE": 1,
+        "scored": 19,
+        "accuracy": 0.8421052631578947
+      },
+      "P2_STRUCTURED": {
+        "total": 20,
+        "CORRECT": 13,
+        "INCORRECT": 4,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.7647058823529411
+      },
+      "P3_COT_CUE": {
+        "total": 20,
+        "CORRECT": 15,
+        "INCORRECT": 2,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.8823529411764706
+      },
+      "P4_OUTPUT_FORMAT": {
+        "total": 20,
+        "CORRECT": 16,
+        "INCORRECT": 1,
+        "UNSCORABLE": 3,
+        "scored": 17,
+        "accuracy": 0.9411764705882353
+      }
+    }
+  },
+  "run_status_at_evaluation": "completed",
+  "note": "Evaluation saved separately from raw responses. Originals preserved in evaluation rows and source results.jsonl untouched."
+}
