@@ -17,6 +17,8 @@ EVALUATORS = {
     "ifeval": ifeval.evaluate,
 }
 
+EVALUATOR_VERSION = "v2"
+
 
 def _utc_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -26,8 +28,11 @@ def experiments_dir() -> Path:
     return get_settings().data_dir / "experiments"
 
 
-def evaluations_dir() -> Path:
-    d = get_settings().data_dir / "evaluations"
+def evaluations_dir(version: str = "v1") -> Path:
+    if version == "v1":
+        d = get_settings().data_dir / "evaluations"
+    else:
+        d = get_settings().data_dir / f"evaluations_{version}"
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -68,6 +73,7 @@ def evaluate_cell(cell: dict[str, Any]) -> dict[str, Any]:
     out = {
         "run_id": cell.get("run_id"),
         "timestamp_evaluated": _utc_now(),
+        "evaluator_version": EVALUATOR_VERSION,
         "dataset_key": cell.get("dataset_key"),
         "task_type": cell.get("task_type"),
         "model_id": cell.get("model_id"),
@@ -89,9 +95,9 @@ def evaluate_cell(cell: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-def evaluate_run(run_id: str, force: bool = False) -> dict[str, Any]:
+def evaluate_run(run_id: str, force: bool = False, version: str = "v2") -> dict[str, Any]:
     meta, run_summary, rows, run_dir = read_run(run_id)
-    out_dir = evaluations_dir() / run_id
+    out_dir = evaluations_dir(version) / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
     out_jsonl = out_dir / "evaluation.jsonl"
     out_summary = out_dir / "evaluation_summary.json"
@@ -102,7 +108,7 @@ def evaluate_run(run_id: str, force: bool = False) -> dict[str, Any]:
         existing = read_jsonl(out_jsonl)
         meta_out = json.loads(out_meta.read_text(encoding="utf-8")) if out_meta.exists() else {}
         summ_out = json.loads(out_summary.read_text(encoding="utf-8")) if out_summary.exists() else {}
-        return {"run_id": run_id, "status": "exists", "path": str(out_dir), "evaluation_meta": meta_out, "evaluation_summary": summ_out, "rows": len(existing)}
+        return {"run_id": run_id, "status": "exists", "version": version, "path": str(out_dir), "evaluation_meta": meta_out, "evaluation_summary": summ_out, "rows": len(existing)}
 
     eval_rows = [evaluate_cell(r) for r in rows]
     with out_jsonl.open("w", encoding="utf-8") as f:
@@ -110,28 +116,58 @@ def evaluate_run(run_id: str, force: bool = False) -> dict[str, Any]:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
     # aggregate
-    counts = {"CORRECT": 0, "INCORRECT": 0, "UNSCORABLE": 0}
+    counts = {}
     by_model_prompt = {}
     for r in eval_rows:
         ev = r["evaluation"]
-        counts[ev["outcome"]] = counts.get(ev["outcome"], 0) + 1
+        outcome = ev["outcome"]
+        counts[outcome] = counts.get(outcome, 0) + 1
         key = (r.get("model_id"), r.get("prompt_id"))
-        by_model_prompt.setdefault(key, {"total": 0, "CORRECT": 0, "INCORRECT": 0, "UNSCORABLE": 0})
+        by_model_prompt.setdefault(key, {"total": 0})
         by_model_prompt[key]["total"] += 1
-        by_model_prompt[key][ev["outcome"]] += 1
+        by_model_prompt[key][outcome] = by_model_prompt[key].get(outcome, 0) + 1
 
     bmp_out = {}
     for (m, p), v in by_model_prompt.items():
-        denom = v["CORRECT"] + v["INCORRECT"]
-        acc = (v["CORRECT"] / denom) if denom else None
-        bmp_out.setdefault(m, {})[p] = {**v, "scored": denom, "accuracy": acc}
+        scored = v.get("CORRECT", 0) + v.get("INCORRECT", 0)
+        acc = (v.get("CORRECT", 0) / scored) if scored else None
+        bmp_out.setdefault(m, {})[p] = {**v, "scored": scored, "accuracy": acc}
+
+    # Compute additional metrics
+    total = len(eval_rows)
+    scorable = sum(1 for r in eval_rows if r["evaluation"]["outcome"] in ("CORRECT", "INCORRECT"))
+    correct = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "CORRECT")
+    incorrect = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "INCORRECT")
+    extraction_failures = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "EXTRACTION_FAILURE")
+    ambiguous = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "AMBIGUOUS")
+    truncated = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "TRUNCATED")
+    empty = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "EMPTY_RESPONSE")
+    provider_errors = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "PROVIDER_ERROR")
+    unscorable = sum(1 for r in eval_rows if r["evaluation"]["outcome"] == "UNSCORABLE")
 
     summary = {
         "run_id": run_id,
         "evaluated_at": _utc_now(),
+        "evaluator_version": EVALUATOR_VERSION,
         "source_results": str(run_dir / "results.jsonl"),
         "rows": len(eval_rows),
         "counts": counts,
+        "metrics": {
+            "total_expected": total,
+            "received": total,
+            "correct": correct,
+            "incorrect": incorrect,
+            "extraction_failures": extraction_failures,
+            "ambiguous": ambiguous,
+            "truncated": truncated,
+            "empty_responses": empty,
+            "provider_errors": provider_errors,
+            "unscorable": unscorable,
+            "scorable": scorable,
+            "scorable_accuracy": (correct / scorable) if scorable else None,
+            "scorable_coverage": (scorable / total) if total else None,
+            "end_to_end_accuracy": (correct / total) if total else None,
+        },
         "by_model_prompt": bmp_out,
         "run_status_at_evaluation": meta.get("status"),
         "note": "Evaluation saved separately from raw responses. Originals preserved in evaluation rows and source results.jsonl untouched.",
@@ -139,12 +175,12 @@ def evaluate_run(run_id: str, force: bool = False) -> dict[str, Any]:
     emeta = {
         "run_id": run_id,
         "created_at": _utc_now(),
+        "evaluator_version": EVALUATOR_VERSION,
         "dataset_key": meta.get("dataset_key"),
         "manifest_id": meta.get("manifest_id"),
         "source_run_dir": str(run_dir),
-        "evaluator_versions": {"gsm8k": "v1", "mmlu_pro": "v1", "arc_challenge": "v1", "ifeval": "v1_heuristic"},
         "rows_evaluated": len(eval_rows),
     }
     out_summary.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     out_meta.write_text(json.dumps(emeta, indent=2), encoding="utf-8")
-    return {"run_id": run_id, "status": "created", "path": str(out_dir), "evaluation_meta": emeta, "evaluation_summary": summary, "rows": len(eval_rows)}
+    return {"run_id": run_id, "status": "created", "version": version, "path": str(out_dir), "evaluation_meta": emeta, "evaluation_summary": summary, "rows": len(eval_rows)}

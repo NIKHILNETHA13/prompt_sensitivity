@@ -55,8 +55,8 @@ def test_analyze_run_on_synthetic_fixture(tmp_path, monkeypatch):
 
     eval_dir = tmp_path / "evaluations" / "fixture_run"
     anal_dir_base = tmp_path / "analysis"
-    monkeypatch.setattr(evmod, "evaluations_dir", lambda: tmp_path / "evaluations")
-    monkeypatch.setattr(sens, "evaluations_dir", lambda: tmp_path / "evaluations")
+    monkeypatch.setattr(evmod, "evaluations_dir", lambda v="v2": tmp_path / "evaluations")
+    monkeypatch.setattr(sens, "evaluations_dir", lambda v="v2": tmp_path / "evaluations")
     monkeypatch.setattr(sens, "analysis_dir", lambda: anal_dir_base)
 
     rows = []

@@ -1,7 +1,7 @@
 {
   "run_id": "run_2026-11-27T11-51-04Z_44e3e4ed793e",
-  "analyzed_at": "2026-11-27T12:20:44+00:00",
-  "source_evaluation": "D:\\CAPSTONE\\prompt_sensitivity\\data\\evaluations\\run_2026-11-27T11-51-04Z_44e3e4ed793e\\evaluation.jsonl",
+  "analyzed_at": "2026-11-28T16:31:29+00:00",
+  "source_evaluation": "D:\\CAPSTONE\\prompt_sensitivity\\data\\evaluations_v2\\run_2026-11-27T11-51-04Z_44e3e4ed793e\\evaluation.jsonl",
   "dataset_key": "gsm8k",
   "manifest_id": "gsm8k_test_n20_seed42_625ffce2ac9562b8",
   "models": [
@@ -442,8 +442,8 @@
     "pairwise_ranking_reversals_vs_baseline": 1,
     "outcome_counts": {
       "CORRECT": 154,
-      "INCORRECT": 29,
-      "UNSCORABLE": 17
+      "TRUNCATED": 17,
+      "INCORRECT": 29
     }
   },
   "uncertainty": {

@@ -73,8 +73,9 @@ def summarize(values: list[float]) -> dict[str, Any]:
     }
 
 
-def analyze_run(run_id: str, baseline_prompt: str = "P0_BASE", force: bool = False) -> dict[str, Any]:
-    eval_dir = evaluations_dir() / run_id
+def analyze_run(run_id: str, baseline_prompt: str = "P0_BASE", force: bool = False,
+                eval_version: str = "v2") -> dict[str, Any]:
+    eval_dir = evaluations_dir(eval_version) / run_id
     eval_jsonl = eval_dir / "evaluation.jsonl"
     eval_meta_path = eval_dir / "evaluation_meta.json"
     eval_summary_path = eval_dir / "evaluation_summary.json"

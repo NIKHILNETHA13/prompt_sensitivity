@@ -72,14 +72,14 @@ def test_gsm8k_correct_incorrect_unscorable():
     assert r.outcome == Outcome.INCORRECT and r.score == 0.0 and r.extracted_answer == "41"
 
     r = gsm8k.evaluate(_cell("I cannot determine", "gsm8k", "math_reasoning", ref))
-    assert r.outcome == Outcome.UNSCORABLE and r.score is None and r.reason == "no_numeric_answer_extracted"
+    assert r.outcome == Outcome.EXTRACTION_FAILURE and r.score is None and r.reason == "no_numeric_answer_extracted"
 
     r = gsm8k.evaluate(_cell("", "gsm8k", "math_reasoning", ref, finish_reason="length"))
-    assert r.outcome == Outcome.UNSCORABLE and r.reason == "empty_response_truncated"
+    assert r.outcome == Outcome.TRUNCATED and r.reason == "empty_response_truncated"
 
     # non-empty but truncated mid-reasoning must not be scored as incorrect
     r = gsm8k.evaluate(_cell("Step 1... divide by 3", "gsm8k", "math_reasoning", ref, finish_reason="length"))
-    assert r.outcome == Outcome.UNSCORABLE and r.reason == "truncated_response"
+    assert r.outcome == Outcome.TRUNCATED and r.reason == "truncated_response"
 
 
 # --- MMLU-Pro / ARC evaluator fixtures (synthetic responses) ---
